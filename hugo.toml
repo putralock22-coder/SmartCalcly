@@ -1,0 +1,4 @@
+baseURL = "https://smartcalcly.com/"
+languageCode = "en-us"
+title = "SmartCalcly - Free Online Calculators"
+disableKinds = ["taxonomy", "term", "sitemap", "robotsTXT"]

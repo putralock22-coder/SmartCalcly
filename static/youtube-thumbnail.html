@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free YouTube Thumbnail Downloader 2025 – Download HD Thumbnails Instantly</title>
+  <meta name="description" content="Download YouTube video thumbnails in HD, Full HD, and SD quality for free. Paste the video URL and get all thumbnail sizes instantly." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --red: #DC2626; --red-light: #FEF2F2;
+      --yt-red: #FF0000; --yt-dark: #282828; --slate: #64748B; --slate-light: #F8FAFC;
+      --border: #E2E8F0; --text: #0F172A; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; }
+    .hero { background: linear-gradient(135deg, #1A0000 0%, var(--navy-mid) 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(255,0,0,0.15); color: #FCA5A5; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: var(--yt-red); }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+    .main-area { padding: 40px 0 48px; }
+    /* Input */
+    .input-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; margin-bottom: 28px; text-align: center; }
+    .input-label { font-size: 15px; font-weight: 600; margin-bottom: 16px; }
+    .url-row { display: flex; gap: 12px; max-width: 700px; margin: 0 auto; }
+    .url-input { flex: 1; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 13px 16px; font-size: 15px; font-family: 'Inter', sans-serif; color: var(--text); outline: none; transition: border-color 0.15s; }
+    .url-input:focus { border-color: var(--yt-red); }
+    .dl-btn { background: var(--yt-red); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 13px 24px; font-size: 15px; font-weight: 700; font-family: 'Inter', sans-serif; cursor: pointer; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+    .dl-btn:hover { background: #CC0000; }
+    .dl-btn svg { width: 18px; height: 18px; }
+    .supported-note { font-size: 12px; color: var(--slate); margin-top: 12px; }
+    .error-msg { background: var(--red-light); border: 1px solid #FCA5A5; border-radius: var(--radius-sm); padding: 12px 16px; color: var(--red); font-size: 14px; margin-top: 12px; display: none; }
+    .error-msg.show { display: block; }
+    /* Video info */
+    .video-info { display: none; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 24px; }
+    .video-info.show { display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; }
+    .vi-thumb { width: 140px; height: 79px; object-fit: cover; border-radius: var(--radius-sm); flex-shrink: 0; background: var(--slate-light); }
+    .vi-details { flex: 1; }
+    .vi-id { font-size: 12px; color: var(--slate); }
+    .vi-id strong { font-family: 'JetBrains Mono', monospace; color: var(--text); }
+    /* Thumbnails */
+    .thumbs-section { }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--text); margin-bottom: 16px; }
+    .thumbs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    .thumb-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .thumb-img-wrap { position: relative; background: #000; aspect-ratio: 16/9; overflow: hidden; }
+    .thumb-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb-img.loading { opacity: 0.4; }
+    .thumb-badge { position: absolute; top: 8px; left: 8px; background: rgba(0,0,0,0.75); color: var(--white); font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 4px; letter-spacing: 0.3px; }
+    .thumb-badge.hd { background: var(--yt-red); }
+    .thumb-badge.unavail { background: #475569; }
+    .thumb-info { padding: 14px 16px; }
+    .thumb-name { font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+    .thumb-dim { font-size: 12px; color: var(--slate); margin-bottom: 10px; }
+    .dl-thumb-btn { width: 100%; background: var(--yt-red); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 10px; font-size: 13px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; }
+    .dl-thumb-btn:hover { background: #CC0000; }
+    .dl-thumb-btn:disabled { background: var(--slate-light); color: var(--slate); cursor: not-allowed; }
+    .dl-thumb-btn svg { width: 14px; height: 14px; }
+    /* How it works */
+    .how-section { padding: 40px 0 20px; }
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 640px) { .steps-grid { grid-template-columns: 1fr; } }
+    .step-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; text-align: center; }
+    .step-num { width: 44px; height: 44px; border-radius: 50%; background: var(--red-light); color: var(--yt-red); font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; }
+    .step-card h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .step-card p { font-size: 13px; color: var(--slate); }
+    /* FAQ */
+    .faq-section { padding: 40px 0; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--slate); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    footer .disclaimer { font-size: 11px; color: #475569; margin-top: 12px; max-width: 600px; margin-left: auto; margin-right: auto; }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav><a href="index.html">Home</a><a href="image-compressor.html">Image Compressor</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-eyebrow">Free · HD · No sign-up</div>
+  <h1>YouTube Thumbnail<br><em>Downloader</em></h1>
+  <p>Paste any YouTube video URL and download its thumbnail in maximum quality — HD, SD, and all available sizes.</p>
+</section>
+<div class="container">
+  <div class="main-area">
+    <div class="input-card">
+      <div class="input-label">Paste YouTube Video URL</div>
+      <div class="url-row">
+        <input type="text" class="url-input" id="url-input" placeholder="https://www.youtube.com/watch?v=dQw4w9WgXcQ" />
+        <button class="dl-btn" onclick="fetchThumbnails()">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10" fill="none" stroke="currentColor" stroke-width="2"/><line x1="12" y1="15" x2="12" y2="3" stroke="currentColor" stroke-width="2"/></svg>
+          Get Thumbnails
+        </button>
+      </div>
+      <div class="supported-note">Supports: youtube.com/watch?v=... · youtu.be/... · youtube.com/shorts/... · youtube.com/embed/...</div>
+      <div class="error-msg" id="error-msg"></div>
+    </div>
+
+    <div class="video-info" id="video-info">
+      <img class="vi-thumb" id="vi-thumb-img" src="" alt="Thumbnail preview" />
+      <div class="vi-details">
+        <div style="font-size:15px;font-weight:600;margin-bottom:4px;" id="vi-title">YouTube Video</div>
+        <div class="vi-id">Video ID: <strong id="vi-id">—</strong></div>
+        <div style="font-size:12px;color:var(--slate);margin-top:4px;">All available thumbnail sizes are shown below. Click any Download button to save.</div>
+      </div>
+    </div>
+
+    <div class="thumbs-section" id="thumbs-section" style="display:none;">
+      <div class="section-title">Available Thumbnails</div>
+      <div class="thumbs-grid" id="thumbs-grid"></div>
+    </div>
+  </div>
+
+  <div class="how-section">
+    <h2 class="section-title" style="text-align:center;margin-bottom:24px;">How to Download YouTube Thumbnails</h2>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-num">1</div><h3>Copy the Video URL</h3><p>Go to YouTube, open any video, and copy the URL from your browser's address bar.</p></div>
+      <div class="step-card"><div class="step-num">2</div><h3>Paste & Click Get</h3><p>Paste the URL in the box above and click "Get Thumbnails" to fetch all available sizes.</p></div>
+      <div class="step-card"><div class="step-num">3</div><h3>Download Your Size</h3><p>Choose the quality you need — Maxres HD (1280×720), HQ (480×360), MQ, or SD — and download.</p></div>
+    </div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title">Thumbnail FAQs</h2>
+    <p style="font-size:14px;color:var(--slate);margin-bottom:20px;">Common questions about YouTube thumbnail downloading.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is the best YouTube thumbnail size?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">YouTube's recommended custom thumbnail size is 1280×720 pixels (16:9 aspect ratio) with a minimum width of 640 pixels. The maximum file size is 2MB for JPG, PNG, GIF, or WebP. For best results, use a high-contrast image with bold text — thumbnails compete in a grid of other thumbnails and need to stand out on both desktop and mobile screens.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Why is the maxres thumbnail not available?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Not all YouTube videos have a maxres (1280×720) thumbnail. Older videos uploaded before HD thumbnails were introduced, or videos without custom thumbnails, may only have SD or HQ thumbnails available. The thumbnail is generated automatically from the video if no custom thumbnail was uploaded. In this case, the highest available quality (hqdefault at 480×360) will work as your best option.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is it legal to download YouTube thumbnails?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">YouTube thumbnails are technically publicly accessible images hosted on YouTube's CDN (img.youtube.com). However, thumbnails are intellectual property — either of YouTube, the video creator, or the image rights holder. Downloading for personal reference, analysis, or learning is generally fine. Using a creator's thumbnail for commercial purposes, republishing it, or claiming it as your own without permission may violate copyright. Always respect creators' work.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What are YouTube thumbnail quality levels?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a"><strong>maxresdefault</strong> (1280×720) — highest quality, not always available. <strong>sddefault</strong> (640×480) — standard definition. <strong>hqdefault</strong> (480×360) — high quality default, almost always available. <strong>mqdefault</strong> (320×180) — medium quality. <strong>default</strong> (120×90) — smallest thumbnail, always available. YouTube also generates three alternate frames: 1.jpg, 2.jpg, 3.jpg, which are mid-video frames used in older players.</div>
+    </div>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy</a><a href="#">Terms</a><a href="index.html">All Tools</a></div>
+  <p class="disclaimer">This tool downloads publicly accessible YouTube thumbnail images for personal use. SmartCalcly is not affiliated with YouTube or Google. Respect copyright and creators' intellectual property rights.</p>
+</footer>
+<script>
+  function extractVideoId(url) {
+    const patterns = [
+      /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/|youtube\.com\/shorts\/|youtube\.com\/v\/)([a-zA-Z0-9_-]{11})/,
+      /^([a-zA-Z0-9_-]{11})$/
+    ];
+    for (const p of patterns) {
+      const m = url.match(p);
+      if (m) return m[1];
+    }
+    return null;
+  }
+
+  const thumbSizes = [
+    { key: 'maxresdefault', name: 'Maxres HD', dims: '1280 × 720', badge: 'HD', badgeCls: 'hd' },
+    { key: 'sddefault', name: 'SD', dims: '640 × 480', badge: 'SD', badgeCls: '' },
+    { key: 'hqdefault', name: 'High Quality', dims: '480 × 360', badge: 'HQ', badgeCls: '' },
+    { key: 'mqdefault', name: 'Medium Quality', dims: '320 × 180', badge: 'MQ', badgeCls: '' },
+    { key: 'default', name: 'Standard', dims: '120 × 90', badge: 'STD', badgeCls: '' },
+    { key: '1', name: 'Frame 1', dims: '120 × 90', badge: 'F1', badgeCls: '' },
+    { key: '2', name: 'Frame 2', dims: '120 × 90', badge: 'F2', badgeCls: '' },
+    { key: '3', name: 'Frame 3', dims: '120 × 90', badge: 'F3', badgeCls: '' },
+  ];
+
+  function fetchThumbnails() {
+    const url = document.getElementById('url-input').value.trim();
+    const errEl = document.getElementById('error-msg');
+    if (!url) { showError('Please paste a YouTube video URL.'); return; }
+    const videoId = extractVideoId(url);
+    if (!videoId) { showError('Invalid YouTube URL. Please check the URL and try again.'); return; }
+    errEl.classList.remove('show');
+    document.getElementById('vi-id').textContent = videoId;
+    document.getElementById('vi-title').textContent = 'YouTube Video — ID: ' + videoId;
+    const previewUrl = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+    const viThumb = document.getElementById('vi-thumb-img');
+    viThumb.src = previewUrl;
+    viThumb.onerror = () => { viThumb.style.display = 'none'; };
+    document.getElementById('video-info').classList.add('show');
+    renderThumbnails(videoId);
+  }
+
+  function renderThumbnails(videoId) {
+    const grid = document.getElementById('thumbs-grid');
+    grid.innerHTML = '';
+    document.getElementById('thumbs-section').style.display = 'block';
+    thumbSizes.forEach(size => {
+      const imgUrl = `https://img.youtube.com/vi/${videoId}/${size.key}.jpg`;
+      const card = document.createElement('div');
+      card.className = 'thumb-card';
+      card.innerHTML = `
+        <div class="thumb-img-wrap">
+          <img class="thumb-img loading" src="${imgUrl}" alt="${size.name} thumbnail" crossorigin="anonymous" data-url="${imgUrl}" data-key="${size.key}" data-vid="${videoId}" />
+          <span class="thumb-badge ${size.badgeCls}">${size.badge}</span>
+        </div>
+        <div class="thumb-info">
+          <div class="thumb-name">${size.name}</div>
+          <div class="thumb-dim">${size.dims} · JPG</div>
+          <button class="dl-thumb-btn" onclick="downloadThumb('${imgUrl}','youtube_thumbnail_${videoId}_${size.key}.jpg')" data-btn="${size.key}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download
+          </button>
+        </div>
+      `;
+      const img = card.querySelector('.thumb-img');
+      img.onload = () => { img.classList.remove('loading'); };
+      img.onerror = () => {
+        img.src = 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180"><rect width="320" height="180" fill="%23F1F5F9"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="13" fill="%2394A3B8">Not available</text></svg>';
+        img.classList.remove('loading');
+        card.querySelector('.thumb-badge').textContent = 'N/A';
+        card.querySelector('.thumb-badge').classList.add('unavail');
+        card.querySelector('.dl-thumb-btn').disabled = true;
+      };
+      grid.appendChild(card);
+    });
+    document.getElementById('thumbs-section').scrollIntoView({behavior:'smooth'});
+  }
+
+  function downloadThumb(url, filename) {
+    fetch(url, {mode:'no-cors'})
+      .then(() => {})
+      .catch(() => {});
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+
+  function showError(msg) {
+    const el = document.getElementById('error-msg');
+    el.textContent = '⚠ ' + msg;
+    el.classList.add('show');
+  }
+
+  document.getElementById('url-input').addEventListener('keydown', e => { if (e.key === 'Enter') fetchThumbnails(); });
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

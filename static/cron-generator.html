@@ -1,0 +1,489 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Cron Job Expression Generator 2025 – Build & Explain Cron Syntax</title>
+  <meta name="description" content="Generate and explain cron job expressions online. Visual cron builder with next-run preview, common schedules library, and full cron syntax reference." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --amber: #D97706; --amber-light: #FFFBEB;
+      --orange: #EA580C; --orange-light: #FFF7ED; --slate: #64748B; --slate-light: #F8FAFC;
+      --border: #E2E8F0; --text: #0F172A; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(234,88,12,0.2); color: #FED7AA; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: #FED7AA; }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .main-area { padding: 32px 0 48px; }
+    /* Expression display */
+    .expr-box { background: #0F172A; border-radius: var(--radius); padding: 24px 28px; margin-bottom: 24px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .expr-parts { display: flex; gap: 8px; flex: 1; flex-wrap: wrap; }
+    .expr-part { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 60px; }
+    .expr-value { font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 700; color: var(--white); line-height: 1; }
+    .expr-label { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: #475569; }
+    .expr-sep { font-family: 'JetBrains Mono', monospace; font-size: 28px; color: #334155; padding-top: 4px; }
+    .expr-actions { display: flex; gap: 8px; }
+    .copy-expr { background: var(--orange); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 10px 18px; font-size: 13px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; white-space: nowrap; }
+    .copy-expr:hover { background: #C2410C; }
+    /* Manual input */
+    .manual-row { display: flex; gap: 12px; align-items: center; margin-bottom: 24px; flex-wrap: wrap; }
+    .manual-input { font-family: 'JetBrains Mono', monospace; font-size: 16px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 12px 16px; flex: 1; min-width: 200px; outline: none; color: var(--text); background: var(--white); }
+    .manual-input:focus { border-color: var(--orange); }
+    .parse-btn { background: var(--blue); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 12px 20px; font-size: 14px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; }
+    .parse-btn:hover { background: #1D4ED8; }
+    /* Builder */
+    .builder-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; margin-bottom: 24px; }
+    .builder-title { font-size: 15px; font-weight: 600; margin-bottom: 20px; display: flex; align-items: center; gap: 8px; }
+    .fields-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+    @media (max-width: 768px) { .fields-grid { grid-template-columns: repeat(2, 1fr); } }
+    .field-group { }
+    .field-label { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--slate); letter-spacing: 0.5px; margin-bottom: 8px; }
+    .field-label span { font-weight: 400; color: #94A3B8; }
+    .field-input { width: 100%; font-family: 'JetBrains Mono', monospace; font-size: 14px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 9px 12px; outline: none; color: var(--text); transition: border-color 0.15s; }
+    .field-input:focus { border-color: var(--orange); }
+    .field-helper { font-size: 11px; color: var(--slate); margin-top: 4px; }
+    .quick-chips { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 6px; }
+    .chip { font-size: 10px; font-weight: 600; font-family: 'JetBrains Mono', monospace; background: var(--slate-light); border: 1px solid var(--border); border-radius: 3px; padding: 2px 6px; cursor: pointer; color: var(--slate); transition: all 0.12s; }
+    .chip:hover { background: var(--orange-light); border-color: var(--orange); color: var(--orange); }
+    /* Description */
+    .desc-card { background: var(--green-light); border: 1px solid #A7F3D0; border-radius: var(--radius); padding: 20px 24px; margin-bottom: 24px; }
+    .desc-text { font-size: 16px; color: #065F46; font-weight: 500; }
+    .desc-text strong { color: #047857; }
+    /* Next runs */
+    .runs-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 24px; }
+    .runs-title { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+    .run-item { display: flex; gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+    .run-item:last-child { border-bottom: none; }
+    .run-num { font-size: 11px; font-weight: 700; color: var(--slate); width: 20px; }
+    .run-date { font-family: 'JetBrains Mono', monospace; color: var(--text); font-weight: 500; }
+    .run-rel { color: var(--orange); font-size: 12px; }
+    /* Presets */
+    .presets-section { padding: 32px 0 20px; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--text); margin-bottom: 6px; }
+    .section-sub { font-size: 14px; color: var(--slate); margin-bottom: 20px; }
+    .presets-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .preset-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; cursor: pointer; transition: border-color 0.15s; }
+    .preset-card:hover { border-color: var(--orange); }
+    .preset-name { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+    .preset-expr { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--orange); background: var(--orange-light); padding: 3px 8px; border-radius: 4px; display: inline-block; margin-bottom: 4px; }
+    .preset-desc { font-size: 12px; color: var(--slate); }
+    /* Reference */
+    .ref-section { padding: 32px 0 20px; }
+    .ref-table { width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .ref-table th { background: #1E293B; color: #94A3B8; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; padding: 12px 16px; text-align: left; }
+    .ref-table td { padding: 11px 16px; font-size: 13px; border-bottom: 1px solid var(--border); }
+    .ref-table tr:last-child td { border-bottom: none; }
+    .ref-table tr:nth-child(even) td { background: var(--slate-light); }
+    .mono { font-family: 'JetBrains Mono', monospace; color: var(--orange); }
+    /* FAQ */
+    .faq-section { padding: 40px 0; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--slate); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    .toast { position: fixed; bottom: 24px; right: 24px; background: var(--green); color: var(--white); padding: 12px 20px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500; transform: translateY(100px); transition: transform 0.3s; z-index: 999; }
+    .toast.show { transform: translateY(0); }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav><a href="index.html">Home</a><a href="code-formatter.html">Formatter</a><a href="regex-tester.html">Regex</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-eyebrow">Visual Builder · Instant Explain · Free</div>
+  <h1>Cron Job Expression<br><em>Generator & Explainer</em></h1>
+  <p>Build cron expressions visually, get plain-English descriptions, preview next run times, and browse a library of common schedules.</p>
+</section>
+<div class="container">
+  <div class="main-area">
+    <!-- Live expression -->
+    <div class="expr-box">
+      <div class="expr-parts">
+        <div class="expr-part"><div class="expr-value" id="e-min">*</div><div class="expr-label">Minute</div></div>
+        <div class="expr-sep">·</div>
+        <div class="expr-part"><div class="expr-value" id="e-hour">*</div><div class="expr-label">Hour</div></div>
+        <div class="expr-sep">·</div>
+        <div class="expr-part"><div class="expr-value" id="e-dom">*</div><div class="expr-label">Day/Month</div></div>
+        <div class="expr-sep">·</div>
+        <div class="expr-part"><div class="expr-value" id="e-month">*</div><div class="expr-label">Month</div></div>
+        <div class="expr-sep">·</div>
+        <div class="expr-part"><div class="expr-value" id="e-dow">*</div><div class="expr-label">Day/Week</div></div>
+      </div>
+      <div class="expr-actions">
+        <button class="copy-expr" onclick="copyExpr()">Copy Expression</button>
+      </div>
+    </div>
+
+    <!-- Manual input -->
+    <div class="manual-row">
+      <input type="text" class="manual-input" id="manual-input" placeholder="e.g. 0 9 * * 1-5" oninput="parseManual()" />
+      <button class="parse-btn" onclick="parseManual()">Parse & Explain</button>
+    </div>
+
+    <!-- Builder -->
+    <div class="builder-card">
+      <div class="builder-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Visual Cron Builder
+      </div>
+      <div class="fields-grid">
+        <div class="field-group">
+          <div class="field-label">Minute <span>(0–59)</span></div>
+          <input type="text" class="field-input" id="f-min" value="*" oninput="buildExpr()" />
+          <div class="quick-chips">
+            <span class="chip" onclick="setField('f-min','*')">*</span>
+            <span class="chip" onclick="setField('f-min','0')">:00</span>
+            <span class="chip" onclick="setField('f-min','30')">:30</span>
+            <span class="chip" onclick="setField('f-min','*/5')">*/5</span>
+            <span class="chip" onclick="setField('f-min','*/15')">*/15</span>
+            <span class="chip" onclick="setField('f-min','*/30')">*/30</span>
+          </div>
+          <div class="field-helper">* = every, */5 = every 5 min, 0,30 = at :00 and :30</div>
+        </div>
+        <div class="field-group">
+          <div class="field-label">Hour <span>(0–23)</span></div>
+          <input type="text" class="field-input" id="f-hour" value="*" oninput="buildExpr()" />
+          <div class="quick-chips">
+            <span class="chip" onclick="setField('f-hour','*')">*</span>
+            <span class="chip" onclick="setField('f-hour','0')">12am</span>
+            <span class="chip" onclick="setField('f-hour','6')">6am</span>
+            <span class="chip" onclick="setField('f-hour','9')">9am</span>
+            <span class="chip" onclick="setField('f-hour','12')">12pm</span>
+            <span class="chip" onclick="setField('f-hour','18')">6pm</span>
+          </div>
+          <div class="field-helper">0 = midnight, 12 = noon, */6 = every 6 hours</div>
+        </div>
+        <div class="field-group">
+          <div class="field-label">Day of Month <span>(1–31)</span></div>
+          <input type="text" class="field-input" id="f-dom" value="*" oninput="buildExpr()" />
+          <div class="quick-chips">
+            <span class="chip" onclick="setField('f-dom','*')">*</span>
+            <span class="chip" onclick="setField('f-dom','1')">1st</span>
+            <span class="chip" onclick="setField('f-dom','15')">15th</span>
+            <span class="chip" onclick="setField('f-dom','L')">Last</span>
+            <span class="chip" onclick="setField('f-dom','1,15')">1&15</span>
+          </div>
+          <div class="field-helper">1-31, L = last day of month</div>
+        </div>
+        <div class="field-group">
+          <div class="field-label">Month <span>(1–12)</span></div>
+          <input type="text" class="field-input" id="f-month" value="*" oninput="buildExpr()" />
+          <div class="quick-chips">
+            <span class="chip" onclick="setField('f-month','*')">*</span>
+            <span class="chip" onclick="setField('f-month','1')">Jan</span>
+            <span class="chip" onclick="setField('f-month','6')">Jun</span>
+            <span class="chip" onclick="setField('f-month','12')">Dec</span>
+            <span class="chip" onclick="setField('f-month','1,4,7,10')">Quarterly</span>
+          </div>
+          <div class="field-helper">1=Jan, 12=Dec, or use JAN, FEB...</div>
+        </div>
+        <div class="field-group">
+          <div class="field-label">Day of Week <span>(0–7)</span></div>
+          <input type="text" class="field-input" id="f-dow" value="*" oninput="buildExpr()" />
+          <div class="quick-chips">
+            <span class="chip" onclick="setField('f-dow','*')">*</span>
+            <span class="chip" onclick="setField('f-dow','1-5')">Weekdays</span>
+            <span class="chip" onclick="setField('f-dow','6,0')">Weekend</span>
+            <span class="chip" onclick="setField('f-dow','1')">Mon</span>
+            <span class="chip" onclick="setField('f-dow','5')">Fri</span>
+          </div>
+          <div class="field-helper">0 or 7 = Sunday, 1 = Monday... 6 = Saturday</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Description -->
+    <div class="desc-card">
+      <div class="desc-text" id="desc-text">Every minute, every hour, every day.</div>
+    </div>
+
+    <!-- Next runs -->
+    <div class="runs-card">
+      <div class="runs-title">Next 10 Scheduled Runs (UTC)</div>
+      <div id="next-runs"></div>
+    </div>
+  </div>
+
+  <!-- Presets -->
+  <div class="presets-section">
+    <h2 class="section-title">Common Cron Schedules</h2>
+    <p class="section-sub">Click any schedule to load it into the builder.</p>
+    <div class="presets-grid" id="presets-grid"></div>
+  </div>
+
+  <!-- Reference -->
+  <div class="ref-section">
+    <h2 class="section-title">Cron Syntax Reference</h2>
+    <p class="section-sub">Special characters and their meanings in cron expressions.</p>
+    <table class="ref-table">
+      <thead><tr><th>Character</th><th>Meaning</th><th>Example</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">*</td><td>Any value</td><td class="mono">* * * * *</td><td>Every minute</td></tr>
+        <tr><td class="mono">,</td><td>Value list</td><td class="mono">0 9,17 * * *</td><td>At 9am and 5pm</td></tr>
+        <tr><td class="mono">-</td><td>Range</td><td class="mono">0 9 * * 1-5</td><td>At 9am, weekdays only</td></tr>
+        <tr><td class="mono">/</td><td>Step</td><td class="mono">*/15 * * * *</td><td>Every 15 minutes</td></tr>
+        <tr><td class="mono">L</td><td>Last</td><td class="mono">0 0 L * *</td><td>Last day of month at midnight</td></tr>
+        <tr><td class="mono">W</td><td>Nearest weekday</td><td class="mono">0 0 15W * *</td><td>Nearest weekday to 15th</td></tr>
+        <tr><td class="mono">#</td><td>Nth weekday</td><td class="mono">0 0 * * 2#1</td><td>First Tuesday of month</td></tr>
+        <tr><td class="mono">?</td><td>No specific value</td><td class="mono">0 0 ? * MON</td><td>Ignored (use * for standard cron)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title">Cron FAQs</h2>
+    <p class="section-sub">Common questions about cron jobs and cron expressions.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is a cron job?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">A cron job is a scheduled task that runs automatically at specified times on Unix/Linux systems. The name comes from Chronos (Greek god of time). Cron is a daemon that reads a crontab (cron table) file containing expressions that define when each task should run. They're used for automated backups, database maintenance, sending scheduled emails, data syncing, and much more.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How do I set up a cron job on Linux?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Run <code>crontab -e</code> to edit your crontab file. Add a line with your cron expression followed by the command: <code>0 9 * * 1-5 /path/to/script.sh</code>. Save and exit. Use <code>crontab -l</code> to list your cron jobs. On cloud platforms, AWS EventBridge, Google Cloud Scheduler, and GitHub Actions all support cron syntax for scheduled workflows.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What's the minimum cron interval?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Standard cron has 1-minute granularity — you can't schedule tasks more frequently than once per minute. For sub-minute scheduling, use <code>sleep</code> inside a script loop, or use tools like Supervisor, Celery Beat (Python), node-cron (JavaScript), or platform-specific solutions. AWS EventBridge supports 1-minute minimum intervals; GitHub Actions workflows have the same restriction.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What timezone does cron use?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">By default, cron uses the system timezone of the server. You can override it per-crontab by adding <code>CRON_TZ=America/New_York</code> at the top of your crontab file. Cloud schedulers like Google Cloud Scheduler let you specify a timezone per job. Always document the timezone assumption in your crontab — server migrations between regions can silently change when jobs run.</div>
+    </div>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy</a><a href="#">Terms</a><a href="index.html">All Tools</a></div>
+</footer>
+<div class="toast" id="toast">Copied to clipboard!</div>
+<script>
+  const presets = [
+    { name: 'Every minute', expr: '* * * * *', desc: 'Runs every minute of every day.' },
+    { name: 'Every 5 minutes', expr: '*/5 * * * *', desc: 'Runs every 5 minutes.' },
+    { name: 'Every 15 minutes', expr: '*/15 * * * *', desc: 'Runs at :00, :15, :30, :45.' },
+    { name: 'Every 30 minutes', expr: '*/30 * * * *', desc: 'Runs at the top and bottom of every hour.' },
+    { name: 'Every hour', expr: '0 * * * *', desc: 'Runs at the top of every hour.' },
+    { name: 'Every 6 hours', expr: '0 */6 * * *', desc: 'Runs at midnight, 6am, noon, 6pm.' },
+    { name: 'Every day at midnight', expr: '0 0 * * *', desc: 'Daily at 12:00 AM.' },
+    { name: 'Every day at 9am', expr: '0 9 * * *', desc: 'Daily at 9:00 AM.' },
+    { name: 'Weekdays at 9am', expr: '0 9 * * 1-5', desc: 'Monday–Friday at 9:00 AM.' },
+    { name: 'Weekdays at 6pm', expr: '0 18 * * 1-5', desc: 'Monday–Friday at 6:00 PM.' },
+    { name: 'Every Monday at 9am', expr: '0 9 * * 1', desc: 'Weekly on Monday at 9:00 AM.' },
+    { name: 'Weekly on Sunday', expr: '0 0 * * 0', desc: 'Every Sunday at midnight.' },
+    { name: 'First of month', expr: '0 0 1 * *', desc: 'At midnight on the 1st of each month.' },
+    { name: 'Last day of month', expr: '0 0 L * *', desc: 'At midnight on the last day of each month.' },
+    { name: '1st & 15th of month', expr: '0 0 1,15 * *', desc: 'Twice monthly — 1st and 15th.' },
+    { name: 'First Monday of month', expr: '0 9 * * 1#1', desc: 'First Monday of each month at 9am.' },
+    { name: 'Quarterly (Jan/Apr/Jul/Oct)', expr: '0 0 1 1,4,7,10 *', desc: 'First day of each quarter.' },
+    { name: 'Yearly (Jan 1)', expr: '0 0 1 1 *', desc: 'Once a year on January 1st at midnight.' },
+    { name: 'Every 2 hours (business)', expr: '0 8-18/2 * * 1-5', desc: 'Every 2 hours, 8am–6pm, Mon–Fri.' },
+    { name: 'Twice daily', expr: '0 9,17 * * *', desc: 'At 9am and 5pm every day.' },
+  ];
+
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+  function buildPresets() {
+    const grid = document.getElementById('presets-grid');
+    presets.forEach(p => {
+      const card = document.createElement('div');
+      card.className = 'preset-card';
+      card.innerHTML = `<div class="preset-name">${p.name}</div><code class="preset-expr">${p.expr}</code><div class="preset-desc">${p.desc}</div>`;
+      card.onclick = () => loadPreset(p.expr);
+      grid.appendChild(card);
+    });
+  }
+
+  function loadPreset(expr) {
+    const parts = expr.split(' ');
+    if (parts.length >= 5) {
+      document.getElementById('f-min').value = parts[0];
+      document.getElementById('f-hour').value = parts[1];
+      document.getElementById('f-dom').value = parts[2];
+      document.getElementById('f-month').value = parts[3];
+      document.getElementById('f-dow').value = parts[4];
+      document.getElementById('manual-input').value = expr;
+      buildExpr();
+    }
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+
+  function setField(id, val) {
+    document.getElementById(id).value = val;
+    buildExpr();
+  }
+
+  function buildExpr() {
+    const min = document.getElementById('f-min').value || '*';
+    const hour = document.getElementById('f-hour').value || '*';
+    const dom = document.getElementById('f-dom').value || '*';
+    const month = document.getElementById('f-month').value || '*';
+    const dow = document.getElementById('f-dow').value || '*';
+    document.getElementById('e-min').textContent = min;
+    document.getElementById('e-hour').textContent = hour;
+    document.getElementById('e-dom').textContent = dom;
+    document.getElementById('e-month').textContent = month;
+    document.getElementById('e-dow').textContent = dow;
+    const expr = `${min} ${hour} ${dom} ${month} ${dow}`;
+    document.getElementById('manual-input').value = expr;
+    document.getElementById('desc-text').innerHTML = explain(min, hour, dom, month, dow);
+    renderNextRuns(min, hour, dom, month, dow);
+  }
+
+  function parseManual() {
+    const val = document.getElementById('manual-input').value.trim();
+    const parts = val.split(/\s+/);
+    if (parts.length === 5) {
+      document.getElementById('f-min').value = parts[0];
+      document.getElementById('f-hour').value = parts[1];
+      document.getElementById('f-dom').value = parts[2];
+      document.getElementById('f-month').value = parts[3];
+      document.getElementById('f-dow').value = parts[4];
+      document.getElementById('e-min').textContent = parts[0];
+      document.getElementById('e-hour').textContent = parts[1];
+      document.getElementById('e-dom').textContent = parts[2];
+      document.getElementById('e-month').textContent = parts[3];
+      document.getElementById('e-dow').textContent = parts[4];
+      document.getElementById('desc-text').innerHTML = explain(...parts);
+      renderNextRuns(...parts);
+    }
+  }
+
+  function explain(min, hour, dom, month, dow) {
+    let parts = [];
+    // Minute
+    if (min === '*') parts.push('every minute');
+    else if (min.startsWith('*/')) parts.push(`every <strong>${min.slice(2)} minutes</strong>`);
+    else parts.push(`at minute <strong>${min}</strong>`);
+    // Hour
+    if (hour === '*') {} // skip
+    else if (hour.startsWith('*/')) parts.unshift(`every <strong>${hour.slice(2)} hours</strong>`);
+    else {
+      const hrs = hour.split(',').map(h => {
+        const n = parseInt(h); const ampm = n < 12 ? (n===0?'midnight':'am') : (n===12?'noon':'pm');
+        return `<strong>${n===0?12:n>12?n-12:n}${ampm}</strong>`;
+      });
+      parts = [`at ${hrs.join(' and ')}`];
+    }
+    // Day of month
+    if (dom !== '*') parts.push(`on day <strong>${dom}</strong> of the month`);
+    // Month
+    if (month !== '*') {
+      const ms = month.split(',').map(m => `<strong>${months[parseInt(m)-1]||m}</strong>`);
+      parts.push(`in ${ms.join(', ')}`);
+    }
+    // Day of week
+    if (dow !== '*') {
+      if (dow === '1-5') parts.push('<strong>weekdays only</strong>');
+      else if (dow === '6,0' || dow === '0,6') parts.push('<strong>weekends only</strong>');
+      else {
+        const ds = dow.split(',').map(d => `<strong>${days[parseInt(d)]||d}</strong>`);
+        parts.push(`on ${ds.join(', ')}`);
+      }
+    }
+    return parts.join(', ').replace(/^at /, 'At ') || 'Every minute, every day.';
+  }
+
+  function renderNextRuns(min, hour, dom, month, dow) {
+    const container = document.getElementById('next-runs');
+    const now = new Date();
+    const runs = [];
+    let d = new Date(now);
+    d.setSeconds(0, 0);
+    d.setMinutes(d.getMinutes() + 1);
+    let attempts = 0;
+    while (runs.length < 10 && attempts < 50000) {
+      attempts++;
+      if (matchesCron(d, min, hour, dom, month, dow)) {
+        runs.push(new Date(d));
+      }
+      d.setMinutes(d.getMinutes() + 1);
+    }
+    container.innerHTML = runs.map((r, i) => {
+      const diff = r - now;
+      const diffMin = Math.round(diff / 60000);
+      let rel = diffMin < 60 ? `in ${diffMin} min` : diffMin < 1440 ? `in ${Math.round(diffMin/60)}h` : `in ${Math.round(diffMin/1440)}d`;
+      return `<div class="run-item"><span class="run-num">${i+1}</span><span class="run-date">${r.toUTCString().replace(' GMT','')}</span><span class="run-rel">${rel}</span></div>`;
+    }).join('');
+    if (!runs.length) container.innerHTML = '<div style="font-size:13px;color:var(--slate);padding:10px 0;">Could not compute next runs — check your expression.</div>';
+  }
+
+  function matchesCron(d, min, hour, dom, month, dow) {
+    return matchField(d.getUTCMinutes(), min, 0, 59) &&
+           matchField(d.getUTCHours(), hour, 0, 23) &&
+           matchField(d.getUTCDate(), dom, 1, 31) &&
+           matchField(d.getUTCMonth()+1, month, 1, 12) &&
+           matchField(d.getUTCDay(), dow, 0, 7);
+  }
+
+  function matchField(val, expr, min, max) {
+    if (expr === '*' || expr === '?') return true;
+    if (expr === 'L') return true; // simplified
+    const parts = expr.split(',');
+    for (const part of parts) {
+      if (part.includes('/')) {
+        const [range, step] = part.split('/');
+        const s = parseInt(step);
+        const start = range === '*' ? min : parseInt(range.split('-')[0]);
+        const end = range === '*' ? max : (range.includes('-') ? parseInt(range.split('-')[1]) : max);
+        for (let i = start; i <= end; i += s) if (i === val) return true;
+      } else if (part.includes('-')) {
+        const [lo, hi] = part.split('-').map(Number);
+        if (val >= lo && val <= hi) return true;
+        if (val === 0 && hi === 7) return true; // Sunday = 0 or 7
+      } else {
+        const n = parseInt(part);
+        if (n === val) return true;
+        if (n === 7 && val === 0) return true; // Sunday
+      }
+    }
+    return false;
+  }
+
+  function copyExpr() {
+    const expr = document.getElementById('manual-input').value || '* * * * *';
+    navigator.clipboard.writeText(expr).then(showToast);
+  }
+
+  function showToast() { const t=document.getElementById('toast'); t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2500); }
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+
+  buildPresets();
+  buildExpr();
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

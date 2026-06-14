@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+    <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>GPA Calculator – Weighted & Cumulative GPA | SmartCalcly</title>
+    <meta name="description" content="Calculate your GPA instantly. Weighted GPA, cumulative GPA, semester GPA. Convert letter grades to GPA. Free online GPA calculator for high school and college."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+    <style>
+      *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+      :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#ECFDF5;--amber:#D97706;--red:#DC2626;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+      body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+      header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+      .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}.logo span{color:#60A5FA;}
+      nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}nav a:hover{color:var(--white);}
+      .hero{background:linear-gradient(135deg,var(--navy),var(--navy-mid));color:var(--white);padding:52px 24px 40px;text-align:center;}
+      .eyebrow{display:inline-block;background:rgba(37,99,235,.2);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+      .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin-bottom:14px;}
+      .hero h1 em{font-style:normal;color:#60A5FA;}
+      .hero p{color:#94A3B8;font-size:16px;max-width:520px;margin:0 auto;}
+      .container{max-width:860px;margin:0 auto;padding:0 20px;}
+      .section{padding:40px 0;}
+      .card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;}
+      /* Tabs */
+      .tabs{display:flex;gap:4px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:4px;margin-bottom:20px;}
+      .tab{flex:1;padding:10px;text-align:center;font-size:14px;font-weight:500;border-radius:var(--radius-sm);cursor:pointer;color:var(--slate);}
+      .tab.active{background:var(--blue);color:var(--white);}
+      .tab:hover:not(.active){background:var(--slate-light);}
+      .pane{display:none;}.pane.active{display:block;}
+      /* Course row */
+      .course-row{display:grid;grid-template-columns:1fr 120px 100px auto;gap:10px;align-items:center;margin-bottom:10px;}
+      @media(max-width:560px){.course-row{grid-template-columns:1fr 90px auto;}}
+      input[type=text],select,input[type=number]{border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:9px 12px;font-size:14px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;width:100%;transition:border-color .15s;}
+      input:focus,select:focus{border-color:var(--blue);}
+      .del-btn{width:32px;height:32px;border:none;background:none;color:#DC2626;cursor:pointer;font-size:18px;flex-shrink:0;}
+      .add-btn{border:1.5px dashed var(--border);border-radius:var(--radius-sm);padding:9px;font-size:13px;color:var(--slate);background:none;cursor:pointer;width:100%;transition:all .15s;}
+      .add-btn:hover{border-color:var(--blue);color:var(--blue);}
+      .calc-btn{width:100%;background:var(--blue);color:var(--white);border:none;border-radius:var(--radius-sm);padding:12px;font-size:15px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;margin-top:10px;}
+      .calc-btn:hover{background:#1D4ED8;}
+      /* Result */
+      .gpa-display{text-align:center;padding:28px;background:var(--green-light);border:2px solid #6EE7B7;border-radius:var(--radius);}
+      .gpa-num{font-family:'DM Serif Display',serif;font-size:72px;color:var(--green);line-height:1;}
+      .gpa-label{font-size:14px;color:var(--slate);margin-top:6px;}
+      .gpa-letter{font-size:24px;font-weight:700;color:var(--green);margin-top:4px;}
+      .stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;}
+      @media(max-width:480px){.stat-grid{grid-template-columns:1fr 1fr;}}
+      .stat-box{background:var(--slate-light);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;text-align:center;}
+      .stat-val{font-family:'DM Serif Display',serif;font-size:24px;color:var(--text);}
+      .stat-lbl{font-size:11px;font-weight:500;color:var(--slate);text-transform:uppercase;letter-spacing:.5px;margin-top:2px;}
+      /* Grade table */
+      .grade-table{width:100%;border-collapse:collapse;font-size:13px;}
+      .grade-table th{padding:8px 10px;text-align:left;font-size:11px;font-weight:600;text-transform:uppercase;color:var(--slate);border-bottom:2px solid var(--border);}
+      .grade-table td{padding:8px 10px;border-bottom:1px solid var(--border);}
+      footer{background:var(--navy);color:#94A3B8;padding:32px 24px 16px;margin-top:40px;}
+      .footer-bottom{border-top:1px solid #1E3A5F;padding-top:14px;text-align:center;font-size:12px;margin-top:16px;}
+    </style>
+</head>
+<body>
+<header>
+  <a href="/" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/">Home</a><a href="/percentage-calculator.html">Percentage</a><a href="/age-calculator.html">Age Calc</a><a href="/calorie-calculator.html">Calorie</a></nav>
+</header>
+<div class="hero">
+  <div class="eyebrow">GPA Calculator</div>
+  <h1>Calculate Your <em>GPA</em> Instantly</h1>
+  <p>Semester GPA, cumulative GPA, weighted GPA — all in one free calculator. Enter grades & credits below.</p>
+</div>
+<div class="container">
+  <div class="section">
+    <div class="tabs">
+      <div class="tab active" onclick="switchTab('semester',this)">📚 Semester GPA</div>
+      <div class="tab" onclick="switchTab('cumulative',this)">📊 Cumulative GPA</div>
+      <div class="tab" onclick="switchTab('target',this)">🎯 Target GPA</div>
+    </div>
+
+    <!-- Semester GPA -->
+    <div class="pane active" id="pane-semester">
+      <div class="card">
+        <div style="display:grid;grid-template-columns:1fr 120px 100px 32px;gap:10px;margin-bottom:8px;">
+          <span style="font-size:12px;font-weight:600;color:var(--slate);">Course Name</span>
+          <span style="font-size:12px;font-weight:600;color:var(--slate);">Grade</span>
+          <span style="font-size:12px;font-weight:600;color:var(--slate);">Credits</span>
+          <span></span>
+        </div>
+        <div id="sem-rows"></div>
+        <button class="add-btn" onclick="addRow('sem')">+ Add Course</button>
+        <button class="calc-btn" onclick="calcSem()">Calculate GPA</button>
+      </div>
+      <div id="sem-result" style="display:none;">
+        <div class="gpa-display">
+          <div class="gpa-num" id="sem-gpa">0.00</div>
+          <div class="gpa-label">Semester GPA</div>
+          <div class="gpa-letter" id="sem-letter">—</div>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-box"><div class="stat-val" id="sem-credits">0</div><div class="stat-lbl">Total Credits</div></div>
+          <div class="stat-box"><div class="stat-val" id="sem-points">0</div><div class="stat-lbl">Grade Points</div></div>
+          <div class="stat-box"><div class="stat-val" id="sem-courses">0</div><div class="stat-lbl">Courses</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cumulative GPA -->
+    <div class="pane" id="pane-cumulative">
+      <div class="card">
+        <div id="cum-rows"></div>
+        <button class="add-btn" onclick="addCumRow()">+ Add Semester</button>
+        <button class="calc-btn" onclick="calcCum()">Calculate Cumulative GPA</button>
+      </div>
+      <div id="cum-result" style="display:none;">
+        <div class="gpa-display">
+          <div class="gpa-num" id="cum-gpa">0.00</div>
+          <div class="gpa-label">Cumulative GPA</div>
+          <div class="gpa-letter" id="cum-letter">—</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Target GPA -->
+    <div class="pane" id="pane-target">
+      <div class="card">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+          <div><label style="font-size:13px;font-weight:500;color:var(--slate);display:block;margin-bottom:8px;">Current GPA</label><input type="number" id="tgt-cur" value="3.2" step="0.01" min="0" max="4" placeholder="e.g. 3.2"/></div>
+          <div><label style="font-size:13px;font-weight:500;color:var(--slate);display:block;margin-bottom:8px;">Credits Completed</label><input type="number" id="tgt-done" value="60" placeholder="e.g. 60"/></div>
+          <div><label style="font-size:13px;font-weight:500;color:var(--slate);display:block;margin-bottom:8px;">Credits Remaining</label><input type="number" id="tgt-rem" value="30" placeholder="e.g. 30"/></div>
+          <div><label style="font-size:13px;font-weight:500;color:var(--slate);display:block;margin-bottom:8px;">Target Cumulative GPA</label><input type="number" id="tgt-goal" value="3.5" step="0.01" min="0" max="4" placeholder="e.g. 3.5"/></div>
+        </div>
+        <button class="calc-btn" onclick="calcTarget()">Calculate Required GPA</button>
+      </div>
+      <div id="tgt-result" style="display:none;" class="gpa-display">
+        <div class="gpa-num" id="tgt-needed">—</div>
+        <div class="gpa-label" id="tgt-label">GPA needed in remaining credits</div>
+      </div>
+    </div>
+
+    <!-- Grade reference table -->
+    <div class="card">
+      <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">📖 Grade Point Reference</h3>
+      <table class="grade-table">
+        <thead><tr><th>Letter Grade</th><th>GPA Points</th><th>Percentage</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><strong>A+</strong></td><td>4.0</td><td>97–100%</td><td>Exceptional</td></tr>
+          <tr><td><strong>A</strong></td><td>4.0</td><td>93–96%</td><td>Excellent</td></tr>
+          <tr><td><strong>A-</strong></td><td>3.7</td><td>90–92%</td><td>Very Good</td></tr>
+          <tr><td><strong>B+</strong></td><td>3.3</td><td>87–89%</td><td>Good</td></tr>
+          <tr><td><strong>B</strong></td><td>3.0</td><td>83–86%</td><td>Above Average</td></tr>
+          <tr><td><strong>B-</strong></td><td>2.7</td><td>80–82%</td><td>Average</td></tr>
+          <tr><td><strong>C+</strong></td><td>2.3</td><td>77–79%</td><td>Below Average</td></tr>
+          <tr><td><strong>C</strong></td><td>2.0</td><td>73–76%</td><td>Satisfactory</td></tr>
+          <tr><td><strong>C-</strong></td><td>1.7</td><td>70–72%</td><td>Passing</td></tr>
+          <tr><td><strong>D+</strong></td><td>1.3</td><td>67–69%</td><td>Poor</td></tr>
+          <tr><td><strong>D</strong></td><td>1.0</td><td>63–66%</td><td>Barely Passing</td></tr>
+          <tr><td><strong>F</strong></td><td>0.0</td><td>0–59%</td><td>Failing</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<footer><div style="max-width:1100px;margin:0 auto;">
+  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
+  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+</div></footer>
+<script>
+const GRADE_POINTS={'A+':4.0,'A':4.0,'A-':3.7,'B+':3.3,'B':3.0,'B-':2.7,'C+':2.3,'C':2.0,'C-':1.7,'D+':1.3,'D':1.0,'D-':0.7,'F':0.0};
+const GRADES=Object.keys(GRADE_POINTS);
+const COURSES=['English Composition','Mathematics','History','Biology','Chemistry','Physics','Psychology','Economics','Computer Science','Art History','Philosophy','Political Science'];
+
+function gradeSelect(val='A'){
+  return `<select style="width:100%">${GRADES.map(g=>`<option value="${g}"${g===val?' selected':''}>${g} (${GRADE_POINTS[g].toFixed(1)})</option>`).join('')}</select>`;
+}
+
+let semCount=0;
+function addRow(type,name='',grade='A',credits=3){
+  semCount++;
+  const div=document.createElement('div');div.className='course-row';
+  div.innerHTML=`<input type="text" value="${name||COURSES[(semCount-1)%COURSES.length]}" placeholder="Course name"/>${gradeSelect(grade)}<input type="number" value="${credits}" min="0" max="6" step="0.5" placeholder="Credits"/><button class="del-btn" onclick="this.parentElement.remove()">×</button>`;
+  document.getElementById('sem-rows').appendChild(div);
+}
+
+function calcSem(){
+  const rows=document.querySelectorAll('#sem-rows .course-row');
+  let totalPoints=0,totalCredits=0;
+  rows.forEach(row=>{
+    const grade=row.querySelector('select').value;
+    const credits=parseFloat(row.querySelectorAll('input')[1].value)||0;
+    totalPoints+=GRADE_POINTS[grade]*credits;
+    totalCredits+=credits;
+  });
+  if(!totalCredits)return;
+  const gpa=totalPoints/totalCredits;
+  document.getElementById('sem-gpa').textContent=gpa.toFixed(2);
+  document.getElementById('sem-letter').textContent=gpa>=3.9?'A+':gpa>=3.7?'A-':gpa>=3.3?'B+':gpa>=3.0?'B':gpa>=2.7?'B-':gpa>=2.3?'C+':gpa>=2.0?'C':gpa>=1.7?'C-':gpa>=1.0?'D':'F';
+  document.getElementById('sem-credits').textContent=totalCredits;
+  document.getElementById('sem-points').textContent=totalPoints.toFixed(1);
+  document.getElementById('sem-courses').textContent=rows.length;
+  document.getElementById('sem-result').style.display='block';
+}
+
+// Cumulative
+let cumCount=0;
+function addCumRow(gpa='',credits=''){
+  cumCount++;
+  const div=document.createElement('div');div.className='course-row';
+  div.style.gridTemplateColumns='auto 1fr 1fr 32px';
+  div.innerHTML=`<span style="font-weight:600;color:var(--slate);font-size:13px;">Sem ${cumCount}</span><input type="number" value="${gpa||''}" step="0.01" min="0" max="4" placeholder="GPA (e.g. 3.4)"/><input type="number" value="${credits||''}" placeholder="Credits" min="0"/><button class="del-btn" onclick="this.parentElement.remove();renumberCum()">×</button>`;
+  document.getElementById('cum-rows').appendChild(div);
+}
+function renumberCum(){document.querySelectorAll('#cum-rows .course-row').forEach((r,i)=>{r.querySelector('span').textContent='Sem '+(i+1);});}
+function calcCum(){
+  const rows=document.querySelectorAll('#cum-rows .course-row');
+  let tp=0,tc=0;
+  rows.forEach(row=>{
+    const inputs=row.querySelectorAll('input');
+    const g=parseFloat(inputs[0].value)||0,c=parseFloat(inputs[1].value)||0;
+    tp+=g*c;tc+=c;
+  });
+  if(!tc)return;
+  const gpa=tp/tc;
+  document.getElementById('cum-gpa').textContent=gpa.toFixed(2);
+  document.getElementById('cum-letter').textContent=gpa>=3.9?'A+':gpa>=3.7?'A-':gpa>=3.3?'B+':gpa>=3.0?'B':gpa>=2.7?'B-':gpa>=2.3?'C+':gpa>=2.0?'C':gpa>=1.7?'C-':gpa>=1.0?'D':'F';
+  document.getElementById('cum-result').style.display='block';
+}
+
+function calcTarget(){
+  const cur=parseFloat(document.getElementById('tgt-cur').value)||0;
+  const done=parseFloat(document.getElementById('tgt-done').value)||0;
+  const rem=parseFloat(document.getElementById('tgt-rem').value)||0;
+  const goal=parseFloat(document.getElementById('tgt-goal').value)||0;
+  if(!rem)return;
+  const needed=(goal*(done+rem)-cur*done)/rem;
+  const el=document.getElementById('tgt-needed');
+  el.textContent=needed>4?'> 4.0 (Not possible)':needed<0?'Already achieved!':needed.toFixed(2);
+  document.getElementById('tgt-result').style.display='block';
+}
+
+function switchTab(id,btn){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.pane').forEach(p=>p.classList.remove('active'));
+  document.getElementById('pane-'+id).classList.add('active');
+}
+
+// Initialize with sample rows
+addRow('sem','English 101','A',3);addRow('sem','Calculus I','B+',4);addRow('sem','History 201','A-',3);
+addCumRow(3.5,15);addCumRow(3.2,18);addCumRow(3.7,16);
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js');</script>
+</body></html>

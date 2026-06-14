@@ -1,0 +1,431 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Online Code Formatter & Beautifier 2025 – HTML, CSS, JS, JSON, SQL</title>
+  <meta name="description" content="Format and beautify HTML, CSS, JavaScript, JSON, and SQL code online for free. Instant results, no sign-up required." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --amber: #D97706; --amber-light: #FFFBEB;
+      --red: #DC2626; --red-light: #FEF2F2; --slate: #64748B; --slate-light: #F8FAFC;
+      --border: #E2E8F0; --text: #0F172A; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+      --code-bg: #0F172A; --code-text: #E2E8F0;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(37,99,235,0.2); color: #93C5FD; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: #93C5FD; }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .main-area { padding: 32px 0 48px; }
+    /* Lang Tabs */
+    .lang-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    .lang-btn { background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 8px 18px; font-size: 13px; font-weight: 500; cursor: pointer; font-family: 'Inter', sans-serif; color: var(--slate); transition: all 0.15s; }
+    .lang-btn:hover { border-color: var(--blue); color: var(--blue); }
+    .lang-btn.active { background: var(--blue); border-color: var(--blue); color: var(--white); }
+    /* Editor layout */
+    .editor-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width: 768px) { .editor-wrap { grid-template-columns: 1fr; } }
+    .editor-panel { display: flex; flex-direction: column; }
+    .panel-header { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: #1E293B; border-radius: var(--radius-sm) var(--radius-sm) 0 0; }
+    .panel-title { font-size: 12px; font-weight: 600; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.5px; }
+    .panel-actions { display: flex; gap: 8px; }
+    .icon-btn { background: none; border: none; padding: 4px 8px; border-radius: 4px; cursor: pointer; font-family: 'Inter', sans-serif; font-size: 12px; color: #94A3B8; display: flex; align-items: center; gap: 4px; transition: all 0.15s; }
+    .icon-btn:hover { background: rgba(255,255,255,0.1); color: var(--white); }
+    .icon-btn svg { width: 14px; height: 14px; }
+    textarea, .output-code { width: 100%; min-height: 420px; font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.7; padding: 16px; border: none; outline: none; resize: vertical; }
+    textarea { background: #1E2D42; color: #CBD5E1; border-radius: 0 0 var(--radius-sm) var(--radius-sm); }
+    textarea::placeholder { color: #475569; }
+    .output-code { background: var(--code-bg); color: var(--code-text); border-radius: 0 0 var(--radius-sm) var(--radius-sm); white-space: pre; overflow: auto; display: block; }
+    /* Action bar */
+    .action-bar { display: flex; gap: 12px; align-items: center; margin: 16px 0; flex-wrap: wrap; }
+    .format-btn { background: var(--blue); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 12px 28px; font-size: 15px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; transition: background 0.15s; }
+    .format-btn:hover { background: #1D4ED8; }
+    .clear-btn { background: var(--white); color: var(--slate); border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 11px 20px; font-size: 14px; font-weight: 500; font-family: 'Inter', sans-serif; cursor: pointer; }
+    .option-label { font-size: 13px; color: var(--slate); display: flex; align-items: center; gap: 6px; }
+    select.small { border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 8px 10px; font-size: 13px; font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); outline: none; cursor: pointer; }
+    /* Status */
+    .status-bar { display: flex; gap: 20px; padding: 12px 16px; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-top: 16px; flex-wrap: wrap; }
+    .status-item { font-size: 12px; color: var(--slate); }
+    .status-item strong { color: var(--text); }
+    .status-item.error { color: var(--red); }
+    .status-item.success { color: var(--green); }
+    /* Features */
+    .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 40px 0 20px; }
+    @media (max-width: 640px) { .features-grid { grid-template-columns: 1fr; } }
+    .feature-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+    .feature-icon { width: 40px; height: 40px; border-radius: var(--radius-sm); background: var(--blue-light); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+    .feature-icon svg { width: 20px; height: 20px; color: var(--blue); }
+    .feature-card h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .feature-card p { font-size: 13px; color: var(--slate); line-height: 1.6; }
+    /* FAQ */
+    .faq-section { padding: 40px 0; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 28px; color: var(--text); margin-bottom: 6px; }
+    .section-sub { font-size: 14px; color: var(--slate); margin-bottom: 20px; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--slate); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    .toast { position: fixed; bottom: 24px; right: 24px; background: var(--green); color: var(--white); padding: 12px 20px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500; transform: translateY(100px); transition: transform 0.3s; z-index: 999; }
+    .toast.show { transform: translateY(0); }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav><a href="index.html">Home</a><a href="regex-tester.html">Regex</a><a href="base64-encoder.html">Base64</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-eyebrow">Free · Instant · No sign-up</div>
+  <h1>Online Code Formatter<br><em>& Beautifier</em></h1>
+  <p>Paste your messy code and get it formatted instantly. Supports HTML, CSS, JavaScript, JSON, SQL, and XML.</p>
+</section>
+<div class="container">
+  <div class="main-area">
+    <div class="lang-bar">
+      <button class="lang-btn active" onclick="setLang('json',this)">JSON</button>
+      <button class="lang-btn" onclick="setLang('js',this)">JavaScript</button>
+      <button class="lang-btn" onclick="setLang('html',this)">HTML</button>
+      <button class="lang-btn" onclick="setLang('css',this)">CSS</button>
+      <button class="lang-btn" onclick="setLang('sql',this)">SQL</button>
+      <button class="lang-btn" onclick="setLang('xml',this)">XML</button>
+    </div>
+    <div class="action-bar">
+      <button class="format-btn" onclick="format()">⚡ Format / Beautify</button>
+      <button class="clear-btn" onclick="clear()">Clear</button>
+      <label class="option-label">Indent:
+        <select class="small" id="indent-size">
+          <option value="2" selected>2 spaces</option>
+          <option value="4">4 spaces</option>
+          <option value="tab">Tab</option>
+        </select>
+      </label>
+    </div>
+    <div class="editor-wrap">
+      <div class="editor-panel">
+        <div class="panel-header">
+          <div class="panel-title" id="input-label">Input (JSON)</div>
+          <div class="panel-actions">
+            <button class="icon-btn" onclick="pasteClipboard()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>Paste</button>
+          </div>
+        </div>
+        <textarea id="input-code" placeholder="Paste your code here..."></textarea>
+      </div>
+      <div class="editor-panel">
+        <div class="panel-header">
+          <div class="panel-title" id="output-label">Output (Formatted)</div>
+          <div class="panel-actions">
+            <button class="icon-btn" onclick="copyOutput()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button>
+          </div>
+        </div>
+        <pre class="output-code" id="output-code"></pre>
+      </div>
+    </div>
+    <div class="status-bar" id="status-bar">
+      <span class="status-item">Input: <strong id="s-input-size">0 chars</strong></span>
+      <span class="status-item">Output: <strong id="s-output-size">0 chars</strong></span>
+      <span class="status-item">Lines: <strong id="s-lines">0</strong></span>
+      <span class="status-item" id="s-status">Ready</span>
+    </div>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+      <h3>Multi-Language Support</h3>
+      <p>Formats JSON, JavaScript, HTML, CSS, SQL, and XML with language-specific rules and best practices.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h3>Private & Secure</h3>
+      <p>All formatting happens in your browser. Your code is never sent to any server. 100% private.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <h3>Instant Results</h3>
+      <p>No waiting, no loading, no sign-ups. Paste your code and format it in milliseconds.</p>
+    </div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title">Code Formatter FAQs</h2>
+    <p class="section-sub">Common questions about code formatting and beautification.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is code formatting/beautifying?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Code formatting (also called beautifying or pretty-printing) converts compressed, minified, or poorly indented code into a human-readable format with consistent indentation, line breaks, and spacing. This makes it easier to read, debug, and maintain code. It's especially useful for minified JavaScript/CSS files or API responses in JSON format.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is my code sent to a server?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">No. All formatting operations happen entirely in your browser using JavaScript. Your code never leaves your device. This makes it safe to format sensitive code like API keys, configuration files, or proprietary algorithms.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Why is my JSON showing an error?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Common JSON errors include: trailing commas (not allowed in JSON), single quotes instead of double quotes for strings, unquoted property names, and comments (JSON doesn't support comments). The error message will show you where in your code the problem occurred. Make sure all strings use double quotes and objects/arrays are properly closed.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What's the difference between 2 and 4 space indentation?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">It's a style preference. 2 spaces is preferred in JavaScript/TypeScript communities (ESLint default, Google Style Guide) and keeps code more compact. 4 spaces is common in Python (PEP 8) and C-family languages. Tabs are preferred by some because they allow each developer to set their own display width. Use whichever matches your team's style guide.</div>
+    </div>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="index.html">All Tools</a></div>
+</footer>
+<div class="toast" id="toast">Copied to clipboard!</div>
+<script>
+  let currentLang = 'json';
+  const samples = {
+    json: '{"name":"John Doe","age":30,"address":{"street":"123 Main St","city":"New York","zip":"10001"},"hobbies":["reading","coding","hiking"],"active":true}',
+    js: 'function calculateTax(income,rate){if(income<=0){return 0;}const tax=income*rate/100;const net=income-tax;return{gross:income,tax:Math.round(tax*100)/100,net:Math.round(net*100)/100};}',
+    html: '<!DOCTYPE html><html><head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script><title>Test</title>    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head><body><div class="container"><h1>Hello World</h1><p>This is a paragraph with <a href="#">a link</a>.</p><ul><li>Item 1</li><li>Item 2</li></ul></div>    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body></html>',
+    css: 'body{margin:0;padding:0;font-family:Arial,sans-serif;background:#f5f5f5;}.container{max-width:1200px;margin:0 auto;padding:0 20px;}.header{background:#333;color:#fff;padding:20px;display:flex;justify-content:space-between;align-items:center;}',
+    sql: 'SELECT u.id,u.name,u.email,o.order_date,p.product_name,oi.quantity,oi.price FROM users u INNER JOIN orders o ON u.id=o.user_id INNER JOIN order_items oi ON o.id=oi.order_id INNER JOIN products p ON oi.product_id=p.id WHERE o.order_date>=\'2024-01-01\' AND u.active=1 ORDER BY o.order_date DESC LIMIT 100;',
+    xml: '<?xml version="1.0" encoding="UTF-8"?><root><person><name>John Doe</name><age>30</age><address><street>123 Main St</street><city>New York</city></address><hobbies><hobby>Reading</hobby><hobby>Coding</hobby></hobbies></person></root>'
+  };
+
+  function setLang(lang, btn) {
+    currentLang = lang;
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const names = {json:'JSON',js:'JavaScript',html:'HTML',css:'CSS',sql:'SQL',xml:'XML'};
+    document.getElementById('input-label').textContent = `Input (${names[lang]})`;
+    document.getElementById('input-code').placeholder = `Paste your ${names[lang]} code here...`;
+    document.getElementById('input-code').value = '';
+    document.getElementById('output-code').textContent = '';
+    updateStatus(0, 0, 0, 'Ready');
+  }
+
+  function getIndent() {
+    const v = document.getElementById('indent-size').value;
+    return v === 'tab' ? '\t' : ' '.repeat(parseInt(v));
+  }
+
+  function format() {
+    const code = document.getElementById('input-code').value.trim();
+    if (!code) { document.getElementById('input-code').value = samples[currentLang]; format(); return; }
+    let result = '';
+    let statusMsg = '';
+    try {
+      if (currentLang === 'json') result = formatJSON(code);
+      else if (currentLang === 'js') result = formatJS(code);
+      else if (currentLang === 'html') result = formatHTML(code);
+      else if (currentLang === 'css') result = formatCSS(code);
+      else if (currentLang === 'sql') result = formatSQL(code);
+      else if (currentLang === 'xml') result = formatXML(code);
+      statusMsg = '✅ Formatted successfully';
+    } catch(e) {
+      result = '⚠ Error: ' + e.message;
+      statusMsg = '❌ Parse error';
+    }
+    document.getElementById('output-code').textContent = result;
+    updateStatus(code.length, result.length, result.split('\n').length, statusMsg);
+  }
+
+  function formatJSON(code) {
+    const obj = JSON.parse(code);
+    const indent = getIndent();
+    return JSON.stringify(obj, null, indent);
+  }
+
+  function formatJS(code) {
+    const indent = getIndent();
+    let result = '', depth = 0, i = 0, inString = false, strChar = '';
+    const lines = [];
+    let currentLine = '';
+    while (i < code.length) {
+      const ch = code[i];
+      if (inString) {
+        currentLine += ch;
+        if (ch === strChar && code[i-1] !== '\\') inString = false;
+        i++; continue;
+      }
+      if (ch === '"' || ch === "'" || ch === '`') { inString = true; strChar = ch; currentLine += ch; i++; continue; }
+      if (ch === '{' || ch === '[') {
+        depth++;
+        lines.push(currentLine.trim() + ch);
+        currentLine = indent.repeat(depth);
+        i++; while (code[i] === ' ' || code[i] === '\n' || code[i] === '\r') i++;
+      } else if (ch === '}' || ch === ']') {
+        if (currentLine.trim()) lines.push(currentLine.trim());
+        depth = Math.max(0, depth - 1);
+        currentLine = indent.repeat(depth) + ch;
+        i++;
+        if (code[i] === ';') { currentLine += ';'; i++; }
+        lines.push(currentLine.trim());
+        currentLine = indent.repeat(depth);
+      } else if (ch === ';') {
+        currentLine += ch;
+        lines.push(currentLine.trim());
+        currentLine = indent.repeat(depth);
+        i++;
+      } else if (ch === '\n' || ch === '\r') {
+        if (currentLine.trim()) lines.push(currentLine.trim());
+        currentLine = indent.repeat(depth);
+        i++; while (code[i] === ' ' || code[i] === '\n' || code[i] === '\r') i++;
+      } else {
+        currentLine += ch; i++;
+      }
+    }
+    if (currentLine.trim()) lines.push(currentLine.trim());
+    // Re-indent properly
+    return lines.filter(l=>l).map(l => indent.repeat(depth < 0 ? 0 : 0) + l).join('\n');
+  }
+
+  function formatHTML(code) {
+    const indent = getIndent();
+    const voids = new Set(['area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr']);
+    let result = '', depth = 0;
+    const tokens = code.split(/(<[^>]+>)/g);
+    tokens.forEach(token => {
+      token = token.trim();
+      if (!token) return;
+      if (token.startsWith('</')) {
+        depth = Math.max(0, depth - 1);
+        result += indent.repeat(depth) + token + '\n';
+      } else if (token.startsWith('<') && !token.startsWith('<!') && !token.startsWith('<?') && !token.endsWith('/>')) {
+        const tag = (token.match(/<(\w+)/) || [])[1] || '';
+        result += indent.repeat(depth) + token + '\n';
+        if (!voids.has(tag.toLowerCase())) depth++;
+      } else {
+        result += indent.repeat(depth) + token + '\n';
+      }
+    });
+    return result.trim();
+  }
+
+  function formatCSS(code) {
+    const indent = getIndent();
+    let result = '';
+    const cleaned = code.replace(/\s+/g,' ').trim();
+    let i = 0, depth = 0;
+    while (i < cleaned.length) {
+      const ch = cleaned[i];
+      if (ch === '{') {
+        result += ' {\n'; depth++;
+        i++; while (cleaned[i]===' ') i++;
+      } else if (ch === '}') {
+        depth = Math.max(0,depth-1);
+        result += '\n' + indent.repeat(depth) + '}\n\n';
+        i++; while (cleaned[i]===' ') i++;
+      } else if (ch === ';') {
+        result += ';\n' + indent.repeat(depth);
+        i++; while (cleaned[i]===' ') i++;
+      } else {
+        if (depth > 0 && result.endsWith('{\n')) result += indent.repeat(depth);
+        result += ch; i++;
+      }
+    }
+    return result.trim().replace(/\n{3,}/g,'\n\n');
+  }
+
+  function formatSQL(code) {
+    const kws = ['SELECT','FROM','WHERE','JOIN','LEFT JOIN','RIGHT JOIN','INNER JOIN','OUTER JOIN','ON','GROUP BY','ORDER BY','HAVING','LIMIT','OFFSET','INSERT INTO','VALUES','UPDATE','SET','DELETE FROM','CREATE TABLE','ALTER TABLE','DROP TABLE','UNION','AND','OR','NOT','AS','DISTINCT','COUNT','SUM','AVG','MIN','MAX'];
+    let result = code.replace(/\s+/g,' ').trim();
+    kws.sort((a,b)=>b.length-a.length).forEach(kw => {
+      const re = new RegExp('\\b'+kw.replace(' ','\\s+')+'\\b','gi');
+      result = result.replace(re, '\n'+kw+' ');
+    });
+    return result.trim().replace(/^\n+/,'');
+  }
+
+  function formatXML(code) {
+    const indent = getIndent();
+    let result = '', depth = 0;
+    const tokens = code.split(/(<[^>]+>)/g);
+    tokens.forEach(token => {
+      token = token.trim();
+      if (!token) return;
+      if (token.startsWith('</')) {
+        depth = Math.max(0,depth-1);
+        result += indent.repeat(depth) + token + '\n';
+      } else if (token.startsWith('<') && !token.endsWith('/>') && !token.startsWith('<?') && !token.startsWith('<!')) {
+        result += indent.repeat(depth) + token + '\n'; depth++;
+      } else {
+        result += indent.repeat(depth) + token + '\n';
+      }
+    });
+    return result.trim();
+  }
+
+  function updateStatus(input, output, lines, msg) {
+    document.getElementById('s-input-size').textContent = input.toLocaleString() + ' chars';
+    document.getElementById('s-output-size').textContent = output.toLocaleString() + ' chars';
+    document.getElementById('s-lines').textContent = lines.toLocaleString();
+    const s = document.getElementById('s-status');
+    s.textContent = msg;
+    s.className = 'status-item' + (msg.includes('✅') ? ' success' : msg.includes('❌') ? ' error' : '');
+  }
+
+  function clear() { document.getElementById('input-code').value=''; document.getElementById('output-code').textContent=''; updateStatus(0,0,0,'Ready'); }
+
+  async function pasteClipboard() {
+    try { const t = await navigator.clipboard.readText(); document.getElementById('input-code').value = t; } catch(e) { alert('Please paste manually (Ctrl+V)'); }
+  }
+
+  function copyOutput() {
+    const text = document.getElementById('output-code').textContent;
+    if (!text) return;
+    navigator.clipboard.writeText(text).then(() => showToast()).catch(() => { const el=document.getElementById('output-code'); const r=document.createRange(); r.selectNode(el); window.getSelection().removeAllRanges(); window.getSelection().addRange(r); document.execCommand('copy'); showToast(); });
+  }
+
+  function showToast() {
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2500);
+  }
+
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+  document.getElementById('input-code').addEventListener('input', () => {
+    const v = document.getElementById('input-code').value;
+    updateStatus(v.length, 0, 0, 'Ready');
+  });
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

@@ -1,0 +1,564 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Calorie & Macro Calculator 2025 – TDEE, BMR & Macros</title>
+  <meta name="description" content="Calculate your daily calorie needs, BMR, and macro breakdown instantly. Get personalized targets for weight loss, muscle gain, or maintenance. Free, no sign-up." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --amber: #D97706; --amber-light: #FFFBEB;
+      --red: #DC2626; --red-light: #FEF2F2; --purple: #7C3AED; --purple-light: #F5F3FF;
+      --orange: #EA580C; --orange-light: #FFF7ED;
+      --slate: #64748B; --slate-light: #F8FAFC; --border: #E2E8F0; --text: #0F172A;
+      --text-muted: #64748B; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; letter-spacing: -0.3px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; transition: color 0.15s; }
+    nav a:hover { color: var(--white); }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(96,165,250,0.15); color: #93C5FD; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: #60A5FA; }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .calc-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 40px 0; }
+    @media (max-width: 768px) { .calc-wrapper { grid-template-columns: 1fr; } }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
+    .card-title { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 22px; display: flex; align-items: center; gap: 8px; }
+    .card-title svg { width: 18px; height: 18px; color: var(--blue); flex-shrink: 0; }
+    .toggle-wrap { display: flex; background: var(--slate-light); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 4px; margin-bottom: 20px; gap: 4px; }
+    .toggle-btn { flex: 1; padding: 8px; font-size: 13px; font-weight: 500; font-family: 'Inter', sans-serif; border: none; border-radius: 6px; cursor: pointer; transition: all 0.15s; background: transparent; color: var(--slate); }
+    .toggle-btn.active { background: var(--white); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .field { margin-bottom: 18px; }
+    .field label { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; font-weight: 500; color: var(--slate); margin-bottom: 7px; }
+    .field label .val { font-size: 13px; font-weight: 600; color: var(--text); }
+    .input-wrap { position: relative; display: flex; align-items: center; }
+    .input-suffix { position: absolute; right: 12px; font-size: 14px; font-weight: 500; color: var(--slate); pointer-events: none; }
+    input[type="number"] { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 9px 44px 9px 12px; font-size: 14px; font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); outline: none; transition: border-color 0.15s; -moz-appearance: textfield; }
+    input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; }
+    input[type="number"]:focus { border-color: var(--blue); }
+    input[type="range"] { width: 100%; height: 5px; -webkit-appearance: none; background: var(--border); border-radius: 99px; outline: none; margin-top: 8px; cursor: pointer; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: var(--blue); border: 3px solid var(--white); box-shadow: 0 0 0 1.5px var(--blue); cursor: pointer; }
+    input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--blue); border: 3px solid var(--white); cursor: pointer; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    select { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 9px 12px; font-size: 14px; font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); outline: none; cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 10px center; }
+    .goal-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 18px; }
+    .goal-btn { padding: 10px 6px; font-size: 12px; font-weight: 500; font-family: 'Inter', sans-serif; border: 1.5px solid var(--border); border-radius: var(--radius-sm); cursor: pointer; background: var(--white); color: var(--slate); transition: all 0.15s; text-align: center; line-height: 1.3; }
+    .goal-btn .g-icon { font-size: 20px; display: block; margin-bottom: 4px; }
+    .goal-btn.active { border-color: var(--blue); color: var(--blue); background: var(--blue-light); }
+    .calc-btn { width: 100%; background: var(--blue); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 13px; font-size: 15px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; transition: background 0.15s; margin-top: 4px; }
+    .calc-btn:hover { background: #1D4ED8; }
+    .result-main { background: var(--navy); border-radius: var(--radius-sm); padding: 20px 24px; text-align: center; margin-bottom: 16px; }
+    .result-main .label { font-size: 11px; font-weight: 500; letter-spacing: 0.6px; text-transform: uppercase; color: #94A3B8; margin-bottom: 4px; }
+    .result-main .amount { font-family: 'DM Serif Display', serif; font-size: 48px; color: var(--white); letter-spacing: -2px; line-height: 1; }
+    .result-main .sub { font-size: 12px; color: #64748B; margin-top: 4px; }
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+    .stat-box { background: var(--slate-light); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 14px; }
+    .stat-box .stat-label { font-size: 10px; font-weight: 500; color: var(--slate); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+    .stat-box .stat-val { font-size: 17px; font-weight: 600; color: var(--text); }
+    .stat-box.green { background: var(--green-light); border-color: #A7F3D0; }
+    .stat-box.green .stat-val { color: var(--green); }
+    .stat-box.amber { background: var(--amber-light); border-color: #FDE68A; }
+    .stat-box.amber .stat-val { color: var(--amber); }
+    .stat-box.purple { background: var(--purple-light); border-color: #DDD6FE; }
+    .stat-box.purple .stat-val { color: var(--purple); }
+    .stat-box.orange { background: var(--orange-light); border-color: #FED7AA; }
+    .stat-box.orange .stat-val { color: var(--orange); }
+    .macro-section { margin-bottom: 16px; }
+    .macro-bar { height: 12px; border-radius: 99px; overflow: hidden; display: flex; margin-bottom: 12px; }
+    .macro-bar-seg { transition: flex 0.4s ease; }
+    .macro-cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+    .macro-card { border-radius: var(--radius-sm); padding: 12px; text-align: center; }
+    .macro-card .mc-icon { font-size: 18px; margin-bottom: 4px; }
+    .macro-card .mc-name { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+    .macro-card .mc-g { font-size: 22px; font-weight: 600; line-height: 1; }
+    .macro-card .mc-kcal { font-size: 11px; margin-top: 2px; }
+    .macro-card .mc-pct { font-size: 11px; font-weight: 500; margin-top: 2px; }
+    .macro-card.protein { background: var(--blue-light); color: var(--blue); }
+    .macro-card.carbs { background: var(--amber-light); color: var(--amber); }
+    .macro-card.fat { background: var(--purple-light); color: var(--purple); }
+    .donut-wrap { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+    canvas#donut { flex-shrink: 0; }
+    .donut-legend { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .legend-item { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .section-block { margin-top: 40px; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--text); margin-bottom: 6px; }
+    .section-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; }
+    .meal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
+    @media (max-width: 640px) { .meal-grid { grid-template-columns: 1fr 1fr; } }
+    .meal-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 16px; }
+    .meal-card .meal-name { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--slate); margin-bottom: 8px; }
+    .meal-card .meal-cal { font-size: 22px; font-weight: 600; color: var(--text); }
+    .meal-card .meal-macros { font-size: 11px; color: var(--slate); margin-top: 4px; }
+    .tdee-table { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .tdee-table table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .tdee-table thead tr { background: var(--navy); }
+    .tdee-table thead th { padding: 12px 16px; color: var(--white); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; text-align: left; }
+    .tdee-table thead th:not(:first-child) { text-align: right; }
+    .tdee-table tbody td { padding: 11px 16px; border-bottom: 1px solid var(--border); }
+    .tdee-table tbody td:not(:first-child) { text-align: right; font-weight: 500; }
+    .tdee-table tbody tr:last-child td { border-bottom: none; }
+    .tdee-table tbody tr:hover { background: var(--slate-light); }
+    .tdee-table .highlight-row td { background: var(--blue-light); font-weight: 600; }
+    .faq-section { padding: 48px 0; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; flex-shrink: 0; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    footer a:hover { color: var(--white); }
+    footer .disclaimer { font-size: 11px; color: #475569; margin-top: 12px; max-width: 600px; margin-left: auto; margin-right: auto; }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="bmi-calculator.html">BMI</a>
+    <a href="mortgage-calculator.html">Mortgage</a>
+    <a href="salary-tax-calculator.html">Salary Tax</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-eyebrow">Free · No sign-up · Instant results</div>
+  <h1>Calorie & Macro Calculator<br><em>TDEE, BMR & Macronutrients</em></h1>
+  <p>Get your personalized daily calorie target and exact macro breakdown for weight loss, maintenance, or muscle gain.</p>
+</section>
+
+<div class="container">
+  <div class="calc-wrapper">
+    <div class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        Your Details
+      </div>
+
+      <div class="toggle-wrap">
+        <button class="toggle-btn active" onclick="setUnit('imperial',this)">🇺🇸 Imperial</button>
+        <button class="toggle-btn" onclick="setUnit('metric',this)">🌍 Metric</button>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label>Age <span class="val" id="lbl-age">28</span></label>
+          <div class="input-wrap"><input type="number" id="age" value="28" min="15" max="100" oninput="syncLbl('age','lbl-age',v=>v+' yrs');calculate()" /><span class="input-suffix">yrs</span></div>
+          <input type="range" id="r-age" min="15" max="80" value="28" oninput="syncRng('age','lbl-age',v=>v+' yrs')" />
+        </div>
+        <div class="field">
+          <label>Sex</label>
+          <select id="sex" onchange="calculate()">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="imperial-h">
+        <div class="field">
+          <label>Height <span class="val" id="lbl-h-imp">5 ft 10 in</span></label>
+          <div class="field-row">
+            <div class="input-wrap"><input type="number" id="h-ft" value="5" min="3" max="8" oninput="syncImpH()" /><span class="input-suffix">ft</span></div>
+            <div class="input-wrap"><input type="number" id="h-in" value="10" min="0" max="11" oninput="syncImpH()" /><span class="input-suffix">in</span></div>
+          </div>
+        </div>
+        <div class="field">
+          <label>Weight <span class="val" id="lbl-w-imp">175 lbs</span></label>
+          <div class="input-wrap"><input type="number" id="w-lbs" value="175" min="50" max="700" oninput="syncLbl('w-lbs','lbl-w-imp',v=>v+' lbs');calculate()" /><span class="input-suffix">lbs</span></div>
+          <input type="range" id="r-w-lbs" min="80" max="400" value="175" oninput="syncRng('w-lbs','lbl-w-imp',v=>v+' lbs')" />
+        </div>
+      </div>
+
+      <div id="metric-h" style="display:none;">
+        <div class="field">
+          <label>Height <span class="val" id="lbl-h-met">178 cm</span></label>
+          <div class="input-wrap"><input type="number" id="h-cm" value="178" min="100" max="250" oninput="syncLbl('h-cm','lbl-h-met',v=>v+' cm');calculate()" /><span class="input-suffix">cm</span></div>
+          <input type="range" id="r-h-cm" min="120" max="220" value="178" oninput="syncRng('h-cm','lbl-h-met',v=>v+' cm')" />
+        </div>
+        <div class="field">
+          <label>Weight <span class="val" id="lbl-w-met">79 kg</span></label>
+          <div class="input-wrap"><input type="number" id="w-kg" value="79" min="20" max="300" step="0.5" oninput="syncLbl('w-kg','lbl-w-met',v=>v+' kg');calculate()" /><span class="input-suffix">kg</span></div>
+          <input type="range" id="r-w-kg" min="30" max="200" value="79" oninput="syncRng('w-kg','lbl-w-met',v=>v+' kg')" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Activity Level</label>
+        <select id="activity" onchange="calculate()">
+          <option value="1.2">Sedentary (desk job, little/no exercise)</option>
+          <option value="1.375">Lightly active (exercise 1–3 days/week)</option>
+          <option value="1.55" selected>Moderately active (exercise 3–5 days/week)</option>
+          <option value="1.725">Very active (hard exercise 6–7 days/week)</option>
+          <option value="1.9">Extremely active (physical job + training)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Goal</label>
+        <div class="goal-grid">
+          <button class="goal-btn" id="g-lose" onclick="setGoal('lose',this)"><span class="g-icon">🔥</span>Lose Weight</button>
+          <button class="goal-btn active" id="g-maintain" onclick="setGoal('maintain',this)"><span class="g-icon">⚖️</span>Maintain</button>
+          <button class="goal-btn" id="g-gain" onclick="setGoal('gain',this)"><span class="g-icon">💪</span>Build Muscle</button>
+        </div>
+      </div>
+
+      <div class="field" id="rate-field" style="display:none;">
+        <label>Rate of Change <span class="val" id="lbl-rate">0.5 kg/week</span></label>
+        <select id="change-rate" onchange="calculate()">
+          <option value="0.25">Slow (0.25 kg / 0.5 lb per week)</option>
+          <option value="0.5" selected>Moderate (0.5 kg / 1 lb per week)</option>
+          <option value="0.75">Fast (0.75 kg / 1.5 lb per week)</option>
+          <option value="1.0">Aggressive (1 kg / 2 lb per week)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Macro Ratio Preset</label>
+        <select id="macro-preset" onchange="calculate()">
+          <option value="balanced">Balanced (30P / 40C / 30F)</option>
+          <option value="lowcarb">Low Carb (35P / 25C / 40F)</option>
+          <option value="highprotein">High Protein (40P / 35C / 25F)</option>
+          <option value="keto">Keto (25P / 5C / 70F)</option>
+        </select>
+      </div>
+
+      <button class="calc-btn" onclick="calculate()">Calculate My Calories</button>
+    </div>
+
+    <!-- Results -->
+    <div>
+      <div class="card">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Your Daily Targets
+        </div>
+
+        <div class="result-main">
+          <div class="label">Daily Calorie Target</div>
+          <div class="amount" id="res-calories">2,450</div>
+          <div class="sub" id="res-goal-sub">Maintenance · Moderately active</div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box"><div class="stat-label">BMR</div><div class="stat-val" id="res-bmr">1,890 kcal</div></div>
+          <div class="stat-box amber"><div class="stat-label">TDEE</div><div class="stat-val" id="res-tdee">2,930 kcal</div></div>
+          <div class="stat-box green"><div class="stat-label">Target Calories</div><div class="stat-val" id="res-target">2,450 kcal</div></div>
+          <div class="stat-box purple"><div class="stat-label">Weekly Deficit/Surplus</div><div class="stat-val" id="res-weekly">0 kcal</div></div>
+        </div>
+
+        <!-- Macros -->
+        <div class="macro-section">
+          <div class="macro-bar">
+            <div class="macro-bar-seg" id="bar-protein" style="background:#2563EB;"></div>
+            <div class="macro-bar-seg" id="bar-carbs" style="background:#D97706;"></div>
+            <div class="macro-bar-seg" id="bar-fat" style="background:#7C3AED;"></div>
+          </div>
+          <div class="macro-cards">
+            <div class="macro-card protein">
+              <div class="mc-icon">🥩</div>
+              <div class="mc-name">Protein</div>
+              <div class="mc-g" id="mc-protein-g">184g</div>
+              <div class="mc-kcal" id="mc-protein-kcal">736 kcal</div>
+              <div class="mc-pct" id="mc-protein-pct">30%</div>
+            </div>
+            <div class="macro-card carbs">
+              <div class="mc-icon">🌾</div>
+              <div class="mc-name">Carbs</div>
+              <div class="mc-g" id="mc-carbs-g">245g</div>
+              <div class="mc-kcal" id="mc-carbs-kcal">980 kcal</div>
+              <div class="mc-pct" id="mc-carbs-pct">40%</div>
+            </div>
+            <div class="macro-card fat">
+              <div class="mc-icon">🥑</div>
+              <div class="mc-name">Fat</div>
+              <div class="mc-g" id="mc-fat-g">82g</div>
+              <div class="mc-kcal" id="mc-fat-kcal">734 kcal</div>
+              <div class="mc-pct" id="mc-fat-pct">30%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="donut-wrap">
+          <canvas id="donut" width="100" height="100"></canvas>
+          <div class="donut-legend" id="donut-legend"></div>
+        </div>
+
+        <div id="timeline-box" style="display:none;background:var(--green-light);border:1px solid #A7F3D0;border-radius:var(--radius-sm);padding:14px 16px;font-size:13px;color:#065F46;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Meal breakdown -->
+  <div class="section-block">
+    <h2 class="section-title">Meal Breakdown</h2>
+    <p class="section-sub">How to split your daily calories across meals.</p>
+    <div class="meal-grid" id="meal-grid"></div>
+  </div>
+
+  <!-- TDEE comparison table -->
+  <div class="section-block">
+    <h2 class="section-title">Calorie Targets by Goal</h2>
+    <p class="section-sub">Compare calories needed for different weight goals based on your TDEE.</p>
+    <div class="tdee-table">
+      <table>
+        <thead><tr><th>Goal</th><th>Daily Calories</th><th>Weekly Change</th><th>Est. Result</th></tr></thead>
+        <tbody id="tdee-table-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title" style="margin-bottom:6px;">Nutrition FAQs</h2>
+    <p class="section-sub">Common questions about calories, macros, and metabolism.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is TDEE and how is it different from BMR?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">BMR (Basal Metabolic Rate) is the number of calories your body burns at complete rest just to sustain basic functions — breathing, circulation, cell repair. TDEE (Total Daily Energy Expenditure) is your BMR multiplied by an activity factor to account for movement and exercise. TDEE is the total calories you burn in a day. To lose weight, eat below TDEE; to gain, eat above it. This calculator uses the Mifflin-St Jeor formula, which is the most accurate for most people.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What are macronutrients and why do they matter?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Macronutrients (macros) are the three main nutrient categories your body needs in large amounts: protein (4 kcal/g), carbohydrates (4 kcal/g), and fat (9 kcal/g). Protein supports muscle repair and satiety. Carbohydrates fuel energy and brain function. Fat supports hormones, cell health, and fat-soluble vitamin absorption. Tracking macros (not just calories) helps ensure you're getting the right fuel mix for your specific goal — whether losing fat, gaining muscle, or maintaining.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How much protein do I need per day?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">For general health, the RDA is 0.8g of protein per kg of body weight. For muscle building or fat loss while preserving muscle, most fitness research supports 1.6–2.2g per kg (0.7–1g per lb). Higher protein intake (up to 2.4g/kg) can be beneficial during aggressive calorie deficits to minimize muscle loss. Spread protein intake evenly across meals — about 25–40g per meal — for optimal muscle protein synthesis.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How quickly can I safely lose or gain weight?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Safe weight loss is generally 0.5–1 kg (1–2 lbs) per week, achieved through a 500–750 calorie daily deficit. Faster loss risks muscle loss, nutrient deficiencies, and metabolic adaptation. For muscle gain, natural lifters can expect 0.25–0.5 kg (0.5–1 lb) per month with proper training and a slight calorie surplus of 200–400 kcal/day. "Dirty bulking" (large surplus) adds mostly fat, not muscle.</div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Contact</a><a href="index.html">All Calculators</a></div>
+  <p class="disclaimer">Calorie and macro calculations are estimates based on population averages. Individual metabolism varies. This tool does not replace professional dietary advice. Consult a registered dietitian for a personalized nutrition plan.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+  let unit = 'imperial', goal = 'maintain', donutChart = null;
+
+  function setUnit(u, btn) {
+    unit = u;
+    document.querySelectorAll('.toggle-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('imperial-h').style.display = u === 'imperial' ? '' : 'none';
+    document.getElementById('metric-h').style.display = u === 'metric' ? '' : 'none';
+    calculate();
+  }
+
+  function setGoal(g, btn) {
+    goal = g;
+    document.querySelectorAll('.goal-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('rate-field').style.display = g === 'maintain' ? 'none' : '';
+    calculate();
+  }
+
+  function syncLbl(inputId, lblId, fmtFn) {
+    const val = document.getElementById(inputId).value;
+    document.getElementById(lblId).textContent = fmtFn(val);
+    const rng = document.getElementById('r-' + inputId);
+    if (rng) rng.value = val;
+    calculate();
+  }
+
+  function syncRng(inputId, lblId, fmtFn) {
+    const rng = document.getElementById('r-' + inputId);
+    const val = rng.value;
+    document.getElementById(inputId).value = val;
+    document.getElementById(lblId).textContent = fmtFn(val);
+    calculate();
+  }
+
+  function syncImpH() {
+    const ft = parseInt(document.getElementById('h-ft').value) || 0;
+    const ins = parseInt(document.getElementById('h-in').value) || 0;
+    document.getElementById('lbl-h-imp').textContent = ft + ' ft ' + ins + ' in';
+    calculate();
+  }
+
+  function getMeasurements() {
+    let heightCm, weightKg;
+    if (unit === 'imperial') {
+      const ft = parseFloat(document.getElementById('h-ft').value) || 0;
+      const ins = parseFloat(document.getElementById('h-in').value) || 0;
+      heightCm = (ft * 12 + ins) * 2.54;
+      weightKg = (parseFloat(document.getElementById('w-lbs').value) || 0) * 0.453592;
+    } else {
+      heightCm = parseFloat(document.getElementById('h-cm').value) || 0;
+      weightKg = parseFloat(document.getElementById('w-kg').value) || 0;
+    }
+    return { heightCm, weightKg };
+  }
+
+  const PRESETS = {
+    balanced:    { p: 0.30, c: 0.40, f: 0.30 },
+    lowcarb:     { p: 0.35, c: 0.25, f: 0.40 },
+    highprotein: { p: 0.40, c: 0.35, f: 0.25 },
+    keto:        { p: 0.25, c: 0.05, f: 0.70 }
+  };
+
+  function calculate() {
+    const { heightCm, weightKg } = getMeasurements();
+    const age = parseInt(document.getElementById('age').value) || 28;
+    const sex = document.getElementById('sex').value;
+    const activity = parseFloat(document.getElementById('activity').value) || 1.55;
+    const preset = PRESETS[document.getElementById('macro-preset').value] || PRESETS.balanced;
+    const rate = parseFloat(document.getElementById('change-rate').value) || 0.5;
+
+    if (heightCm <= 0 || weightKg <= 0) return;
+
+    // Mifflin-St Jeor
+    const bmr = sex === 'male'
+      ? 10 * weightKg + 6.25 * heightCm - 5 * age + 5
+      : 10 * weightKg + 6.25 * heightCm - 5 * age - 161;
+    const tdee = bmr * activity;
+    const rateKcal = rate * 7700 / 7; // kcal/day per kg/week
+
+    let targetCals;
+    if (goal === 'maintain') targetCals = tdee;
+    else if (goal === 'lose') targetCals = tdee - rateKcal;
+    else targetCals = tdee + rateKcal;
+    targetCals = Math.max(1200, Math.round(targetCals));
+
+    const proteinG = Math.round((targetCals * preset.p) / 4);
+    const carbsG = Math.round((targetCals * preset.c) / 4);
+    const fatG = Math.round((targetCals * preset.f) / 9);
+    const weeklyDiff = Math.round((targetCals - tdee) * 7);
+
+    // Update UI
+    document.getElementById('res-calories').textContent = Math.round(targetCals).toLocaleString();
+    document.getElementById('res-bmr').textContent = Math.round(bmr).toLocaleString() + ' kcal';
+    document.getElementById('res-tdee').textContent = Math.round(tdee).toLocaleString() + ' kcal';
+    document.getElementById('res-target').textContent = Math.round(targetCals).toLocaleString() + ' kcal';
+    document.getElementById('res-weekly').textContent = (weeklyDiff >= 0 ? '+' : '') + weeklyDiff.toLocaleString() + ' kcal';
+
+    const goalLabel = goal === 'lose' ? 'Weight loss' : goal === 'gain' ? 'Muscle gain' : 'Maintenance';
+    const actLabel = document.getElementById('activity').options[document.getElementById('activity').selectedIndex].text.split('(')[0].trim();
+    document.getElementById('res-goal-sub').textContent = goalLabel + ' · ' + actLabel;
+
+    // Macros
+    document.getElementById('mc-protein-g').textContent = proteinG + 'g';
+    document.getElementById('mc-protein-kcal').textContent = (proteinG * 4).toLocaleString() + ' kcal';
+    document.getElementById('mc-protein-pct').textContent = Math.round(preset.p * 100) + '%';
+    document.getElementById('mc-carbs-g').textContent = carbsG + 'g';
+    document.getElementById('mc-carbs-kcal').textContent = (carbsG * 4).toLocaleString() + ' kcal';
+    document.getElementById('mc-carbs-pct').textContent = Math.round(preset.c * 100) + '%';
+    document.getElementById('mc-fat-g').textContent = fatG + 'g';
+    document.getElementById('mc-fat-kcal').textContent = (fatG * 9).toLocaleString() + ' kcal';
+    document.getElementById('mc-fat-pct').textContent = Math.round(preset.f * 100) + '%';
+
+    document.getElementById('bar-protein').style.flex = preset.p;
+    document.getElementById('bar-carbs').style.flex = preset.c;
+    document.getElementById('bar-fat').style.flex = preset.f;
+
+    buildDonut(proteinG * 4, carbsG * 4, fatG * 9);
+
+    // Timeline
+    const timelineBox = document.getElementById('timeline-box');
+    if (goal !== 'maintain' && rate > 0) {
+      const targetKg = goal === 'lose' ? 5 : 5;
+      const weeks = Math.round(targetKg / rate);
+      const action = goal === 'lose' ? 'lose' : 'gain';
+      timelineBox.style.display = '';
+      timelineBox.style.background = goal === 'lose' ? 'var(--amber-light)' : 'var(--green-light)';
+      timelineBox.style.borderColor = goal === 'lose' ? '#FDE68A' : '#A7F3D0';
+      timelineBox.style.color = goal === 'lose' ? '#92400E' : '#065F46';
+      timelineBox.innerHTML = `<strong>Estimated timeline:</strong> At this rate you'll ${action} 5 kg (11 lbs) in approximately <strong>${weeks} weeks</strong>. Deficit/surplus of ${Math.abs(Math.round(rateKcal))} kcal/day.`;
+    } else {
+      timelineBox.style.display = 'none';
+    }
+
+    buildMeals(targetCals, proteinG, carbsG, fatG);
+    buildTDEETable(tdee, weightKg);
+  }
+
+  function buildDonut(proteinKcal, carbsKcal, fatKcal) {
+    const data = [proteinKcal, carbsKcal, fatKcal];
+    const labels = ['Protein', 'Carbs', 'Fat'];
+    const colors = ['#2563EB', '#D97706', '#7C3AED'];
+    document.getElementById('donut-legend').innerHTML = labels.map((l, i) =>
+      `<div class="legend-item"><span class="legend-dot" style="background:${colors[i]}"></span><span style="flex:1;color:var(--text-muted)">${l}</span><span style="font-weight:600">${Math.round(data[i])} kcal</span></div>`
+    ).join('');
+    if (donutChart) donutChart.destroy();
+    donutChart = new Chart(document.getElementById('donut').getContext('2d'), {
+      type: 'doughnut',
+      data: { labels, datasets: [{ data, backgroundColor: colors, borderWidth: 3, borderColor: '#fff', hoverOffset: 4 }] },
+      options: { cutout: '68%', plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ' ' + ctx.label + ': ' + Math.round(ctx.parsed) + ' kcal' } } }, animation: { duration: 500 } }
+    });
+  }
+
+  function buildMeals(cals, pG, cG, fG) {
+    const meals = [
+      { name: 'Breakfast', pct: 0.25 },
+      { name: 'Morning Snack', pct: 0.10 },
+      { name: 'Lunch', pct: 0.30 },
+      { name: 'Afternoon Snack', pct: 0.10 },
+      { name: 'Dinner', pct: 0.20 },
+      { name: 'Evening Snack', pct: 0.05 }
+    ];
+    document.getElementById('meal-grid').innerHTML = meals.map(m => `
+      <div class="meal-card">
+        <div class="meal-name">${m.name}</div>
+        <div class="meal-cal">${Math.round(cals * m.pct)} kcal</div>
+        <div class="meal-macros">P: ${Math.round(pG * m.pct)}g · C: ${Math.round(cG * m.pct)}g · F: ${Math.round(fG * m.pct)}g</div>
+      </div>
+    `).join('');
+  }
+
+  function buildTDEETable(tdee, weightKg) {
+    const rows = [
+      { label: '🔥 Fast weight loss (1 kg/week)', cal: tdee - 1100, weekly: -7700, result: '−1 kg/week' },
+      { label: '📉 Moderate loss (0.5 kg/week)', cal: tdee - 550, weekly: -3850, result: '−0.5 kg/week' },
+      { label: '⚖️ Maintenance', cal: tdee, weekly: 0, result: 'Stay same weight', highlight: true },
+      { label: '📈 Lean gain (0.25 kg/week)', cal: tdee + 275, weekly: 1925, result: '+0.25 kg/week' },
+      { label: '💪 Moderate bulk (0.5 kg/week)', cal: tdee + 550, weekly: 3850, result: '+0.5 kg/week' }
+    ];
+    document.getElementById('tdee-table-body').innerHTML = rows.map(r => `
+      <tr class="${r.highlight ? 'highlight-row' : ''}">
+        <td>${r.label}</td>
+        <td>${Math.round(r.cal).toLocaleString()} kcal</td>
+        <td style="color:${r.weekly < 0 ? 'var(--green)' : r.weekly > 0 ? 'var(--amber)' : 'var(--slate)'};">${r.weekly === 0 ? '—' : (r.weekly > 0 ? '+' : '') + r.weekly.toLocaleString() + ' kcal'}</td>
+        <td style="font-weight:500;">${r.result}</td>
+      </tr>
+    `).join('');
+  }
+
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+
+  calculate();
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

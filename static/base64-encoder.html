@@ -1,0 +1,379 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Base64 & URL Encoder/Decoder 2025 – Online Tool</title>
+  <meta name="description" content="Encode and decode Base64, URL, HTML entities, and hex strings online for free. Instant results, no server, 100% private." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --amber: #D97706; --amber-light: #FFFBEB;
+      --teal: #0D9488; --teal-light: #F0FDFA; --slate: #64748B; --slate-light: #F8FAFC;
+      --border: #E2E8F0; --text: #0F172A; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(13,148,136,0.2); color: #5EEAD4; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: #5EEAD4; }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .main-area { padding: 32px 0 48px; }
+    /* Type tabs */
+    .type-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+    .type-tab { background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 9px 20px; font-size: 13px; font-weight: 600; cursor: pointer; font-family: 'Inter', sans-serif; color: var(--slate); transition: all 0.15s; }
+    .type-tab:hover { border-color: var(--teal); color: var(--teal); }
+    .type-tab.active { background: var(--teal); border-color: var(--teal); color: var(--white); }
+    /* Main editor */
+    .editor-grid { display: grid; grid-template-columns: 1fr auto 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 768px) { .editor-grid { grid-template-columns: 1fr; } }
+    .panel { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .panel-header { padding: 12px 16px; background: #1E293B; display: flex; justify-content: space-between; align-items: center; }
+    .panel-title { font-size: 12px; font-weight: 600; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.5px; }
+    .icon-btn { background: none; border: 1px solid rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 4px; cursor: pointer; font-family: 'Inter', sans-serif; font-size: 11px; color: #94A3B8; display: flex; align-items: center; gap: 4px; transition: all 0.15s; }
+    .icon-btn:hover { background: rgba(255,255,255,0.1); color: var(--white); }
+    .panel-actions { display: flex; gap: 6px; }
+    textarea { width: 100%; min-height: 280px; font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.7; padding: 16px; border: none; outline: none; resize: vertical; color: var(--text); background: #F8FAFC; }
+    textarea.dark { background: #0F172A; color: #CBD5E1; }
+    textarea::placeholder { color: #94A3B8; }
+    .btn-col { display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center; padding-top: 48px; }
+    @media (max-width: 768px) { .btn-col { flex-direction: row; padding-top: 0; } }
+    .dir-btn { background: var(--teal); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 12px 18px; font-size: 13px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; transition: background 0.15s; white-space: nowrap; display: flex; align-items: center; gap: 6px; }
+    .dir-btn:hover { background: #0F766E; }
+    .dir-btn.decode { background: var(--blue); }
+    .dir-btn.decode:hover { background: #1D4ED8; }
+    /* Stats */
+    .stats-row { display: flex; gap: 16px; padding: 12px 16px; background: var(--slate-light); border-top: 1px solid var(--border); flex-wrap: wrap; }
+    .stat-chip { font-size: 12px; color: var(--slate); }
+    .stat-chip strong { color: var(--text); }
+    /* File mode */
+    .file-section { margin-top: 20px; }
+    .file-drop { border: 2px dashed var(--border); border-radius: var(--radius); padding: 40px; text-align: center; cursor: pointer; transition: all 0.2s; background: var(--white); }
+    .file-drop:hover, .file-drop.drag { border-color: var(--teal); background: var(--teal-light); }
+    .file-drop svg { width: 32px; height: 32px; color: var(--slate); margin-bottom: 12px; }
+    .file-drop p { font-size: 14px; color: var(--slate); }
+    .file-drop strong { color: var(--text); }
+    .file-result { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); margin-top: 16px; overflow: hidden; display: none; }
+    .file-result.show { display: block; }
+    .file-output { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #94A3B8; background: #0F172A; padding: 16px; max-height: 200px; overflow: auto; word-break: break-all; }
+    /* Cheat sheet */
+    .cheat-section { padding: 32px 0 20px; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--text); margin-bottom: 6px; }
+    .section-sub { font-size: 14px; color: var(--slate); margin-bottom: 20px; }
+    .cheat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+    .cheat-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; }
+    .cheat-char { font-size: 20px; font-weight: 700; font-family: 'JetBrains Mono', monospace; color: var(--teal); }
+    .cheat-label { font-size: 11px; font-weight: 600; text-transform: uppercase; color: var(--slate); letter-spacing: 0.4px; margin: 4px 0; }
+    .cheat-codes { font-size: 12px; font-family: 'JetBrains Mono', monospace; color: var(--text); }
+    /* FAQ */
+    .faq-section { padding: 40px 0; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--slate); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    .toast { position: fixed; bottom: 24px; right: 24px; background: var(--green); color: var(--white); padding: 12px 20px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500; transform: translateY(100px); transition: transform 0.3s; z-index: 999; }
+    .toast.show { transform: translateY(0); }
+    .error-msg { font-size: 12px; color: #DC2626; padding: 8px 16px; background: #FEF2F2; }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav><a href="index.html">Home</a><a href="code-formatter.html">Formatter</a><a href="regex-tester.html">Regex</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-eyebrow">Free · Private · Instant</div>
+  <h1>Base64 & URL<br><em>Encoder / Decoder</em></h1>
+  <p>Encode and decode Base64, URL encoding, HTML entities, hex strings, and more — all in your browser, instantly.</p>
+</section>
+<div class="container">
+  <div class="main-area">
+    <div class="type-tabs">
+      <button class="type-tab active" onclick="setType('base64',this)">Base64</button>
+      <button class="type-tab" onclick="setType('url',this)">URL Encode</button>
+      <button class="type-tab" onclick="setType('html',this)">HTML Entities</button>
+      <button class="type-tab" onclick="setType('hex',this)">Hex</button>
+      <button class="type-tab" onclick="setType('binary',this)">Binary</button>
+      <button class="type-tab" onclick="setType('jwt',this)">JWT Decode</button>
+    </div>
+
+    <div class="editor-grid">
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title" id="input-title">Plain Text / Input</div>
+          <div class="panel-actions">
+            <button class="icon-btn" onclick="clearAll()">Clear</button>
+            <button class="icon-btn" onclick="pasteIn()">Paste</button>
+          </div>
+        </div>
+        <textarea id="input-text" placeholder="Enter text to encode..." oninput="autoProcess()"></textarea>
+        <div class="stats-row">
+          <span class="stat-chip">Chars: <strong id="s-in-chars">0</strong></span>
+          <span class="stat-chip">Bytes: <strong id="s-in-bytes">0</strong></span>
+        </div>
+      </div>
+      <div class="btn-col">
+        <button class="dir-btn" onclick="encode()">Encode →</button>
+        <button class="dir-btn decode" onclick="decode()">← Decode</button>
+      </div>
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title" id="output-title">Encoded Output</div>
+          <div class="panel-actions">
+            <button class="icon-btn" onclick="copyOutput()">Copy</button>
+            <button class="icon-btn" onclick="swapIO()">⇄ Swap</button>
+          </div>
+        </div>
+        <textarea id="output-text" class="dark" placeholder="Result will appear here..." readonly></textarea>
+        <div class="stats-row">
+          <span class="stat-chip">Chars: <strong id="s-out-chars">0</strong></span>
+          <span class="stat-chip" id="s-ratio"></span>
+        </div>
+        <div class="error-msg" id="error-msg" style="display:none;"></div>
+      </div>
+    </div>
+
+    <!-- File to Base64 -->
+    <div class="file-section" id="file-section">
+      <div style="font-size:14px;font-weight:600;margin:24px 0 12px;display:flex;align-items:center;gap:6px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        File to Base64
+      </div>
+      <div class="file-drop" id="file-drop" onclick="document.getElementById('file-input').click()" ondragover="event.preventDefault();this.classList.add('drag')" ondragleave="this.classList.remove('drag')" ondrop="handleDrop(event)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        <p><strong>Click to upload</strong> or drag and drop a file</p>
+        <p style="font-size:12px;margin-top:4px;">Images, PDFs, any file up to 10MB</p>
+        <input type="file" id="file-input" style="display:none;" onchange="handleFile(this.files[0])" />
+      </div>
+      <div class="file-result" id="file-result">
+        <div class="panel-header">
+          <div class="panel-title" id="file-name">File Output</div>
+          <div class="panel-actions">
+            <button class="icon-btn" onclick="copyFile()">Copy Base64</button>
+          </div>
+        </div>
+        <div class="file-output" id="file-output"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cheat sheet -->
+  <div class="cheat-section">
+    <h2 class="section-title">URL Encoding Reference</h2>
+    <p class="section-sub">Common characters and their URL-encoded equivalents.</p>
+    <div class="cheat-grid" id="cheat-grid"></div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title">Encoding FAQs</h2>
+    <p class="section-sub">Common questions about Base64, URL encoding, and data encoding.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is Base64 encoding?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Base64 is a binary-to-text encoding scheme that converts binary data into ASCII text. It uses 64 characters (A-Z, a-z, 0-9, +, /) to represent binary data, making it safe for transmission over text-based protocols like email or embedding in JSON, HTML, and CSS. Base64 increases data size by ~33% — 3 bytes become 4 characters. It's not encryption — it's easily reversed.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">When should I use URL encoding?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">URL encoding (percent-encoding) converts characters that aren't allowed in URLs into a % followed by two hex digits. Spaces become %20 (or +), & becomes %26, and so on. Use it when passing special characters in query strings, form data, or API parameters. In JavaScript, encodeURIComponent() encodes everything except unreserved characters; encodeURI() leaves structural URL characters (/, ?, &) alone.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is a JWT and how do I decode it?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">A JWT (JSON Web Token) consists of three Base64URL-encoded parts separated by dots: Header.Payload.Signature. The header specifies the token type and algorithm. The payload contains claims (user data, expiry, etc.). The signature verifies the token hasn't been tampered with. You can decode the header and payload without a secret key — but never use decoded data without verifying the signature server-side.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is Base64 encoding secure?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">No. Base64 is an encoding scheme, not encryption. Anyone can decode Base64 data instantly with any decoder. Never use Base64 to "hide" sensitive information like passwords, API keys, or personal data. For actual security, use proper encryption (AES, RSA) or hashing (bcrypt, Argon2). Base64 is only useful for safely transmitting binary data over text-based protocols.</div>
+    </div>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy</a><a href="#">Terms</a><a href="index.html">All Tools</a></div>
+</footer>
+<div class="toast" id="toast">Copied to clipboard!</div>
+<script>
+  let currentType = 'base64';
+
+  const cheatData = [
+    {char:'Space',url:'%20',html:'&amp;nbsp;'},{char:'!',url:'%21',html:'&#33;'},
+    {char:'"',url:'%22',html:'&amp;quot;'},{char:'#',url:'%23',html:'&#35;'},
+    {char:'$',url:'%24',html:'&#36;'},{char:'%',url:'%25',html:'&#37;'},
+    {char:'&',url:'%26',html:'&amp;amp;'},{char:"'",url:'%27',html:'&#39;'},
+    {char:'(',url:'%28',html:'&#40;'},{char:')',url:'%29',html:'&#41;'},
+    {char:'+',url:'%2B',html:'&#43;'},{char:',',url:'%2C',html:'&#44;'},
+    {char:'/',url:'%2F',html:'&#47;'},{char:':',url:'%3A',html:'&#58;'},
+    {char:';',url:'%3B',html:'&#59;'},{char:'=',url:'%3D',html:'&#61;'},
+    {char:'?',url:'%3F',html:'&#63;'},{char:'@',url:'%40',html:'&#64;'},
+    {char:'[',url:'%5B',html:'&#91;'},{char:']',url:'%5D',html:'&#93;'},
+    {char:'<',url:'%3C',html:'&amp;lt;'},{char:'>',url:'%3E',html:'&amp;gt;'},
+  ];
+
+  function buildCheat() {
+    const grid = document.getElementById('cheat-grid');
+    cheatData.forEach(c => {
+      grid.innerHTML += `<div class="cheat-card"><div class="cheat-char">${c.char}</div><div class="cheat-label">URL</div><div class="cheat-codes">${c.url}</div><div class="cheat-label">HTML</div><div class="cheat-codes">${c.html}</div></div>`;
+    });
+  }
+
+  function setType(type, btn) {
+    currentType = type;
+    document.querySelectorAll('.type-tab').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    const titles = {base64:['Plain Text','Base64 Encoded'],url:['Plain Text','URL Encoded'],html:['Plain Text','HTML Entities'],hex:['Plain Text','Hex Encoded'],binary:['Plain Text','Binary'],jwt:['JWT Token','Decoded Payload']};
+    const t = titles[type] || titles.base64;
+    document.getElementById('input-title').textContent = t[0];
+    document.getElementById('output-title').textContent = t[1];
+    document.getElementById('file-section').style.display = type === 'base64' ? 'block' : 'none';
+    clearOutput();
+  }
+
+  function encode() {
+    const input = document.getElementById('input-text').value;
+    if (!input) return;
+    let output = '', err = '';
+    try {
+      if (currentType === 'base64') output = btoa(unescape(encodeURIComponent(input)));
+      else if (currentType === 'url') output = encodeURIComponent(input);
+      else if (currentType === 'html') output = input.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+      else if (currentType === 'hex') output = Array.from(new TextEncoder().encode(input)).map(b=>b.toString(16).padStart(2,'0')).join(' ');
+      else if (currentType === 'binary') output = Array.from(new TextEncoder().encode(input)).map(b=>b.toString(2).padStart(8,'0')).join(' ');
+      else if (currentType === 'jwt') { err = 'JWT mode: paste a JWT in the input and click Decode.'; }
+    } catch(e) { err = 'Error: ' + e.message; }
+    setOutput(output, err);
+  }
+
+  function decode() {
+    const input = document.getElementById('input-text').value.trim();
+    if (!input) return;
+    let output = '', err = '';
+    try {
+      if (currentType === 'base64') output = decodeURIComponent(escape(atob(input.replace(/\s/g,''))));
+      else if (currentType === 'url') output = decodeURIComponent(input);
+      else if (currentType === 'html') { const el=document.createElement('textarea'); el.innerHTML=input; output=el.value; }
+      else if (currentType === 'hex') {
+        const bytes = input.trim().split(/\s+/).map(h=>parseInt(h,16));
+        output = new TextDecoder().decode(new Uint8Array(bytes));
+      }
+      else if (currentType === 'binary') {
+        const bytes = input.trim().split(/\s+/).map(b=>parseInt(b,2));
+        output = new TextDecoder().decode(new Uint8Array(bytes));
+      }
+      else if (currentType === 'jwt') {
+        const parts = input.split('.');
+        if (parts.length < 2) throw new Error('Invalid JWT format (expected 3 parts)');
+        const pad = s => s + '='.repeat((4-s.length%4)%4);
+        const header = JSON.parse(atob(pad(parts[0].replace(/-/g,'+').replace(/_/g,'/'))));
+        const payload = JSON.parse(atob(pad(parts[1].replace(/-/g,'+').replace(/_/g,'/'))));
+        output = '// HEADER\n' + JSON.stringify(header,null,2) + '\n\n// PAYLOAD\n' + JSON.stringify(payload,null,2);
+      }
+    } catch(e) { err = 'Decode error: ' + e.message; }
+    setOutput(output, err);
+  }
+
+  function setOutput(val, err) {
+    document.getElementById('output-text').value = val;
+    const errEl = document.getElementById('error-msg');
+    if (err) { errEl.textContent = err; errEl.style.display='block'; } else { errEl.style.display='none'; }
+    updateStats();
+  }
+
+  function clearOutput() { document.getElementById('output-text').value=''; document.getElementById('error-msg').style.display='none'; updateStats(); }
+  function clearAll() { document.getElementById('input-text').value=''; clearOutput(); }
+
+  function autoProcess() {
+    updateStats();
+  }
+
+  function updateStats() {
+    const inp = document.getElementById('input-text').value;
+    const out = document.getElementById('output-text').value;
+    document.getElementById('s-in-chars').textContent = inp.length.toLocaleString();
+    document.getElementById('s-in-bytes').textContent = new TextEncoder().encode(inp).length.toLocaleString();
+    document.getElementById('s-out-chars').textContent = out.length.toLocaleString();
+    const ratio = inp.length ? ((out.length / inp.length)*100).toFixed(0) : 0;
+    document.getElementById('s-ratio').textContent = out.length ? `Size ratio: ${ratio}%` : '';
+  }
+
+  async function pasteIn() {
+    try { document.getElementById('input-text').value = await navigator.clipboard.readText(); updateStats(); }
+    catch { alert('Paste manually with Ctrl+V'); }
+  }
+
+  function copyOutput() {
+    const v = document.getElementById('output-text').value;
+    if (!v) return;
+    navigator.clipboard.writeText(v).then(showToast).catch(() => { document.getElementById('output-text').select(); document.execCommand('copy'); showToast(); });
+  }
+
+  function swapIO() {
+    const i = document.getElementById('input-text').value;
+    const o = document.getElementById('output-text').value;
+    document.getElementById('input-text').value = o;
+    document.getElementById('output-text').value = i;
+    updateStats();
+  }
+
+  function showToast() { const t=document.getElementById('toast'); t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2500); }
+
+  function handleFile(file) {
+    if (!file) return;
+    if (file.size > 10*1024*1024) { alert('File too large (max 10MB)'); return; }
+    const reader = new FileReader();
+    reader.onload = e => {
+      const b64 = e.target.result.split(',')[1];
+      document.getElementById('file-name').textContent = file.name + ' (' + (file.size/1024).toFixed(1) + ' KB)';
+      document.getElementById('file-output').textContent = b64;
+      document.getElementById('file-result').classList.add('show');
+    };
+    reader.readAsDataURL(file);
+    document.getElementById('file-drop').classList.remove('drag');
+  }
+
+  function handleDrop(e) {
+    e.preventDefault();
+    const file = e.dataTransfer.files[0];
+    if (file) handleFile(file);
+    document.getElementById('file-drop').classList.remove('drag');
+  }
+
+  function copyFile() {
+    const v = document.getElementById('file-output').textContent;
+    if (!v) return;
+    navigator.clipboard.writeText(v).then(showToast);
+  }
+
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+
+  buildCheat();
+  setType('base64', document.querySelector('.type-tab.active'));
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

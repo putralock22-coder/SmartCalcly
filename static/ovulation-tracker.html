@@ -1,0 +1,363 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Ovulation & Fertility Calculator 2025 – Track Your Fertile Window</title>
+  <meta name="description" content="Calculate your ovulation date, fertile window, and next period. Free fertility tracker based on your cycle length. No sign-up required." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --amber: #D97706; --amber-light: #FFFBEB;
+      --pink: #EC4899; --pink-light: #FDF2F8; --purple: #7C3AED; --purple-light: #F5F3FF;
+      --slate: #64748B; --slate-light: #F8FAFC; --border: #E2E8F0; --text: #0F172A;
+      --text-muted: #64748B; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; }
+    nav a:hover { color: var(--white); }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(236,72,153,0.2); color: #F9A8D4; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: #F9A8D4; }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .calc-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 40px 0; }
+    @media (max-width: 768px) { .calc-wrapper { grid-template-columns: 1fr; } }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
+    .card-title { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 22px; display: flex; align-items: center; gap: 8px; }
+    .card-title svg { width: 18px; height: 18px; color: var(--pink); flex-shrink: 0; }
+    .field { margin-bottom: 20px; }
+    .field label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 500; color: var(--slate); margin-bottom: 8px; }
+    .field label .val { font-weight: 600; color: var(--text); }
+    .input-wrap { position: relative; }
+    .input-suffix { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-size: 13px; color: var(--slate); pointer-events: none; }
+    input[type="date"], input[type="number"] { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; font-size: 14px; font-family: 'Inter', sans-serif; color: var(--text); outline: none; transition: border-color 0.15s; -moz-appearance: textfield; }
+    input[type="number"] { padding-right: 44px; }
+    input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; }
+    input[type="date"]:focus, input[type="number"]:focus { border-color: var(--pink); }
+    input[type="range"] { width: 100%; height: 5px; -webkit-appearance: none; background: var(--border); border-radius: 99px; outline: none; margin-top: 10px; cursor: pointer; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: var(--pink); border: 3px solid var(--white); box-shadow: 0 0 0 1.5px var(--pink); cursor: pointer; }
+    .calc-btn { width: 100%; background: var(--pink); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 14px; font-size: 15px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; transition: background 0.15s; margin-top: 8px; }
+    .calc-btn:hover { background: #DB2777; }
+    .result-main { background: linear-gradient(135deg, #BE185D 0%, #9D174D 100%); border-radius: var(--radius-sm); padding: 24px; text-align: center; margin-bottom: 20px; }
+    .result-main .label { font-size: 11px; font-weight: 500; letter-spacing: 0.6px; text-transform: uppercase; color: #FBCFE8; margin-bottom: 6px; }
+    .result-main .amount { font-family: 'DM Serif Display', serif; font-size: 30px; color: var(--white); letter-spacing: -0.5px; line-height: 1.2; }
+    .result-main .sub { font-size: 12px; color: #FBCFE8; margin-top: 6px; }
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+    .stat-box { background: var(--slate-light); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+    .stat-box .stat-label { font-size: 10px; font-weight: 600; color: var(--slate); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+    .stat-box .stat-val { font-size: 15px; font-weight: 600; color: var(--text); }
+    .stat-box.pink { background: var(--pink-light); border-color: #FBCFE8; }
+    .stat-box.pink .stat-val { color: var(--pink); }
+    .stat-box.green { background: var(--green-light); border-color: #A7F3D0; }
+    .stat-box.green .stat-val { color: var(--green); }
+    .stat-box.purple { background: var(--purple-light); border-color: #DDD6FE; }
+    .stat-box.purple .stat-val { color: var(--purple); }
+    /* Calendar */
+    .calendar-section { margin-top: 40px; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--text); margin-bottom: 6px; }
+    .section-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; }
+    .calendar-wrap { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 24px; }
+    .cal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    .cal-title { font-size: 16px; font-weight: 600; }
+    .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+    .cal-day-label { font-size: 11px; font-weight: 600; text-transform: uppercase; color: var(--slate); text-align: center; padding: 4px 0; }
+    .cal-day { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 13px; cursor: default; }
+    .cal-day.empty { }
+    .cal-day.period { background: #FEE2E2; color: #DC2626; font-weight: 600; }
+    .cal-day.fertile { background: #FCE7F3; color: var(--pink); font-weight: 600; }
+    .cal-day.ovulation { background: var(--pink); color: var(--white); font-weight: 700; }
+    .cal-day.today { outline: 2px solid var(--navy); outline-offset: 2px; }
+    .legend { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+    .legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--slate); }
+    .legend-dot { width: 12px; height: 12px; border-radius: 50%; }
+    .cycles-section { margin-top: 24px; }
+    .cycle-row { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 16px 20px; margin-bottom: 10px; display: grid; grid-template-columns: 80px 1fr 1fr 1fr; gap: 12px; align-items: center; font-size: 13px; }
+    .cycle-row .cycle-num { font-weight: 700; color: var(--pink); font-size: 15px; }
+    .cycle-row .cycle-label { font-size: 10px; font-weight: 600; text-transform: uppercase; color: var(--slate); letter-spacing: 0.4px; }
+    .cycle-row .cycle-val { font-weight: 600; }
+    .faq-section { padding: 48px 0; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; flex-shrink: 0; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    footer a:hover { color: var(--white); }
+    footer .disclaimer { font-size: 11px; color: #475569; margin-top: 12px; max-width: 600px; margin-left: auto; margin-right: auto; }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav><a href="index.html">Home</a><a href="bmi-calculator.html">BMI</a><a href="calorie-calculator.html">Calories</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-eyebrow">Free · Private · No sign-up</div>
+  <h1>Ovulation & Fertility Tracker<br><em>Know Your Fertile Window</em></h1>
+  <p>Calculate your ovulation date, fertile window, and next period based on your cycle. Plan or avoid pregnancy with confidence.</p>
+</section>
+<div class="container">
+  <div class="calc-wrapper">
+    <div class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        Your Cycle Details
+      </div>
+      <div class="field">
+        <label>First Day of Last Period</label>
+        <input type="date" id="last-period" />
+      </div>
+      <div class="field">
+        <label>Cycle Length <span class="val" id="lbl-cycle">28 days</span></label>
+        <div class="input-wrap"><input type="number" id="cycle-len" value="28" min="21" max="45" oninput="syncCycle()" /><span class="input-suffix">days</span></div>
+        <input type="range" id="r-cycle" min="21" max="45" value="28" oninput="document.getElementById('cycle-len').value=this.value;document.getElementById('lbl-cycle').textContent=this.value+' days';calculate()" />
+      </div>
+      <div class="field">
+        <label>Period Duration <span class="val" id="lbl-period-dur">5 days</span></label>
+        <div class="input-wrap"><input type="number" id="period-dur" value="5" min="1" max="10" oninput="syncDur()" /><span class="input-suffix">days</span></div>
+        <input type="range" id="r-dur" min="1" max="10" value="5" oninput="document.getElementById('period-dur').value=this.value;document.getElementById('lbl-period-dur').textContent=this.value+' days';calculate()" />
+      </div>
+      <div class="field">
+        <label>Luteal Phase <span class="val" id="lbl-luteal">14 days</span></label>
+        <div class="input-wrap"><input type="number" id="luteal" value="14" min="10" max="16" oninput="syncLuteal()" /><span class="input-suffix">days</span></div>
+        <input type="range" id="r-luteal" min="10" max="16" value="14" oninput="document.getElementById('luteal').value=this.value;document.getElementById('lbl-luteal').textContent=this.value+' days';calculate()" />
+      </div>
+      <button class="calc-btn" onclick="calculate()">Calculate Fertile Window</button>
+    </div>
+    <div>
+      <div class="card">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Your Fertility Forecast
+        </div>
+        <div class="result-main">
+          <div class="label">Ovulation Date</div>
+          <div class="amount" id="res-ovulation">—</div>
+          <div class="sub" id="res-ovul-sub">Peak fertility day</div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-box pink"><div class="stat-label">Fertile Window Starts</div><div class="stat-val" id="res-fertile-start">—</div></div>
+          <div class="stat-box pink"><div class="stat-label">Fertile Window Ends</div><div class="stat-val" id="res-fertile-end">—</div></div>
+          <div class="stat-box green"><div class="stat-label">Next Period</div><div class="stat-val" id="res-next-period">—</div></div>
+          <div class="stat-box purple"><div class="stat-label">Days Until Ovulation</div><div class="stat-val" id="res-days-to-ovul">—</div></div>
+        </div>
+        <div class="stat-box" style="background:var(--pink-light);border-color:#FBCFE8;margin-bottom:12px;">
+          <div class="stat-label" style="color:var(--pink);">Current Cycle Phase</div>
+          <div class="stat-val" style="color:#BE185D;" id="res-phase">—</div>
+        </div>
+        <div id="advice-box" style="background:var(--green-light);border:1px solid #A7F3D0;border-radius:var(--radius-sm);padding:14px;font-size:13px;color:#065F46;line-height:1.6;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="calendar-section">
+    <h2 class="section-title">3-Month Calendar View</h2>
+    <p class="section-sub">Your period, fertile window, and ovulation days highlighted across 3 months.</p>
+    <div id="calendars-wrap"></div>
+    <div class="legend">
+      <div class="legend-item"><div class="legend-dot" style="background:#FEE2E2;outline:1px solid #FCA5A5;"></div>Period days</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#FCE7F3;outline:1px solid #FBCFE8;"></div>Fertile window</div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--pink);"></div>Ovulation day</div>
+      <div class="legend-item"><div class="legend-dot" style="outline:2px solid var(--navy);"></div>Today</div>
+    </div>
+  </div>
+
+  <div class="cycles-section">
+    <h2 class="section-title" style="margin-top:16px;">Upcoming Cycles</h2>
+    <p class="section-sub">Your predicted period and ovulation dates for the next 6 cycles.</p>
+    <div id="cycles-list"></div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title" style="margin-bottom:6px;">Fertility FAQs</h2>
+    <p class="section-sub">Common questions about ovulation, fertility, and menstrual cycles.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">When do I ovulate?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Ovulation typically occurs 14 days before your next period (not 14 days after your period starts). For a 28-day cycle, this is around day 14. For a 30-day cycle, it's around day 16. For a 35-day cycle, it's around day 21. The luteal phase (time from ovulation to next period) is fairly consistent at 12–16 days, while the follicular phase (period to ovulation) varies more between women.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is the fertile window?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">The fertile window is the period during which intercourse can result in pregnancy. It spans the 5 days before ovulation plus ovulation day itself — 6 days total. Sperm can survive in the female reproductive tract for up to 5 days, while an egg is only viable for 12–24 hours after ovulation. The most fertile days are the 2–3 days leading up to and including ovulation day.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How accurate is this calculator?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">This calculator uses the standard calendar method based on average cycle length and luteal phase duration. It is a useful planning tool but not 100% accurate for everyone. Cycles can vary due to stress, illness, travel, and other factors. For greater accuracy, combine calendar tracking with basal body temperature (BBT) charting, cervical mucus monitoring, or ovulation predictor kits (OPKs). Never use this as a sole method for contraception.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What are signs of ovulation?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Common signs of ovulation include: clear, stretchy cervical mucus (like raw egg white), a slight rise in basal body temperature (0.2–0.5°C), mild one-sided pelvic pain (mittelschmerz), increased sex drive, breast tenderness, and a positive ovulation predictor kit (LH surge). Tracking multiple signs together (the symptothermal method) provides the most accurate picture of your fertile window.</div>
+    </div>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Contact</a><a href="index.html">All Calculators</a></div>
+  <p class="disclaimer">This fertility calculator is for informational purposes only and is not a substitute for medical advice. Do not use this tool as a contraceptive method. Consult a gynecologist or fertility specialist for personalized guidance.</p>
+</footer>
+<script>
+  const fmtDate = d => d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  const fmtShort = d => d.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  const addDays = (d,n) => { const r=new Date(d); r.setDate(r.getDate()+n); return r; };
+  const diffDays = (a,b) => Math.round((b-a)/(1000*60*60*24));
+
+  function setDefaults() {
+    const today = new Date();
+    const d = new Date(today); d.setDate(d.getDate()-10);
+    document.getElementById('last-period').value = d.toISOString().split('T')[0];
+  }
+
+  function syncCycle() { document.getElementById('r-cycle').value=document.getElementById('cycle-len').value; document.getElementById('lbl-cycle').textContent=document.getElementById('cycle-len').value+' days'; calculate(); }
+  function syncDur() { document.getElementById('r-dur').value=document.getElementById('period-dur').value; document.getElementById('lbl-period-dur').textContent=document.getElementById('period-dur').value+' days'; calculate(); }
+  function syncLuteal() { document.getElementById('r-luteal').value=document.getElementById('luteal').value; document.getElementById('lbl-luteal').textContent=document.getElementById('luteal').value+' days'; calculate(); }
+
+  function calculate() {
+    const lpStr = document.getElementById('last-period').value;
+    if (!lpStr) return;
+    const lp = new Date(lpStr + 'T00:00:00');
+    const cycleLen = parseInt(document.getElementById('cycle-len').value)||28;
+    const periodDur = parseInt(document.getElementById('period-dur').value)||5;
+    const luteal = parseInt(document.getElementById('luteal').value)||14;
+    const today = new Date(); today.setHours(0,0,0,0);
+
+    const ovulDay = cycleLen - luteal;
+    const ovulDate = addDays(lp, ovulDay);
+    const fertileStart = addDays(ovulDate, -5);
+    const fertileEnd = addDays(ovulDate, 1);
+    const nextPeriod = addDays(lp, cycleLen);
+
+    document.getElementById('res-ovulation').textContent = fmtDate(ovulDate);
+    document.getElementById('res-fertile-start').textContent = fmtShort(fertileStart);
+    document.getElementById('res-fertile-end').textContent = fmtShort(fertileEnd);
+    document.getElementById('res-next-period').textContent = fmtShort(nextPeriod);
+
+    const daysToOvul = diffDays(today, ovulDate);
+    document.getElementById('res-days-to-ovul').textContent = daysToOvul > 0 ? 'In '+daysToOvul+' days' : daysToOvul === 0 ? 'Today!' : Math.abs(daysToOvul)+' days ago';
+
+    // Phase
+    const dayOfCycle = diffDays(lp, today) + 1;
+    let phase, advice, advBg, advBorder, advColor;
+    if (dayOfCycle >= 1 && dayOfCycle <= periodDur) {
+      phase = 'Menstrual Phase (Day '+dayOfCycle+')';
+      advice = '<strong>You are in your menstrual phase.</strong> Focus on rest and self-care. Iron-rich foods can help replenish nutrients. Light exercise like yoga or walking is beneficial.';
+      advBg='#FEF2F2'; advBorder='#FECACA'; advColor='#7F1D1D';
+    } else if (dayOfCycle > periodDur && dayOfCycle < ovulDay - 4) {
+      phase = 'Follicular Phase (Day '+dayOfCycle+')';
+      advice = '<strong>You are in your follicular phase.</strong> Energy levels rise as estrogen increases. Your fertile window is approaching — start tracking cervical mucus changes if trying to conceive.';
+      advBg='var(--blue-light)'; advBorder='#BFDBFE'; advColor='#1E40AF';
+    } else if (dayOfCycle >= ovulDay - 4 && dayOfCycle <= ovulDay + 1) {
+      phase = '🌸 Fertile Window / Ovulation (Day '+dayOfCycle+')';
+      advice = '<strong>You are in your fertile window!</strong> This is your highest chance of conception. Ovulation is on or around ' + fmtShort(ovulDate) + '. Peak fertility is 1–2 days before ovulation.';
+      advBg='var(--pink-light)'; advBorder='#FBCFE8'; advColor='#BE185D';
+    } else {
+      phase = 'Luteal Phase (Day '+dayOfCycle+')';
+      advice = '<strong>You are in your luteal phase.</strong> Progesterone rises after ovulation. If conception occurred, implantation may happen 6–12 days after ovulation. PMS symptoms may begin toward the end of this phase.';
+      advBg='var(--purple-light)'; advBorder='#DDD6FE'; advColor='#5B21B6';
+    }
+    document.getElementById('res-phase').textContent = phase;
+    const box = document.getElementById('advice-box');
+    box.style.background=advBg; box.style.borderColor=advBorder; box.style.color=advColor;
+    box.innerHTML = advice;
+
+    buildCalendars(lp, cycleLen, periodDur, ovulDay);
+    buildCyclesList(lp, cycleLen, periodDur, ovulDay);
+  }
+
+  function buildCalendars(lp, cycleLen, periodDur, ovulDay) {
+    const today = new Date(); today.setHours(0,0,0,0);
+    const wrap = document.getElementById('calendars-wrap');
+    wrap.innerHTML = '';
+
+    // Build set of special dates
+    const periodDates = new Set(), fertileDates = new Set(), ovulDates = new Set();
+    for (let c = 0; c < 4; c++) {
+      const cycleStart = addDays(lp, c * cycleLen);
+      for (let d = 0; d < periodDur; d++) periodDates.add(addDays(cycleStart, d).toDateString());
+      const ovul = addDays(cycleStart, ovulDay);
+      ovulDates.add(ovul.toDateString());
+      for (let d = -5; d <= 1; d++) if (d !== 0) fertileDates.add(addDays(ovul, d).toDateString());
+    }
+
+    for (let m = 0; m < 3; m++) {
+      const ref = new Date(today.getFullYear(), today.getMonth() + m, 1);
+      const monthName = ref.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+      const daysInMonth = new Date(ref.getFullYear(), ref.getMonth()+1, 0).getDate();
+      const firstDow = ref.getDay();
+
+      const calDiv = document.createElement('div');
+      calDiv.className = 'calendar-wrap';
+      calDiv.innerHTML = `<div class="cal-header"><div class="cal-title">${monthName}</div></div>`;
+      const grid = document.createElement('div');
+      grid.className = 'cal-grid';
+      ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(d => {
+        const el = document.createElement('div'); el.className='cal-day-label'; el.textContent=d; grid.appendChild(el);
+      });
+      for (let i=0;i<firstDow;i++) { const el=document.createElement('div'); el.className='cal-day empty'; grid.appendChild(el); }
+      for (let d=1;d<=daysInMonth;d++) {
+        const date = new Date(ref.getFullYear(), ref.getMonth(), d);
+        const ds = date.toDateString();
+        const el = document.createElement('div');
+        el.textContent = d;
+        let cls = 'cal-day';
+        if (ovulDates.has(ds)) cls += ' ovulation';
+        else if (fertileDates.has(ds)) cls += ' fertile';
+        else if (periodDates.has(ds)) cls += ' period';
+        if (date.toDateString() === today.toDateString()) cls += ' today';
+        el.className = cls;
+        grid.appendChild(el);
+      }
+      calDiv.appendChild(grid);
+      wrap.appendChild(calDiv);
+    }
+  }
+
+  function buildCyclesList(lp, cycleLen, periodDur, ovulDay) {
+    const list = document.getElementById('cycles-list');
+    list.innerHTML = '';
+    for (let c = 0; c < 6; c++) {
+      const start = addDays(lp, c * cycleLen);
+      const ovul = addDays(start, ovulDay);
+      const fStart = addDays(ovul, -5);
+      const row = document.createElement('div');
+      row.className = 'cycle-row';
+      row.innerHTML = `
+        <div><div class="cycle-label">Cycle</div><div class="cycle-num">#${c+1}</div></div>
+        <div><div class="cycle-label">Period Starts</div><div class="cycle-val">${fmtShort(start)}</div></div>
+        <div><div class="cycle-label">Fertile Window</div><div class="cycle-val">${fmtShort(fStart)} – ${fmtShort(ovul)}</div></div>
+        <div><div class="cycle-label">Ovulation</div><div class="cycle-val" style="color:var(--pink);">${fmtShort(ovul)}</div></div>
+      `;
+      list.appendChild(row);
+    }
+  }
+
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+  setDefaults(); calculate();
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

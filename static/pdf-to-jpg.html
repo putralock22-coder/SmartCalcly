@@ -1,0 +1,445 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free PDF to JPG Converter 2025 – Convert PDF Pages to Images Online</title>
+  <meta name="description" content="Convert PDF pages to JPG, PNG, or WebP images online for free. Extract every page as a high-quality image. No upload required — 100% browser-based." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --amber: #D97706; --amber-light: #FFFBEB;
+      --red: #DC2626; --red-light: #FEF2F2; --slate: #64748B; --slate-light: #F8FAFC;
+      --border: #E2E8F0; --text: #0F172A; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, #7F1D1D 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(220,38,38,0.2); color: #FCA5A5; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: #FCA5A5; }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+    .main-area { padding: 40px 0 48px; }
+    /* Drop zone */
+    .drop-zone { border: 2px dashed var(--border); border-radius: var(--radius); padding: 64px 32px; text-align: center; background: var(--white); cursor: pointer; transition: all 0.2s; }
+    .drop-zone:hover, .drop-zone.drag { border-color: var(--red); background: var(--red-light); }
+    .drop-icon { width: 64px; height: 64px; background: var(--red-light); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+    .drop-icon svg { width: 32px; height: 32px; color: var(--red); }
+    .drop-title { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
+    .drop-sub { font-size: 14px; color: var(--slate); }
+    .drop-note { font-size: 12px; color: var(--slate); margin-top: 8px; }
+    /* Options */
+    .options-row { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-end; margin: 20px 0; }
+    .opt-group { flex: 1; min-width: 140px; }
+    .opt-label { font-size: 12px; font-weight: 600; text-transform: uppercase; color: var(--slate); letter-spacing: 0.5px; margin-bottom: 6px; }
+    select, input[type="number"] { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 9px 12px; font-size: 14px; font-family: 'Inter', sans-serif; color: var(--text); outline: none; }
+    select:focus, input:focus { border-color: var(--red); }
+    .convert-btn { background: var(--red); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 12px 28px; font-size: 15px; font-weight: 700; font-family: 'Inter', sans-serif; cursor: pointer; white-space: nowrap; display: flex; align-items: center; gap: 8px; align-self: flex-end; }
+    .convert-btn:hover { background: #B91C1C; }
+    .convert-btn:disabled { background: var(--slate); cursor: not-allowed; }
+    /* File info */
+    .file-info { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 20px; display: none; }
+    .file-info.show { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .fi-icon { width: 48px; height: 48px; background: var(--red-light); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .fi-icon svg { width: 24px; height: 24px; color: var(--red); }
+    .fi-details { flex: 1; }
+    .fi-name { font-size: 15px; font-weight: 600; margin-bottom: 2px; }
+    .fi-meta { font-size: 12px; color: var(--slate); }
+    /* Progress */
+    .progress-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; text-align: center; display: none; margin-bottom: 20px; }
+    .progress-card.show { display: block; }
+    .progress-title { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+    .progress-sub { font-size: 13px; color: var(--slate); margin-bottom: 12px; }
+    .progress-bar-bg { background: var(--slate-light); border-radius: 99px; height: 10px; overflow: hidden; }
+    .progress-bar-fill { height: 100%; background: var(--red); border-radius: 99px; transition: width 0.3s; }
+    /* Results */
+    .results-section { display: none; }
+    .results-section.show { display: block; }
+    .results-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+    .results-title { font-size: 18px; font-weight: 600; font-family: 'DM Serif Display', serif; }
+    .actions { display: flex; gap: 10px; }
+    .action-btn { border: none; border-radius: var(--radius-sm); padding: 10px 18px; font-size: 13px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; }
+    .action-btn.primary { background: var(--red); color: var(--white); }
+    .action-btn.secondary { background: var(--white); border: 1.5px solid var(--border); color: var(--text); }
+    .pages-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+    .page-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .page-img-wrap { background: #F8FAFC; display: flex; align-items: center; justify-content: center; padding: 8px; min-height: 180px; }
+    .page-img { max-width: 100%; max-height: 240px; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .page-info { padding: 10px 12px; }
+    .page-num { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--slate); letter-spacing: 0.4px; margin-bottom: 6px; }
+    .page-size { font-size: 11px; color: var(--slate); margin-bottom: 8px; }
+    .dl-page-btn { width: 100%; background: var(--red); color: var(--white); border: none; border-radius: 6px; padding: 8px; font-size: 12px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; }
+    .dl-page-btn:hover { background: #B91C1C; }
+    /* Loading spinner */
+    .spinner { display: inline-block; width: 20px; height: 20px; border: 3px solid rgba(255,255,255,0.3); border-top-color: var(--white); border-radius: 50%; animation: spin 0.8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    /* Features */
+    .features-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; padding: 32px 0 20px; }
+    @media (max-width: 640px) { .features-grid { grid-template-columns: 1fr; } }
+    .feat-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+    .feat-icon { width: 40px; height: 40px; border-radius: var(--radius-sm); background: var(--red-light); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+    .feat-icon svg { width: 20px; height: 20px; color: var(--red); }
+    .feat-card h3 { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+    .feat-card p { font-size: 13px; color: var(--slate); }
+    /* FAQ */
+    .faq-section { padding: 32px 0 40px; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--text); margin-bottom: 6px; }
+    .section-sub { font-size: 14px; color: var(--slate); margin-bottom: 20px; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--slate); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    footer .disclaimer { font-size: 11px; color: #475569; margin-top: 12px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .error-banner { background: var(--red-light); border: 1px solid #FCA5A5; border-radius: var(--radius-sm); padding: 14px 18px; color: var(--red); font-size: 14px; margin-bottom: 16px; display: none; }
+    .error-banner.show { display: block; }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav><a href="index.html">Home</a><a href="image-compressor.html">Image Compressor</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-eyebrow">Browser-based · Private · Free</div>
+  <h1>PDF to JPG<br><em>Converter</em></h1>
+  <p>Convert every page of your PDF to high-quality JPG, PNG, or WebP images. Runs entirely in your browser — no uploads, no waiting.</p>
+</section>
+<div class="container">
+  <div class="main-area">
+    <div class="error-banner" id="error-banner"></div>
+
+    <div class="drop-zone" id="drop-zone" onclick="document.getElementById('file-input').click()" ondragover="onDragOver(event)" ondragleave="onDragLeave(event)" ondrop="onDrop(event)">
+      <div class="drop-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="16" y1="13" x2="8" y2="13"/>
+          <line x1="16" y1="17" x2="8" y2="17"/>
+          <polyline points="10 9 9 9 8 9"/>
+        </svg>
+      </div>
+      <div class="drop-title">Drop your PDF here or click to browse</div>
+      <div class="drop-sub">Supports PDF files up to 50MB</div>
+      <div class="drop-note">All processing happens in your browser — your file is never uploaded</div>
+      <input type="file" id="file-input" accept=".pdf,application/pdf" style="display:none;" onchange="handleFile(this.files[0])" />
+    </div>
+
+    <div class="file-info" id="file-info">
+      <div class="fi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+      <div class="fi-details">
+        <div class="fi-name" id="fi-name">document.pdf</div>
+        <div class="fi-meta" id="fi-meta">0 pages · 0 MB</div>
+      </div>
+    </div>
+
+    <div class="options-row" id="options-row" style="display:none;">
+      <div class="opt-group">
+        <div class="opt-label">Output Format</div>
+        <select id="opt-format">
+          <option value="jpeg">JPG (smaller file, no transparency)</option>
+          <option value="png">PNG (larger file, lossless)</option>
+          <option value="webp">WebP (best compression)</option>
+        </select>
+      </div>
+      <div class="opt-group">
+        <div class="opt-label">Quality</div>
+        <select id="opt-quality">
+          <option value="0.95">High (95%)</option>
+          <option value="0.85" selected>Standard (85%)</option>
+          <option value="0.70">Draft (70%)</option>
+        </select>
+      </div>
+      <div class="opt-group">
+        <div class="opt-label">Scale (DPI)</div>
+        <select id="opt-scale">
+          <option value="1">72 DPI (screen)</option>
+          <option value="1.5" selected>108 DPI (standard)</option>
+          <option value="2">144 DPI (high quality)</option>
+          <option value="3">216 DPI (print quality)</option>
+        </select>
+      </div>
+      <div class="opt-group">
+        <div class="opt-label">Pages</div>
+        <select id="opt-pages">
+          <option value="all">All pages</option>
+          <option value="first">First page only</option>
+          <option value="range">Custom range</option>
+        </select>
+      </div>
+      <button class="convert-btn" id="convert-btn" onclick="startConvert()">
+        Convert to Images
+      </button>
+    </div>
+
+    <div class="progress-card" id="progress-card">
+      <div class="progress-title" id="prog-title">Converting PDF...</div>
+      <div class="progress-sub" id="prog-sub">Rendering page 1...</div>
+      <div class="progress-bar-bg"><div class="progress-bar-fill" id="prog-bar" style="width:0%"></div></div>
+    </div>
+
+    <div class="results-section" id="results-section">
+      <div class="results-header">
+        <div class="results-title" id="results-title">0 Pages Converted</div>
+        <div class="actions">
+          <button class="action-btn secondary" onclick="resetTool()">Convert another PDF</button>
+          <button class="action-btn primary" onclick="downloadAll()">Download All</button>
+        </div>
+      </div>
+      <div class="pages-grid" id="pages-grid"></div>
+    </div>
+  </div>
+
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h3>100% Private</h3>
+      <p>PDF.js renders your PDF in the browser using WebAssembly. No file is ever uploaded to any server.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+      <h3>High Quality Output</h3>
+      <p>Render at up to 216 DPI (3× scale) for crisp, print-quality images from your PDF pages.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+      <h3>Batch Download</h3>
+      <p>Convert all pages at once and download them individually or all together with one click.</p>
+    </div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title">PDF to Image FAQs</h2>
+    <p class="section-sub">Common questions about converting PDF files to images.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Why convert PDF to JPG?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Common reasons include: sharing a specific page as an image on social media, embedding a PDF page in a website without a PDF viewer, creating thumbnails for document previews, extracting infographics or charts from PDFs for presentations, sending via messaging apps that don't support PDF attachments, and converting for use in image-only workflows like graphic design tools.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Which format should I choose — JPG, PNG, or WebP?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a"><strong>JPG</strong> is best for PDFs with photographs or complex graphics — small file size, widely supported, but no transparency. <strong>PNG</strong> is best when you need transparency (e.g., PDFs with white backgrounds you want transparent) or lossless quality for text-heavy documents — larger files. <strong>WebP</strong> gives the best compression (smallest files) while maintaining good quality — ideal for web use, but slightly less universal support than JPG/PNG.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What DPI/scale setting should I use?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a"><strong>Standard (108 DPI / 1.5×)</strong> — good for web display and general use. <strong>High quality (144 DPI / 2×)</strong> — sharp on retina/HiDPI displays, good for presentations. <strong>Print quality (216 DPI / 3×)</strong> — suitable for printing or when you need to zoom in on details. Higher scale = larger image dimensions and file size. A single page at 3× scale can produce a 2000–4000px wide image, suitable for most print workflows.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Why is my PDF showing garbled text or fonts?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">This can happen with PDFs that use embedded fonts not fully supported by the browser's PDF renderer. PDFs created from scanned documents render as images and will always look correct. For PDFs with unusual fonts, try downloading the image at a higher scale — sometimes font rendering improves. If the issue persists, opening the PDF in Adobe Acrobat or a desktop application and printing/exporting from there will give the best results.</div>
+    </div>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy</a><a href="#">Terms</a><a href="index.html">All Tools</a></div>
+  <p class="disclaimer">All PDF processing uses PDF.js and runs entirely in your browser. No files are uploaded to any server. SmartCalcly does not access or store your PDF content.</p>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+  if (typeof pdfjsLib !== 'undefined') {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  }
+
+  let pdfDoc = null;
+  let pageImages = [];
+  let currentFileName = '';
+
+  function onDragOver(e) { e.preventDefault(); document.getElementById('drop-zone').classList.add('drag'); }
+  function onDragLeave() { document.getElementById('drop-zone').classList.remove('drag'); }
+  function onDrop(e) { e.preventDefault(); document.getElementById('drop-zone').classList.remove('drag'); const f = e.dataTransfer.files[0]; if (f) handleFile(f); }
+
+  function showError(msg) {
+    const el = document.getElementById('error-banner');
+    el.textContent = '⚠ ' + msg;
+    el.classList.add('show');
+  }
+
+  function handleFile(file) {
+    if (!file) return;
+    if (!file.type.includes('pdf') && !file.name.endsWith('.pdf')) {
+      showError('Please select a PDF file.');
+      return;
+    }
+    if (file.size > 50 * 1024 * 1024) {
+      showError('File too large. Maximum size is 50MB.');
+      return;
+    }
+    document.getElementById('error-banner').classList.remove('show');
+    currentFileName = file.name.replace('.pdf', '');
+    const reader = new FileReader();
+    reader.onload = async e => {
+      try {
+        const typedArray = new Uint8Array(e.target.result);
+        if (typeof pdfjsLib === 'undefined') {
+          showError('PDF.js library failed to load. Please check your internet connection and try again.');
+          return;
+        }
+        const loadingTask = pdfjsLib.getDocument({ data: typedArray });
+        pdfDoc = await loadingTask.promise;
+        const numPages = pdfDoc.numPages;
+        const sizeMB = (file.size / 1024 / 1024).toFixed(2);
+        document.getElementById('fi-name').textContent = file.name;
+        document.getElementById('fi-meta').textContent = `${numPages} page${numPages !== 1 ? 's' : ''} · ${sizeMB} MB`;
+        document.getElementById('file-info').classList.add('show');
+        document.getElementById('options-row').style.display = 'flex';
+        document.getElementById('drop-zone').style.display = 'none';
+      } catch(err) {
+        showError('Could not read PDF. The file may be corrupted, password-protected, or an unsupported format.');
+        console.error(err);
+      }
+    };
+    reader.readAsArrayBuffer(file);
+  }
+
+  async function startConvert() {
+    if (!pdfDoc) return;
+    const format = document.getElementById('opt-format').value;
+    const quality = parseFloat(document.getElementById('opt-quality').value);
+    const scale = parseFloat(document.getElementById('opt-scale').value);
+    const pagesPref = document.getElementById('opt-pages').value;
+
+    let pageNums = [];
+    if (pagesPref === 'all') {
+      for (let i = 1; i <= pdfDoc.numPages; i++) pageNums.push(i);
+    } else if (pagesPref === 'first') {
+      pageNums = [1];
+    } else {
+      const range = prompt('Enter page range (e.g. 1-5 or 1,3,5):');
+      if (!range) return;
+      pageNums = parseRange(range, pdfDoc.numPages);
+      if (!pageNums.length) { showError('Invalid page range.'); return; }
+    }
+
+    pageImages = [];
+    document.getElementById('pages-grid').innerHTML = '';
+    document.getElementById('results-section').classList.remove('show');
+    document.getElementById('progress-card').classList.add('show');
+    document.getElementById('options-row').style.display = 'none';
+
+    const mimeType = format === 'png' ? 'image/png' : format === 'webp' ? 'image/webp' : 'image/jpeg';
+    const ext = format === 'png' ? '.png' : format === 'webp' ? '.webp' : '.jpg';
+
+    for (let idx = 0; idx < pageNums.length; idx++) {
+      const pageNum = pageNums[idx];
+      const pct = Math.round((idx / pageNums.length) * 100);
+      document.getElementById('prog-title').textContent = `Converting page ${pageNum} of ${pdfDoc.numPages}...`;
+      document.getElementById('prog-sub').textContent = `${idx + 1} of ${pageNums.length} pages done`;
+      document.getElementById('prog-bar').style.width = pct + '%';
+
+      try {
+        const page = await pdfDoc.getPage(pageNum);
+        const viewport = page.getViewport({ scale });
+        const canvas = document.createElement('canvas');
+        canvas.width = viewport.width;
+        canvas.height = viewport.height;
+        const ctx = canvas.getContext('2d');
+        if (format !== 'png') { ctx.fillStyle = '#FFFFFF'; ctx.fillRect(0, 0, canvas.width, canvas.height); }
+        await page.render({ canvasContext: ctx, viewport }).promise;
+        const dataUrl = canvas.toDataURL(mimeType, quality);
+        const blob = await (await fetch(dataUrl)).blob();
+        const name = `${currentFileName}_page${pageNum}${ext}`;
+        pageImages.push({ name, blob, dataUrl, width: canvas.width, height: canvas.height, pageNum });
+        renderPageCard(pageImages[pageImages.length - 1], pageImages.length - 1);
+      } catch(err) {
+        console.error('Error rendering page', pageNum, err);
+      }
+    }
+
+    document.getElementById('prog-bar').style.width = '100%';
+    document.getElementById('progress-card').classList.remove('show');
+    document.getElementById('results-title').textContent = `${pageImages.length} Page${pageImages.length !== 1 ? 's' : ''} Converted`;
+    document.getElementById('results-section').classList.add('show');
+    document.getElementById('results-section').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function renderPageCard(p, idx) {
+    const sizekb = (p.blob.size / 1024).toFixed(1);
+    const card = document.createElement('div');
+    card.className = 'page-card';
+    card.innerHTML = `
+      <div class="page-img-wrap">
+        <img class="page-img" src="${p.dataUrl}" alt="Page ${p.pageNum}" />
+      </div>
+      <div class="page-info">
+        <div class="page-num">Page ${p.pageNum}</div>
+        <div class="page-size">${p.width}×${p.height} · ${sizekb} KB</div>
+        <button class="dl-page-btn" onclick="downloadPage(${idx})">Download</button>
+      </div>
+    `;
+    document.getElementById('pages-grid').appendChild(card);
+  }
+
+  function downloadPage(idx) {
+    const p = pageImages[idx];
+    const url = URL.createObjectURL(p.blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = p.name;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function downloadAll() {
+    pageImages.forEach((p, i) => setTimeout(() => downloadPage(i), i * 400));
+  }
+
+  function parseRange(str, max) {
+    const result = new Set();
+    str.split(',').forEach(part => {
+      const trimmed = part.trim();
+      if (trimmed.includes('-')) {
+        const [lo, hi] = trimmed.split('-').map(Number);
+        for (let i = Math.max(1, lo); i <= Math.min(max, hi); i++) result.add(i);
+      } else {
+        const n = parseInt(trimmed);
+        if (n >= 1 && n <= max) result.add(n);
+      }
+    });
+    return [...result].sort((a, b) => a - b);
+  }
+
+  function resetTool() {
+    pdfDoc = null;
+    pageImages = [];
+    document.getElementById('file-info').classList.remove('show');
+    document.getElementById('options-row').style.display = 'none';
+    document.getElementById('results-section').classList.remove('show');
+    document.getElementById('pages-grid').innerHTML = '';
+    document.getElementById('drop-zone').style.display = 'block';
+    document.getElementById('file-input').value = '';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

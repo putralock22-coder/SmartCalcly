@@ -1,0 +1,472 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free BMI Calculator 2025 – Body Mass Index for Adults (US & Metric)</title>
+  <meta name="description" content="Calculate your BMI instantly in imperial (lbs/ft) or metric (kg/cm). Get your BMI category, healthy weight range, and personalized health insights. Free, no sign-up." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --amber: #D97706; --amber-light: #FFFBEB;
+      --red: #DC2626; --red-light: #FEF2F2; --orange: #EA580C; --orange-light: #FFF7ED;
+      --slate: #64748B; --slate-light: #F8FAFC; --border: #E2E8F0; --text: #0F172A;
+      --text-muted: #64748B; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; letter-spacing: -0.3px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; transition: color 0.15s; }
+    nav a:hover { color: var(--white); }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(96,165,250,0.15); color: #93C5FD; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: #60A5FA; }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .calc-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 40px 0; }
+    @media (max-width: 768px) { .calc-wrapper { grid-template-columns: 1fr; } }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
+    .card-title { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 22px; display: flex; align-items: center; gap: 8px; }
+    .card-title svg { width: 18px; height: 18px; color: var(--blue); flex-shrink: 0; }
+    .toggle-wrap { display: flex; background: var(--slate-light); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 4px; margin-bottom: 24px; gap: 4px; }
+    .toggle-btn { flex: 1; padding: 9px; font-size: 14px; font-weight: 500; font-family: 'Inter', sans-serif; border: none; border-radius: 6px; cursor: pointer; transition: all 0.15s; background: transparent; color: var(--slate); }
+    .toggle-btn.active { background: var(--white); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .field { margin-bottom: 20px; }
+    .field label { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; font-weight: 500; color: var(--slate); margin-bottom: 8px; }
+    .field label .val { font-size: 14px; font-weight: 600; color: var(--text); }
+    .input-wrap { position: relative; display: flex; align-items: center; }
+    .input-suffix { position: absolute; right: 12px; font-size: 14px; font-weight: 500; color: var(--slate); pointer-events: none; }
+    input[type="number"] { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 10px 44px 10px 12px; font-size: 15px; font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); outline: none; transition: border-color 0.15s; -moz-appearance: textfield; }
+    input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; }
+    input[type="number"]:focus { border-color: var(--blue); }
+    input[type="range"] { width: 100%; height: 5px; -webkit-appearance: none; background: var(--border); border-radius: 99px; outline: none; margin-top: 10px; cursor: pointer; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: var(--blue); border: 3px solid var(--white); box-shadow: 0 0 0 1.5px var(--blue); cursor: pointer; }
+    input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--blue); border: 3px solid var(--white); cursor: pointer; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    select { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; font-size: 15px; font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); outline: none; cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+    .calc-btn { width: 100%; background: var(--blue); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 14px; font-size: 15px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; transition: background 0.15s; margin-top: 8px; }
+    .calc-btn:hover { background: #1D4ED8; }
+
+    /* BMI Gauge */
+    .bmi-gauge-wrap { position: relative; text-align: center; margin-bottom: 20px; }
+    .gauge-svg { width: 100%; max-width: 280px; }
+    .bmi-number { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); text-align: center; }
+    .bmi-val { font-family: 'DM Serif Display', serif; font-size: 48px; letter-spacing: -2px; line-height: 1; }
+    .bmi-cat { font-size: 14px; font-weight: 600; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+    .stat-box { background: var(--slate-light); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+    .stat-box .stat-label { font-size: 11px; font-weight: 500; color: var(--slate); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+    .stat-box .stat-val { font-size: 18px; font-weight: 600; color: var(--text); }
+    .stat-box.green { background: var(--green-light); border-color: #A7F3D0; }
+    .stat-box.green .stat-val { color: var(--green); }
+    .stat-box.amber { background: var(--amber-light); border-color: #FDE68A; }
+    .stat-box.amber .stat-val { color: var(--amber); }
+    .stat-box.blue { background: var(--blue-light); border-color: #BFDBFE; }
+    .stat-box.blue .stat-val { color: var(--blue); }
+
+    /* BMI Scale */
+    .bmi-scale { margin-bottom: 20px; }
+    .scale-bar { display: flex; height: 10px; border-radius: 99px; overflow: hidden; margin-bottom: 8px; }
+    .scale-seg { flex: 1; }
+    .scale-labels { display: flex; justify-content: space-between; font-size: 10px; color: var(--slate); }
+    .scale-cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+    .scale-cat { padding: 8px 10px; border-radius: var(--radius-sm); text-align: center; }
+    .scale-cat .sc-range { font-size: 11px; font-weight: 600; }
+    .scale-cat .sc-label { font-size: 10px; margin-top: 2px; }
+    .scale-cat.underweight { background: #EFF6FF; color: #1D4ED8; }
+    .scale-cat.normal { background: var(--green-light); color: var(--green); }
+    .scale-cat.overweight { background: var(--amber-light); color: var(--amber); }
+    .scale-cat.obese { background: var(--red-light); color: var(--red); }
+    .scale-cat.active-cat { outline: 2px solid currentColor; outline-offset: 2px; }
+
+    .info-section { margin-top: 40px; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--text); margin-bottom: 6px; }
+    .section-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; }
+    .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 32px; }
+    @media (max-width: 640px) { .info-grid { grid-template-columns: 1fr; } }
+    .info-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; }
+    .info-card h3 { font-size: 15px; font-weight: 600; margin-bottom: 12px; }
+    .info-card table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .info-card table td { padding: 7px 0; border-bottom: 1px solid var(--border); }
+    .info-card table tr:last-child td { border-bottom: none; }
+    .info-card table td:last-child { text-align: right; font-weight: 500; }
+    .faq-section { padding: 48px 0; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; flex-shrink: 0; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    footer a:hover { color: var(--white); }
+    footer .disclaimer { font-size: 11px; color: #475569; margin-top: 12px; max-width: 600px; margin-left: auto; margin-right: auto; }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="mortgage-calculator.html">Mortgage</a>
+    <a href="salary-tax-calculator.html">Salary Tax</a>
+    <a href="loan-calculator.html">Loan</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-eyebrow">Free · No sign-up · Instant results</div>
+  <h1>BMI Calculator<br><em>Imperial (lbs/ft) & Metric</em></h1>
+  <p>Calculate your Body Mass Index instantly. Get your BMI category, healthy weight range, and personalized insights based on your height and weight.</p>
+</section>
+
+<div class="container">
+  <div class="calc-wrapper">
+    <!-- Input -->
+    <div class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        Your Measurements
+      </div>
+
+      <div class="toggle-wrap">
+        <button class="toggle-btn active" onclick="setUnit('imperial', this)">🇺🇸 Imperial (lbs/ft)</button>
+        <button class="toggle-btn" onclick="setUnit('metric', this)">🌍 Metric (kg/cm)</button>
+      </div>
+
+      <div id="imperial-fields">
+        <div class="field">
+          <label>Height <span class="val" id="lbl-height-imp">5 ft 9 in</span></label>
+          <div class="field-row">
+            <div class="input-wrap"><input type="number" id="height-ft" value="5" min="1" max="8" step="1" oninput="syncImperial()" /><span class="input-suffix">ft</span></div>
+            <div class="input-wrap"><input type="number" id="height-in" value="9" min="0" max="11" step="1" oninput="syncImperial()" /><span class="input-suffix">in</span></div>
+          </div>
+          <input type="range" id="r-height-imp" min="48" max="96" step="1" value="69" oninput="rangeImperialHeight(this.value)" />
+        </div>
+        <div class="field">
+          <label>Weight <span class="val" id="lbl-weight-imp">170 lbs</span></label>
+          <div class="input-wrap"><input type="number" id="weight-lbs" value="170" min="50" max="700" step="1" oninput="calculate()" /><span class="input-suffix">lbs</span></div>
+          <input type="range" id="r-weight-imp" min="80" max="400" step="1" value="170" oninput="document.getElementById('weight-lbs').value=this.value;document.getElementById('lbl-weight-imp').textContent=this.value+' lbs';calculate()" />
+        </div>
+      </div>
+
+      <div id="metric-fields" style="display:none;">
+        <div class="field">
+          <label>Height <span class="val" id="lbl-height-met">175 cm</span></label>
+          <div class="input-wrap"><input type="number" id="height-cm" value="175" min="100" max="250" step="1" oninput="calculate()" /><span class="input-suffix">cm</span></div>
+          <input type="range" id="r-height-met" min="120" max="220" step="1" value="175" oninput="document.getElementById('height-cm').value=this.value;document.getElementById('lbl-height-met').textContent=this.value+' cm';calculate()" />
+        </div>
+        <div class="field">
+          <label>Weight <span class="val" id="lbl-weight-met">77 kg</span></label>
+          <div class="input-wrap"><input type="number" id="weight-kg" value="77" min="20" max="300" step="0.5" oninput="calculate()" /><span class="input-suffix">kg</span></div>
+          <input type="range" id="r-weight-met" min="30" max="200" step="1" value="77" oninput="document.getElementById('weight-kg').value=this.value;document.getElementById('lbl-weight-met').textContent=this.value+' kg';calculate()" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Age <span class="val" id="lbl-age">30</span></label>
+        <div class="input-wrap"><input type="number" id="age" value="30" min="2" max="120" step="1" oninput="document.getElementById('lbl-age').textContent=this.value+' yrs';calculate()" /><span class="input-suffix">yrs</span></div>
+        <input type="range" id="r-age" min="18" max="80" step="1" value="30" oninput="document.getElementById('age').value=this.value;document.getElementById('lbl-age').textContent=this.value+' yrs';calculate()" />
+      </div>
+
+      <div class="field">
+        <label>Sex</label>
+        <select id="sex" onchange="calculate()">
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </div>
+
+      <button class="calc-btn" onclick="calculate()">Calculate BMI</button>
+    </div>
+
+    <!-- Results -->
+    <div>
+      <div class="card">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Your BMI Results
+        </div>
+
+        <!-- Gauge -->
+        <div class="bmi-gauge-wrap">
+          <svg class="gauge-svg" viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="gUnder" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#60A5FA"/></linearGradient>
+              <linearGradient id="gNormal" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#34D399"/></linearGradient>
+              <linearGradient id="gOver" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#FBBF24"/></linearGradient>
+              <linearGradient id="gObese" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#EF4444"/><stop offset="100%" stop-color="#F87171"/></linearGradient>
+            </defs>
+            <!-- Background arc segments -->
+            <path d="M 30 140 A 110 110 0 0 1 82 40" fill="none" stroke="url(#gUnder)" stroke-width="18" stroke-linecap="round"/>
+            <path d="M 85 38 A 110 110 0 0 1 160 30" fill="none" stroke="url(#gNormal)" stroke-width="18" stroke-linecap="round"/>
+            <path d="M 163 31 A 110 110 0 0 1 218 60" fill="none" stroke="url(#gOver)" stroke-width="18" stroke-linecap="round"/>
+            <path d="M 220 63 A 110 110 0 0 1 250 140" fill="none" stroke="url(#gObese)" stroke-width="18" stroke-linecap="round"/>
+            <!-- Needle -->
+            <g id="needle-g" transform-origin="140 140">
+              <line id="needle" x1="140" y1="140" x2="140" y2="42" stroke="#0F2342" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="140" cy="140" r="7" fill="#0F2342"/>
+              <circle cx="140" cy="140" r="4" fill="white"/>
+            </g>
+          </svg>
+          <div class="bmi-number">
+            <div class="bmi-val" id="bmi-val" style="color:#0F2342;">24.7</div>
+            <div class="bmi-cat" id="bmi-cat" style="color:var(--green);">Normal weight</div>
+          </div>
+        </div>
+
+        <!-- BMI Scale -->
+        <div class="bmi-scale">
+          <div class="scale-bar">
+            <div class="scale-seg" style="background:#3B82F6;flex:1.85;"></div>
+            <div class="scale-seg" style="background:#10B981;flex:2.5;"></div>
+            <div class="scale-seg" style="background:#F59E0B;flex:5;"></div>
+            <div class="scale-seg" style="background:#EF4444;flex:5;"></div>
+          </div>
+          <div class="scale-labels"><span>15</span><span>18.5</span><span>25</span><span>30</span><span>40+</span></div>
+          <div class="scale-cats">
+            <div class="scale-cat underweight" id="cat-under"><div class="sc-range">&lt;18.5</div><div class="sc-label">Underweight</div></div>
+            <div class="scale-cat normal active-cat" id="cat-normal"><div class="sc-range">18.5–24.9</div><div class="sc-label">Normal</div></div>
+            <div class="scale-cat overweight" id="cat-over"><div class="sc-range">25–29.9</div><div class="sc-label">Overweight</div></div>
+            <div class="scale-cat obese" id="cat-obese"><div class="sc-range">≥30</div><div class="sc-label">Obese</div></div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box green"><div class="stat-label">Healthy Weight Range</div><div class="stat-val" id="res-healthy">125–168 lbs</div></div>
+          <div class="stat-box blue"><div class="stat-label">To Reach Normal BMI</div><div class="stat-val" id="res-to-go">On track</div></div>
+          <div class="stat-box"><div class="stat-label">Ideal Body Weight</div><div class="stat-val" id="res-ideal">166 lbs</div></div>
+          <div class="stat-box amber"><div class="stat-label">Est. Body Fat</div><div class="stat-val" id="res-bf">18–22%</div></div>
+        </div>
+
+        <div id="advice-box" style="background:var(--green-light);border:1px solid #A7F3D0;border-radius:var(--radius-sm);padding:14px 16px;font-size:13px;color:#065F46;line-height:1.6;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-section">
+    <h2 class="section-title">BMI Reference Tables</h2>
+    <p class="section-sub">Standard BMI categories and healthy weight ranges by height.</p>
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>BMI Categories (Adults)</h3>
+        <table>
+          <tr><td style="color:#3B82F6;">Underweight</td><td>Below 18.5</td></tr>
+          <tr><td style="color:var(--green);">Normal weight</td><td>18.5 – 24.9</td></tr>
+          <tr><td style="color:var(--amber);">Overweight</td><td>25.0 – 29.9</td></tr>
+          <tr><td style="color:var(--orange);">Obese Class I</td><td>30.0 – 34.9</td></tr>
+          <tr><td style="color:var(--red);">Obese Class II</td><td>35.0 – 39.9</td></tr>
+          <tr><td style="color:#7F1D1D;">Obese Class III</td><td>40.0 and above</td></tr>
+        </table>
+      </div>
+      <div class="info-card">
+        <h3>Healthy Weight by Height (Imperial)</h3>
+        <table>
+          <tr><td>5'0" (152 cm)</td><td style="color:var(--green);">97–123 lbs</td></tr>
+          <tr><td>5'3" (160 cm)</td><td style="color:var(--green);">107–135 lbs</td></tr>
+          <tr><td>5'6" (168 cm)</td><td style="color:var(--green);">118–148 lbs</td></tr>
+          <tr><td>5'9" (175 cm)</td><td style="color:var(--green);">128–162 lbs</td></tr>
+          <tr><td>6'0" (183 cm)</td><td style="color:var(--green);">140–177 lbs</td></tr>
+          <tr><td>6'3" (191 cm)</td><td style="color:var(--green);">152–192 lbs</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title" style="margin-bottom:6px;">BMI FAQs</h2>
+    <p class="section-sub">Common questions about Body Mass Index and what it means for your health.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is BMI and how is it calculated?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">BMI (Body Mass Index) is a measure of body fat based on height and weight. The formula is: BMI = weight(kg) / height(m)². In imperial units: BMI = (weight in lbs × 703) / height in inches². It was developed in the 1830s by Adolphe Quetelet and is widely used as a quick screening tool for weight categories that may lead to health problems.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is BMI an accurate measure of health?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">BMI is a useful screening tool but has significant limitations. It doesn't directly measure body fat and doesn't account for muscle mass (athletes may have a high BMI but low body fat), bone density, age, sex, or ethnic differences in body composition. A person can have a "normal" BMI but still have metabolic health issues. Always use BMI alongside other health metrics like waist circumference, blood pressure, and blood tests for a complete picture.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is a healthy BMI for adults?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">For most adults, a BMI between 18.5 and 24.9 is considered healthy. However, optimal BMI may vary by age and ethnicity. For example, Asian populations may face higher health risks at lower BMI thresholds (some organizations recommend 18.5–22.9 as normal for Asian adults). After age 65, a slightly higher BMI (up to 27) may actually be protective against bone density loss and frailty.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How do I lose weight to reach a healthy BMI?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Safe, sustainable weight loss is typically 0.5–1 kg (1–2 lbs) per week, achieved through a calorie deficit of 500–750 calories per day. This combines reduced calorie intake (primarily) with increased physical activity. The CDC and NHS recommend at least 150 minutes of moderate aerobic activity per week. Crash diets or extreme restriction rarely lead to lasting results and can harm metabolic health. Always consult a doctor or registered dietitian before starting a weight loss program.</div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Contact</a><a href="index.html">All Calculators</a></div>
+  <p class="disclaimer">BMI calculations are for informational purposes only and do not constitute medical advice. BMI is a screening tool, not a diagnostic measure. Consult a qualified healthcare professional for personalized health and nutrition advice.</p>
+</footer>
+
+<script>
+  let unit = 'imperial';
+
+  function setUnit(u, btn) {
+    unit = u;
+    document.querySelectorAll('.toggle-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('imperial-fields').style.display = u === 'imperial' ? '' : 'none';
+    document.getElementById('metric-fields').style.display = u === 'metric' ? '' : 'none';
+    calculate();
+  }
+
+  function syncImperial() {
+    const ft = parseInt(document.getElementById('height-ft').value) || 0;
+    const ins = parseInt(document.getElementById('height-in').value) || 0;
+    const totalIn = ft * 12 + ins;
+    document.getElementById('r-height-imp').value = totalIn;
+    document.getElementById('lbl-height-imp').textContent = ft + ' ft ' + ins + ' in';
+    calculate();
+  }
+
+  function rangeImperialHeight(val) {
+    const total = parseInt(val);
+    const ft = Math.floor(total / 12);
+    const ins = total % 12;
+    document.getElementById('height-ft').value = ft;
+    document.getElementById('height-in').value = ins;
+    document.getElementById('lbl-height-imp').textContent = ft + ' ft ' + ins + ' in';
+    calculate();
+  }
+
+  function getBMIData() {
+    let heightM, weightKg;
+    if (unit === 'imperial') {
+      const ft = parseFloat(document.getElementById('height-ft').value) || 0;
+      const ins = parseFloat(document.getElementById('height-in').value) || 0;
+      const totalIn = ft * 12 + ins;
+      heightM = totalIn * 0.0254;
+      weightKg = (parseFloat(document.getElementById('weight-lbs').value) || 0) * 0.453592;
+      document.getElementById('lbl-weight-imp').textContent = document.getElementById('weight-lbs').value + ' lbs';
+      document.getElementById('r-weight-imp').value = document.getElementById('weight-lbs').value;
+    } else {
+      heightM = (parseFloat(document.getElementById('height-cm').value) || 0) / 100;
+      weightKg = parseFloat(document.getElementById('weight-kg').value) || 0;
+      document.getElementById('lbl-weight-met').textContent = document.getElementById('weight-kg').value + ' kg';
+      document.getElementById('r-weight-met').value = document.getElementById('weight-kg').value;
+      document.getElementById('lbl-height-met').textContent = document.getElementById('height-cm').value + ' cm';
+      document.getElementById('r-height-met').value = document.getElementById('height-cm').value;
+    }
+    return { heightM, weightKg };
+  }
+
+  function calculate() {
+    const { heightM, weightKg } = getBMIData();
+    const age = parseInt(document.getElementById('age').value) || 30;
+    const sex = document.getElementById('sex').value;
+
+    if (heightM <= 0 || weightKg <= 0) return;
+
+    const bmi = weightKg / (heightM * heightM);
+    const bmiRound = Math.round(bmi * 10) / 10;
+
+    // Category
+    let cat, catColor, catClass;
+    if (bmi < 18.5) { cat = 'Underweight'; catColor = '#3B82F6'; catClass = 'under'; }
+    else if (bmi < 25) { cat = 'Normal weight'; catColor = '#059669'; catClass = 'normal'; }
+    else if (bmi < 30) { cat = 'Overweight'; catColor = '#D97706'; catClass = 'over'; }
+    else { cat = 'Obese'; catColor = '#DC2626'; catClass = 'obese'; }
+
+    document.getElementById('bmi-val').textContent = bmiRound.toFixed(1);
+    document.getElementById('bmi-val').style.color = catColor;
+    document.getElementById('bmi-cat').textContent = cat;
+    document.getElementById('bmi-cat').style.color = catColor;
+
+    // Needle rotation: BMI 15=−90deg, BMI 40=90deg
+    const minBMI = 15, maxBMI = 40;
+    const clampedBMI = Math.max(minBMI, Math.min(maxBMI, bmi));
+    const angle = ((clampedBMI - minBMI) / (maxBMI - minBMI)) * 180 - 90;
+    document.getElementById('needle-g').setAttribute('transform', `rotate(${angle}, 140, 140)`);
+
+    // Active category
+    ['under','normal','over','obese'].forEach(c => {
+      const el = document.getElementById('cat-' + c);
+      if (el) el.classList.remove('active-cat');
+    });
+    const activeEl = document.getElementById('cat-' + catClass);
+    if (activeEl) activeEl.classList.add('active-cat');
+
+    // Healthy weight range
+    const minHealthyKg = 18.5 * heightM * heightM;
+    const maxHealthyKg = 24.9 * heightM * heightM;
+    const idealKg = 22 * heightM * heightM;
+
+    let healthyStr, idealStr, toGoStr;
+    if (unit === 'imperial') {
+      const toL = kg => Math.round(kg / 0.453592);
+      healthyStr = toL(minHealthyKg) + '–' + toL(maxHealthyKg) + ' lbs';
+      idealStr = toL(idealKg) + ' lbs';
+      const diffKg = bmi < 18.5 ? minHealthyKg - weightKg : bmi >= 25 ? weightKg - maxHealthyKg : 0;
+      toGoStr = diffKg > 0 ? (bmi < 18.5 ? '+' : '−') + toL(diffKg) + ' lbs' : 'In range ✓';
+    } else {
+      healthyStr = minHealthyKg.toFixed(1) + '–' + maxHealthyKg.toFixed(1) + ' kg';
+      idealStr = idealKg.toFixed(1) + ' kg';
+      const diffKg = bmi < 18.5 ? minHealthyKg - weightKg : bmi >= 25 ? weightKg - maxHealthyKg : 0;
+      toGoStr = diffKg > 0 ? (bmi < 18.5 ? '+' : '−') + diffKg.toFixed(1) + ' kg' : 'In range ✓';
+    }
+
+    document.getElementById('res-healthy').textContent = healthyStr;
+    document.getElementById('res-ideal').textContent = idealStr;
+    document.getElementById('res-to-go').textContent = toGoStr;
+
+    // Estimated body fat (Deurenberg formula)
+    const bf = (1.20 * bmi) + (0.23 * age) - (10.8 * (sex === 'male' ? 1 : 0)) - 5.4;
+    document.getElementById('res-bf').textContent = Math.max(3, Math.round(bf - 2)) + '–' + Math.round(bf + 2) + '%';
+
+    // Advice
+    const adviceBox = document.getElementById('advice-box');
+    let adviceColor, adviceBorder, adviceText;
+    if (catClass === 'normal') {
+      adviceColor = '#065F46'; adviceBorder = '#A7F3D0';
+      adviceBox.style.background = 'var(--green-light)';
+      adviceText = '<strong>You\'re in a healthy weight range.</strong> Maintain your current lifestyle with regular physical activity (150+ min/week) and a balanced diet. Schedule regular health checkups to monitor overall wellbeing.';
+    } else if (catClass === 'under') {
+      adviceColor = '#1E40AF'; adviceBorder = '#BFDBFE';
+      adviceBox.style.background = 'var(--blue-light)';
+      adviceText = '<strong>Your BMI suggests you may be underweight.</strong> Consider consulting a doctor or dietitian to ensure you\'re getting adequate nutrition. Focus on calorie-dense, nutrient-rich foods and strength training to build muscle mass.';
+    } else if (catClass === 'over') {
+      adviceColor = '#92400E'; adviceBorder = '#FDE68A';
+      adviceBox.style.background = 'var(--amber-light)';
+      adviceText = '<strong>Your BMI is in the overweight range.</strong> Even modest weight loss (5–10%) can significantly improve health outcomes. Focus on portion control, reducing processed foods, and increasing physical activity gradually.';
+    } else {
+      adviceColor = '#7F1D1D'; adviceBorder = '#FECACA';
+      adviceBox.style.background = 'var(--red-light)';
+      adviceText = '<strong>Your BMI indicates obesity.</strong> Consult a healthcare professional for a personalized weight management plan. Safe, sustainable weight loss of 0.5–1 kg/week through dietary changes and physical activity can significantly reduce health risks.';
+    }
+    adviceBox.style.borderColor = adviceBorder;
+    adviceBox.style.color = adviceColor;
+    adviceBox.innerHTML = adviceText;
+  }
+
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+
+  calculate();
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

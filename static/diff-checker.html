@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+    <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>Diff Checker – Compare Text & Find Differences | SmartCalcly</title>
+    <meta name="description" content="Free online diff checker to compare two texts and highlight differences. Find added, removed, and changed lines instantly. No upload needed."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+    <style>
+      *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+      :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#D1FAE5;--red:#DC2626;--red-light:#FEE2E2;--amber:#D97706;--amber-light:#FEF3C7;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+      body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh;}
+      header{background:var(--navy);color:var(--white);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;}
+      .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}.logo span{color:#60A5FA;}
+      nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:16px;}nav a:hover{color:var(--white);}
+      /* Hero */
+      .hero{background:linear-gradient(135deg,var(--navy),var(--navy-mid));color:var(--white);padding:40px 24px 32px;text-align:center;flex-shrink:0;}
+      .eyebrow{display:inline-block;background:rgba(37,99,235,.2);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:12px;}
+      .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(24px,4vw,38px);line-height:1.2;margin-bottom:8px;}
+      .hero h1 em{font-style:normal;color:#60A5FA;}
+      .hero p{color:#94A3B8;font-size:15px;}
+      /* Controls bar */
+      .controls{background:var(--white);border-bottom:1px solid var(--border);padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;flex-shrink:0;}
+      .diff-btn{background:var(--blue);color:var(--white);border:none;border-radius:var(--radius-sm);padding:9px 20px;font-size:14px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;}
+      .diff-btn:hover{background:#1D4ED8;}
+      .clear-btn{background:var(--white);color:var(--slate);border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:8px 16px;font-size:13px;font-weight:500;font-family:'Inter',sans-serif;cursor:pointer;}
+      .opt-label{font-size:13px;color:var(--slate);display:flex;align-items:center;gap:6px;cursor:pointer;}
+      .stats-chips{display:flex;gap:8px;margin-left:auto;}
+      .chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:600;}
+      .chip-add{background:var(--green-light);color:var(--green);}
+      .chip-del{background:var(--red-light);color:var(--red);}
+      .chip-chg{background:var(--amber-light);color:var(--amber);}
+      /* Split editor */
+      .editor-area{flex:1;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;}
+      @media(max-width:640px){.editor-area{grid-template-columns:1fr;}.editor-col:last-child{display:none;}}
+      .editor-col{display:flex;flex-direction:column;border-right:1px solid var(--border);overflow:hidden;}
+      .editor-col:last-child{border-right:none;}
+      .col-header{background:var(--white);border-bottom:1px solid var(--border);padding:8px 14px;font-size:12px;font-weight:600;color:var(--slate);text-transform:uppercase;letter-spacing:.5px;display:flex;justify-content:space-between;align-items:center;}
+      textarea{flex:1;width:100%;padding:16px;font-size:13px;font-family:'JetBrains Mono','Fira Code',monospace;line-height:1.7;border:none;outline:none;resize:none;background:#FAFBFF;color:var(--text);}
+      /* Diff output */
+      .diff-output{flex:1;display:none;overflow:hidden;}
+      .diff-output.visible{display:flex;flex-direction:column;}
+      .diff-title{background:var(--white);border-bottom:1px solid var(--border);padding:10px 16px;font-size:13px;font-weight:600;color:var(--text);display:flex;gap:16px;align-items:center;}
+      .diff-scroll{flex:1;overflow:auto;font-family:'JetBrains Mono','Fira Code',monospace;font-size:13px;line-height:1.7;}
+      table.diff{width:100%;border-collapse:collapse;}
+      table.diff td{padding:2px 12px;vertical-align:top;white-space:pre-wrap;word-break:break-all;}
+      table.diff .line-num{width:40px;min-width:40px;text-align:right;color:#94A3B8;background:#F8FAFC;border-right:1px solid var(--border);user-select:none;font-size:11px;}
+      table.diff .add{background:#DCFCE7;color:#166534;}
+      table.diff .del{background:#FEE2E2;color:#991B1B;}
+      table.diff .ctx{background:#fff;color:var(--text);}
+      table.diff .skp{background:#F8FAFC;color:var(--slate);font-style:italic;}
+      /* Legend */
+      .legend{display:flex;gap:16px;font-size:12px;align-items:center;}
+      .leg{display:flex;align-items:center;gap:4px;}
+      .leg-dot{width:10px;height:10px;border-radius:2px;}
+      footer{background:var(--navy);color:#94A3B8;padding:24px;text-align:center;font-size:12px;flex-shrink:0;}
+      footer a{color:#60A5FA;text-decoration:none;}
+    </style>
+</head>
+<body>
+<header>
+  <a href="/" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/">Home</a><a href="/markdown-editor.html">Markdown</a><a href="/word-counter.html">Word Count</a><a href="/code-formatter.html">Code</a></nav>
+</header>
+<div class="hero">
+  <div class="eyebrow">Diff Checker</div>
+  <h1>Compare Text &amp; Find <em>Differences</em></h1>
+  <p>Paste two texts below and click Compare to highlight what changed.</p>
+</div>
+
+<div class="controls">
+  <button class="diff-btn" onclick="runDiff()">⚡ Compare</button>
+  <button class="clear-btn" onclick="clearAll()">Clear All</button>
+  <label class="opt-label"><input type="checkbox" id="ignore-case"/> Ignore case</label>
+  <label class="opt-label"><input type="checkbox" id="ignore-ws" checked/> Ignore whitespace</label>
+  <div class="stats-chips" id="stats-chips" style="display:none;">
+    <span class="chip chip-add" id="chip-add">+ 0 added</span>
+    <span class="chip chip-del" id="chip-del">− 0 removed</span>
+    <span class="chip chip-chg" id="chip-chg">~ 0 unchanged</span>
+  </div>
+</div>
+
+<div class="editor-area" id="editor-area">
+  <div class="editor-col">
+    <div class="col-header"><span>📄 Original Text</span><span id="lc1" style="font-weight:400;color:var(--slate);">0 lines</span></div>
+    <textarea id="text1" placeholder="Paste original text here…" oninput="updateCount(1)"></textarea>
+  </div>
+  <div class="editor-col">
+    <div class="col-header"><span>📄 Modified Text</span><span id="lc2" style="font-weight:400;color:var(--slate);">0 lines</span></div>
+    <textarea id="text2" placeholder="Paste modified text here…" oninput="updateCount(2)"></textarea>
+  </div>
+</div>
+
+<div class="diff-output" id="diff-output">
+  <div class="diff-title">
+    <span>Diff Result</span>
+    <div class="legend">
+      <span class="leg"><span class="leg-dot" style="background:#DCFCE7;border:1px solid #86EFAC;"></span>Added</span>
+      <span class="leg"><span class="leg-dot" style="background:#FEE2E2;border:1px solid #FCA5A5;"></span>Removed</span>
+      <span class="leg"><span class="leg-dot" style="background:#fff;border:1px solid var(--border);"></span>Unchanged</span>
+    </div>
+    <button class="clear-btn" onclick="hideDiff()" style="margin-left:auto;">← Back to Editor</button>
+  </div>
+  <div class="diff-scroll"><table class="diff" id="diff-table"></table></div>
+</div>
+
+<footer>© 2025 <a href="/">SmartCalcly.com</a> — Free text comparison tool</footer>
+
+<script>
+function updateCount(n){
+  const v=document.getElementById('text'+n).value;
+  const lines=v.trim()?v.split('\n').length:0;
+  document.getElementById('lc'+n).textContent=lines+' line'+(lines!==1?'s':'');
+}
+
+function clearAll(){
+  document.getElementById('text1').value='';
+  document.getElementById('text2').value='';
+  updateCount(1);updateCount(2);
+  hideDiff();
+  document.getElementById('stats-chips').style.display='none';
+}
+
+function hideDiff(){
+  document.getElementById('diff-output').classList.remove('visible');
+  document.getElementById('editor-area').style.display='';
+}
+
+// Simple LCS-based line diff
+function lcs(a,b){
+  const m=a.length,n=b.length;
+  const dp=Array.from({length:m+1},()=>new Int32Array(n+1));
+  for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--){
+    if(a[i]===b[j])dp[i][j]=dp[i+1][j+1]+1;
+    else dp[i][j]=Math.max(dp[i+1][j],dp[i][j+1]);
+  }
+  const ops=[];let i=0,j=0;
+  while(i<m||j<n){
+    if(i<m&&j<n&&a[i]===b[j]){ops.push({type:'=',line:a[i]});i++;j++;}
+    else if(j<n&&(i>=m||dp[i][j+1]>=dp[i+1][j])){ops.push({type:'+',line:b[j]});j++;}
+    else{ops.push({type:'-',line:a[i]});i++;}
+  }
+  return ops;
+}
+
+function norm(s,ignCase,ignWs){
+  if(ignCase)s=s.toLowerCase();
+  if(ignWs)s=s.replace(/\s+/g,' ').trim();
+  return s;
+}
+
+function runDiff(){
+  let t1=document.getElementById('text1').value;
+  let t2=document.getElementById('text2').value;
+  const ignCase=document.getElementById('ignore-case').checked;
+  const ignWs=document.getElementById('ignore-ws').checked;
+  const a1=t1.split('\n');const a2=t2.split('\n');
+  const n1=a1.map(l=>norm(l,ignCase,ignWs));
+  const n2=a2.map(l=>norm(l,ignCase,ignWs));
+  const ops=lcs(n1,n2);
+  let added=0,removed=0,unchanged=0;
+  let html='',ln1=1,ln2=1;
+  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  ops.forEach(op=>{
+    if(op.type==='+'){
+      const orig=a2[ln2-1]||'';
+      html+=`<tr><td class="line-num"></td><td class="add">+ ${esc(orig)}</td><td class="line-num">${ln2}</td></tr>`;
+      ln2++;added++;
+    } else if(op.type==='-'){
+      const orig=a1[ln1-1]||'';
+      html+=`<tr><td class="line-num">${ln1}</td><td class="del">- ${esc(orig)}</td><td class="line-num"></td></tr>`;
+      ln1++;removed++;
+    } else {
+      const orig=a1[ln1-1]||'';
+      html+=`<tr><td class="line-num">${ln1}</td><td class="ctx">&nbsp;&nbsp;${esc(orig)}</td><td class="line-num">${ln2}</td></tr>`;
+      ln1++;ln2++;unchanged++;
+    }
+  });
+  if(!ops.length)html='<tr><td colspan="3" style="padding:32px;text-align:center;color:var(--slate);">Both texts are identical.</td></tr>';
+  document.getElementById('diff-table').innerHTML=html;
+  document.getElementById('editor-area').style.display='none';
+  document.getElementById('diff-output').classList.add('visible');
+  document.getElementById('stats-chips').style.display='flex';
+  document.getElementById('chip-add').textContent=`+ ${added} added`;
+  document.getElementById('chip-del').textContent=`− ${removed} removed`;
+  document.getElementById('chip-chg').textContent=`= ${unchanged} unchanged`;
+}
+
+// Sample texts
+document.getElementById('text1').value=`The quick brown fox jumps over the lazy dog.
+This line is the same in both texts.
+This line will be removed.
+Hello world from the original text.
+The final line stays.`;
+document.getElementById('text2').value=`The quick brown fox jumps over the lazy cat.
+This line is the same in both texts.
+This line was added to the modified text.
+Hello world from the modified text.
+The final line stays.`;
+updateCount(1);updateCount(2);
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js');</script>
+</body></html>

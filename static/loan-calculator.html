@@ -1,0 +1,495 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62Z5YBMCPB');
+    </script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Loan & Interest Calculator 2025 – Personal, Car & Student Loans</title>
+  <meta name="description" content="Calculate monthly payments, total interest, and full amortization for personal loans, car loans, and student loans. Free, instant, no sign-up required." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0F2342; --navy-mid: #1A3A6B; --blue: #2563EB; --blue-light: #EFF4FF;
+      --green: #059669; --green-light: #ECFDF5; --amber: #D97706; --amber-light: #FFFBEB;
+      --slate: #64748B; --slate-light: #F8FAFC; --border: #E2E8F0; --text: #0F172A;
+      --text-muted: #64748B; --white: #FFFFFF; --radius: 12px; --radius-sm: 8px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--slate-light); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    header { background: var(--navy); color: var(--white); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'DM Serif Display', serif; font-size: 20px; letter-spacing: -0.3px; color: var(--white); }
+    .logo span { color: #60A5FA; }
+    nav a { color: #94A3B8; text-decoration: none; font-size: 13px; margin-left: 20px; transition: color 0.15s; }
+    nav a:hover { color: var(--white); }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 52px 24px 40px; text-align: center; }
+    .hero-eyebrow { display: inline-block; background: rgba(96,165,250,0.15); color: #93C5FD; font-size: 12px; font-weight: 500; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: #60A5FA; }
+    .hero p { color: #94A3B8; font-size: 16px; max-width: 520px; margin: 0 auto; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .calc-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 40px 0; }
+    @media (max-width: 768px) { .calc-wrapper { grid-template-columns: 1fr; } }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
+    .card-title { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 22px; display: flex; align-items: center; gap: 8px; }
+    .card-title svg { width: 18px; height: 18px; color: var(--blue); flex-shrink: 0; }
+    .field { margin-bottom: 20px; }
+    .field label { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; font-weight: 500; color: var(--slate); margin-bottom: 8px; }
+    .field label .val { font-size: 14px; font-weight: 600; color: var(--text); }
+    .input-wrap { position: relative; display: flex; align-items: center; }
+    .input-prefix { position: absolute; left: 12px; font-size: 14px; font-weight: 500; color: var(--slate); pointer-events: none; }
+    .input-suffix { position: absolute; right: 12px; font-size: 14px; font-weight: 500; color: var(--slate); pointer-events: none; }
+    input[type="number"] { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 10px 36px 10px 28px; font-size: 15px; font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); outline: none; transition: border-color 0.15s; -moz-appearance: textfield; }
+    input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; }
+    input[type="number"]:focus { border-color: var(--blue); }
+    input[type="range"] { width: 100%; height: 5px; -webkit-appearance: none; background: var(--border); border-radius: 99px; outline: none; margin-top: 10px; cursor: pointer; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: var(--blue); border: 3px solid var(--white); box-shadow: 0 0 0 1.5px var(--blue); cursor: pointer; }
+    input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--blue); border: 3px solid var(--white); cursor: pointer; }
+    select { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; font-size: 15px; font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); outline: none; transition: border-color 0.15s; cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+    select:focus { border-color: var(--blue); }
+    .loan-type-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 24px; }
+    .loan-type-btn { padding: 10px 8px; font-size: 13px; font-weight: 500; font-family: 'Inter', sans-serif; border: 1.5px solid var(--border); border-radius: var(--radius-sm); cursor: pointer; background: var(--white); color: var(--slate); transition: all 0.15s; text-align: center; }
+    .loan-type-btn.active { border-color: var(--blue); color: var(--blue); background: var(--blue-light); }
+    .loan-type-btn .icon { font-size: 18px; display: block; margin-bottom: 4px; }
+    .calc-btn { width: 100%; background: var(--blue); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 14px; font-size: 15px; font-weight: 600; font-family: 'Inter', sans-serif; cursor: pointer; transition: background 0.15s, transform 0.1s; margin-top: 8px; }
+    .calc-btn:hover { background: #1D4ED8; }
+    .calc-btn:active { transform: scale(0.99); }
+    .result-main { background: var(--navy); border-radius: var(--radius-sm); padding: 24px; text-align: center; margin-bottom: 20px; }
+    .result-main .label { font-size: 12px; font-weight: 500; letter-spacing: 0.6px; text-transform: uppercase; color: #94A3B8; margin-bottom: 6px; }
+    .result-main .amount { font-family: 'DM Serif Display', serif; font-size: 44px; color: var(--white); letter-spacing: -1px; line-height: 1; }
+    .result-main .sub { font-size: 13px; color: #64748B; margin-top: 6px; }
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+    .stat-box { background: var(--slate-light); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+    .stat-box .stat-label { font-size: 11px; font-weight: 500; color: var(--slate); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+    .stat-box .stat-val { font-size: 18px; font-weight: 600; color: var(--text); }
+    .stat-box.green { background: var(--green-light); border-color: #A7F3D0; }
+    .stat-box.green .stat-val { color: var(--green); }
+    .stat-box.amber { background: var(--amber-light); border-color: #FDE68A; }
+    .stat-box.amber .stat-val { color: var(--amber); }
+    .donut-wrap { display: flex; align-items: center; gap: 20px; margin-bottom: 20px; }
+    canvas#donut { flex-shrink: 0; }
+    .donut-legend { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .legend-item { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .tip-box { background: var(--blue-light); border: 1px solid #BFDBFE; border-radius: var(--radius-sm); padding: 14px 16px; font-size: 13px; color: #1D4ED8; line-height: 1.6; }
+    .tip-box strong { font-weight: 600; }
+    .amort-section { margin-top: 40px; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--text); margin-bottom: 6px; }
+    .section-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; }
+    .amort-chart-wrap { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 24px; }
+    canvas#amortChart { width: 100% !important; }
+    .table-wrap { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .table-header { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid var(--border); }
+    .table-header h3 { font-size: 15px; font-weight: 600; }
+    .table-header span { font-size: 13px; color: var(--slate); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    thead tr { background: var(--slate-light); }
+    thead th { padding: 10px 16px; text-align: right; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--slate); }
+    thead th:first-child { text-align: left; }
+    tbody tr { border-bottom: 1px solid var(--border); transition: background 0.1s; }
+    tbody tr:last-child { border-bottom: none; }
+    tbody tr:hover { background: var(--slate-light); }
+    tbody td { padding: 10px 16px; text-align: right; color: var(--text); }
+    tbody td:first-child { text-align: left; font-weight: 500; }
+    tbody td.interest-cell { color: var(--amber); }
+    tbody td.principal-cell { color: var(--green); }
+    .show-more { display: block; width: 100%; padding: 14px; background: transparent; border: none; border-top: 1px solid var(--border); font-size: 13px; font-weight: 500; color: var(--blue); cursor: pointer; font-family: 'Inter', sans-serif; }
+    .show-more:hover { background: var(--blue-light); }
+    .faq-section { padding: 48px 0; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 16px 20px; text-align: left; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: var(--slate-light); }
+    .faq-q svg { width: 18px; height: 18px; color: var(--slate); transition: transform 0.2s; flex-shrink: 0; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 20px 16px; font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+    .faq-a.open { display: block; }
+    footer { background: var(--navy); color: #64748B; padding: 32px 24px; text-align: center; font-size: 13px; }
+    footer a { color: #94A3B8; text-decoration: none; margin: 0 12px; }
+    footer a:hover { color: var(--white); }
+    footer .disclaimer { font-size: 11px; color: #475569; margin-top: 12px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .aff-section { background: linear-gradient(135deg,#EFF4FF 0%,#F0FDF4 100%); border: 1px solid #DBEAFE; border-radius: var(--radius); padding: 32px 28px; margin-top: 40px; }
+    .aff-section h2 { font-family: 'DM Serif Display',serif; font-size: 22px; color: var(--navy); margin-bottom: 6px; }
+    .aff-section > p { font-size: 14px; color: var(--slate); margin-bottom: 22px; }
+    .aff-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 14px; margin-bottom: 16px; }
+    .aff-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 18px; display: flex; flex-direction: column; gap: 8px; transition: box-shadow 0.15s, transform 0.15s; }
+    .aff-card:hover { box-shadow: 0 4px 16px rgba(37,99,235,0.12); transform: translateY(-2px); }
+    .aff-name { font-size: 15px; font-weight: 600; color: var(--text); }
+    .aff-tag { display: inline-block; font-size: 11px; font-weight: 500; background: var(--blue-light); color: var(--blue); padding: 2px 8px; border-radius: 20px; }
+    .aff-desc { font-size: 13px; color: var(--slate); line-height: 1.55; flex: 1; }
+    .aff-cta { display: block; text-align: center; background: var(--blue); color: var(--white); text-decoration: none; font-size: 13px; font-weight: 600; padding: 9px 14px; border-radius: var(--radius-sm); transition: background 0.15s; margin-top: 4px; }
+    .aff-cta:hover { background: #1D4ED8; }
+    .aff-cta.green { background: var(--green); }
+    .aff-cta.green:hover { background: #047857; }
+    .aff-disclosure { font-size: 11px; color: #94A3B8; text-align: center; margin-top: 4px; }
+  </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Smart<span>Calcly</span></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="mortgage-calculator.html">Mortgage</a>
+    <a href="salary-tax-calculator.html">Salary Tax</a>
+    <a href="#">Loan</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-eyebrow">Free · No sign-up · Instant results</div>
+  <h1>Loan & Interest Calculator<br><em>Personal, Car & Student Loans</em></h1>
+  <p>Calculate your monthly payment, total interest paid, and get a full amortization schedule for any type of loan.</p>
+</section>
+
+<div class="container">
+  <div class="calc-wrapper">
+    <div class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        Loan Details
+      </div>
+
+      <div class="loan-type-grid">
+        <button class="loan-type-btn active" onclick="setLoanType('personal', this)">
+          <span class="icon">💳</span>Personal
+        </button>
+        <button class="loan-type-btn" onclick="setLoanType('car', this)">
+          <span class="icon">🚗</span>Car Loan
+        </button>
+        <button class="loan-type-btn" onclick="setLoanType('student', this)">
+          <span class="icon">🎓</span>Student
+        </button>
+      </div>
+
+      <div class="field">
+        <label>Loan Amount <span class="val" id="lbl-amount">$15,000</span></label>
+        <div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="loan-amount" value="15000" min="100" max="1000000" step="500" /></div>
+        <input type="range" id="r-amount" min="500" max="100000" step="500" value="15000" />
+      </div>
+
+      <div class="field">
+        <label>Interest Rate <span class="val" id="lbl-rate">8.00%</span></label>
+        <div class="input-wrap"><input type="number" id="interest-rate" value="8.00" min="0.1" max="36" step="0.05" style="padding-left:12px;" /><span class="input-suffix">%</span></div>
+        <input type="range" id="r-rate" min="1" max="36" step="0.05" value="8" />
+      </div>
+
+      <div class="field">
+        <label>Loan Term <span class="val" id="lbl-term">3 years</span></label>
+        <div class="input-wrap"><input type="number" id="loan-term" value="3" min="1" max="30" step="1" style="padding-left:12px;" /><span class="input-suffix">yrs</span></div>
+        <input type="range" id="r-term" min="1" max="10" step="1" value="3" />
+      </div>
+
+      <div class="field">
+        <label>Extra Monthly Payment <span class="val" id="lbl-extra">$0</span></label>
+        <div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="extra-payment" value="0" min="0" max="10000" step="50" /></div>
+        <input type="range" id="r-extra" min="0" max="1000" step="50" value="0" />
+      </div>
+
+      <button class="calc-btn" onclick="calculate()">Calculate Payment</button>
+    </div>
+
+    <div>
+      <div class="card">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          Your Loan Summary
+        </div>
+        <div class="result-main">
+          <div class="label">Monthly payment</div>
+          <div class="amount" id="res-monthly">$470</div>
+          <div class="sub" id="res-sub">Principal & interest</div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-box"><div class="stat-label">Loan Amount</div><div class="stat-val" id="res-loan">$15,000</div></div>
+          <div class="stat-box"><div class="stat-label">Payoff Time</div><div class="stat-val" id="res-payoff">3 yrs</div></div>
+          <div class="stat-box green"><div class="stat-label">Principal</div><div class="stat-val" id="res-principal">$15,000</div></div>
+          <div class="stat-box amber"><div class="stat-label">Total Interest</div><div class="stat-val" id="res-interest">$1,924</div></div>
+        </div>
+        <div class="donut-wrap">
+          <canvas id="donut" width="120" height="120"></canvas>
+          <div class="donut-legend" id="donut-legend"></div>
+        </div>
+        <div class="stat-box" style="background:var(--blue-light);border-color:#BFDBFE;margin-bottom:16px;">
+          <div class="stat-label" style="color:var(--blue);">Total Cost of Loan</div>
+          <div class="stat-val" style="color:var(--navy);" id="res-total">$16,924</div>
+        </div>
+        <div class="tip-box" id="extra-tip" style="display:none;">
+          <strong>Extra payment savings:</strong> <span id="extra-savings-text"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="amort-section">
+    <h2 class="section-title">Amortization Schedule</h2>
+    <p class="section-sub">See how your loan balance reduces over time with each payment.</p>
+    <div class="amort-chart-wrap"><canvas id="amortChart" height="280"></canvas></div>
+    <div class="table-wrap">
+      <div class="table-header"><h3>Year-by-Year Breakdown</h3><span id="table-count"></span></div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Year</th><th>Principal</th><th>Interest</th><th>Total Paid</th><th>Balance</th></tr></thead>
+          <tbody id="amort-body"></tbody>
+        </table>
+      </div>
+      <button class="show-more" id="show-more-btn" onclick="toggleTable()">Show all years ▾</button>
+    </div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title" style="margin-bottom:6px;">Loan Calculator FAQs</h2>
+    <p class="section-sub">Common questions about personal loans, car loans, and student loans.</p>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How is a monthly loan payment calculated?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Monthly loan payments are calculated using the standard amortization formula: M = P[r(1+r)^n] / [(1+r)^n–1], where P is the principal, r is the monthly interest rate (annual rate ÷ 12), and n is the total number of monthly payments. This ensures equal payments each month while gradually shifting the split from interest-heavy to principal-heavy.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is a good interest rate for a personal loan in 2025?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Personal loan rates in 2025 typically range from 6% to 36% APR depending on your credit score. Excellent credit (720+) can qualify for rates under 10%. Average credit (650–719) typically sees rates of 14–20%. Rates above 25% are generally considered high — in that case, exploring credit unions or secured loan options may save significant money.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Does making extra payments really save money?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Yes — significantly. Extra payments go directly toward reducing the principal balance, which reduces the interest accrued in future months. Even a small extra payment each month can shorten the loan term by months or years and save hundreds or thousands in interest. This calculator shows you exactly how much you save by adding an extra monthly payment.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What's the difference between APR and interest rate?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">The interest rate is the base cost of borrowing the principal. APR (Annual Percentage Rate) includes the interest rate plus any additional fees — origination fees, closing costs, etc. APR gives you a more complete picture of what a loan truly costs. When comparing loans, always compare APRs rather than just interest rates.</div>
+    </div>
+  </section>
+
+  <!-- AFFILIATE: Replace each href with your affiliate tracking URL from the respective program -->
+  <section class="aff-section">
+    <h2>Compare Top Personal Loan Lenders</h2>
+    <p>Found your monthly payment? See if you qualify — most lenders do a soft credit check with no impact to your score.</p>
+    <div class="aff-grid">
+      <div class="aff-card">
+        <div class="aff-name">LendingTree</div>
+        <span class="aff-tag">Compare Multiple Offers</span>
+        <p class="aff-desc">Get up to 5 loan offers in minutes. Compare rates from top lenders with one free application.</p>
+        <!-- TODO: Replace href with your LendingTree affiliate link from CJ Affiliate (cj.com) -->
+        <a class="aff-cta" href="https://www.lendingtree.com/personal/" target="_blank" rel="noopener sponsored">Compare Rates →</a>
+      </div>
+      <div class="aff-card">
+        <div class="aff-name">SoFi</div>
+        <span class="aff-tag">No Origination Fees</span>
+        <p class="aff-desc">Personal loans from 8.99% APR. No origination fees, no prepayment penalty. Fast funding.</p>
+        <!-- TODO: Replace href with your SoFi affiliate link from Impact (impact.com) -->
+        <a class="aff-cta" href="https://www.sofi.com/personal-loans/" target="_blank" rel="noopener sponsored">Check My Rate →</a>
+      </div>
+      <div class="aff-card">
+        <div class="aff-name">Upstart</div>
+        <span class="aff-tag">AI-Powered Approval</span>
+        <p class="aff-desc">Considers education and job history — not just credit score. Good for borrowers with limited credit history.</p>
+        <!-- TODO: Replace href with your Upstart affiliate link from CJ Affiliate or ShareASale -->
+        <a class="aff-cta green" href="https://www.upstart.com/personal-loans/" target="_blank" rel="noopener sponsored">Get My Rate →</a>
+      </div>
+      <div class="aff-card">
+        <div class="aff-name">LightStream</div>
+        <span class="aff-tag">Lowest Rates for Good Credit</span>
+        <p class="aff-desc">Rate Beat Program — if you find a lower rate, LightStream will beat it by 0.1%. For excellent credit.</p>
+        <!-- TODO: Replace href with your LightStream affiliate link from ShareASale -->
+        <a class="aff-cta" href="https://www.lightstream.com/" target="_blank" rel="noopener sponsored">See My Rate →</a>
+      </div>
+    </div>
+    <p class="aff-disclosure">Disclosure: Some links above are affiliate links. We may earn a small commission if you apply, at no extra cost to you.</p>
+  </section>
+</div>
+
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Contact</a><a href="index.html">All Calculators</a></div>
+  <p class="disclaimer">This calculator is for informational and educational purposes only. Results are estimates and do not constitute financial advice. Always consult a licensed financial professional before taking out a loan.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+  let amortData = [], showAll = false, donutChart = null, amortChart = null;
+  let baseAmortData = [];
+  const fmt = n => '$' + Math.round(Math.abs(n)).toLocaleString('en-US');
+
+  const loanDefaults = {
+    personal: { amount: 15000, rate: 8.00, term: 3, maxAmount: 100000, maxTerm: 10 },
+    car:      { amount: 30000, rate: 6.50, term: 5, maxAmount: 150000, maxTerm: 8 },
+    student:  { amount: 35000, rate: 5.50, term: 10, maxAmount: 200000, maxTerm: 25 }
+  };
+
+  function setLoanType(type, btn) {
+    document.querySelectorAll('.loan-type-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const d = loanDefaults[type];
+    document.getElementById('loan-amount').value = d.amount;
+    document.getElementById('r-amount').max = d.maxAmount;
+    document.getElementById('r-amount').value = d.amount;
+    document.getElementById('interest-rate').value = d.rate;
+    document.getElementById('r-rate').value = d.rate;
+    document.getElementById('loan-term').value = d.term;
+    document.getElementById('r-term').max = d.maxTerm;
+    document.getElementById('r-term').value = d.term;
+    document.getElementById('lbl-amount').textContent = fmt(d.amount);
+    document.getElementById('lbl-rate').textContent = d.rate.toFixed(2) + '%';
+    document.getElementById('lbl-term').textContent = d.term + ' year' + (d.term > 1 ? 's' : '');
+    calculate();
+  }
+
+  function calcMonthly(principal, annualRate, termYears) {
+    const n = termYears * 12;
+    const r = (annualRate / 100) / 12;
+    if (r === 0) return principal / n;
+    return principal * (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+  }
+
+  function buildAmortData(principal, annualRate, termYears, extraPayment) {
+    const r = (annualRate / 100) / 12;
+    const monthly = calcMonthly(principal, annualRate, termYears);
+    const data = [];
+    let balance = principal;
+    let year = 1;
+    let yp = 0, yi = 0;
+    let totalMonths = 0;
+
+    while (balance > 0.01 && totalMonths < termYears * 12 + 1) {
+      const ip = balance * r;
+      const basePP = Math.min(monthly - ip, balance);
+      const extra = Math.min(extraPayment, balance - basePP);
+      const pp = basePP + extra;
+      yi += ip;
+      yp += pp;
+      balance = Math.max(0, balance - pp);
+      totalMonths++;
+
+      if (totalMonths % 12 === 0 || balance <= 0.01) {
+        data.push({ year, principal: yp, interest: yi, balance });
+        year++;
+        yp = 0; yi = 0;
+      }
+    }
+    return { data, totalMonths };
+  }
+
+  function calculate() {
+    const principal = parseFloat(document.getElementById('loan-amount').value) || 0;
+    const annualRate = parseFloat(document.getElementById('interest-rate').value) || 0;
+    const termYears = parseFloat(document.getElementById('loan-term').value) || 1;
+    const extra = parseFloat(document.getElementById('extra-payment').value) || 0;
+
+    const monthly = calcMonthly(principal, annualRate, termYears);
+    const { data, totalMonths } = buildAmortData(principal, annualRate, termYears, extra);
+    const totalPaid = data.reduce((s, d) => s + d.principal + d.interest, 0);
+    const totalInterest = totalPaid - principal;
+
+    const payoffYears = Math.floor(totalMonths / 12);
+    const payoffMonths = totalMonths % 12;
+    const payoffText = payoffYears > 0
+      ? payoffYears + 'y ' + (payoffMonths > 0 ? payoffMonths + 'm' : '')
+      : payoffMonths + ' mo';
+
+    document.getElementById('res-monthly').textContent = fmt(monthly + extra);
+    document.getElementById('res-sub').textContent = 'P&I ' + fmt(monthly) + (extra > 0 ? ' + ' + fmt(extra) + ' extra' : '');
+    document.getElementById('res-loan').textContent = fmt(principal);
+    document.getElementById('res-payoff').textContent = payoffText.trim();
+    document.getElementById('res-principal').textContent = fmt(principal);
+    document.getElementById('res-interest').textContent = fmt(totalInterest);
+    document.getElementById('res-total').textContent = fmt(principal + totalInterest);
+
+    if (extra > 0) {
+      const { data: baseData, totalMonths: baseMonths } = buildAmortData(principal, annualRate, termYears, 0);
+      const baseTotalInterest = baseData.reduce((s, d) => s + d.interest, 0);
+      const savedInterest = baseTotalInterest - totalInterest;
+      const savedMonths = baseMonths - totalMonths;
+      const savedYears = Math.floor(savedMonths / 12);
+      const savedMo = savedMonths % 12;
+      const timeText = savedYears > 0 ? savedYears + ' yr' + (savedYears > 1 ? 's' : '') + (savedMo > 0 ? ' ' + savedMo + ' mo' : '') : savedMo + ' month' + (savedMo !== 1 ? 's' : '');
+      document.getElementById('extra-tip').style.display = '';
+      document.getElementById('extra-savings-text').textContent = 'You save ' + fmt(savedInterest) + ' in interest and pay off ' + timeText + ' early.';
+    } else {
+      document.getElementById('extra-tip').style.display = 'none';
+    }
+
+    amortData = data;
+    buildDonut(principal, totalInterest);
+    buildAmortChart();
+    renderTable();
+    document.getElementById('table-count').textContent = data.length + ' year' + (data.length !== 1 ? 's' : '') + ' total';
+  }
+
+  function buildDonut(principal, interest) {
+    const data = [principal, interest];
+    const labels = ['Principal', 'Interest'];
+    const colors = ['#059669', '#D97706'];
+    document.getElementById('donut-legend').innerHTML = labels.map((l, i) =>
+      `<div class="legend-item"><span class="legend-dot" style="background:${colors[i]}"></span><span style="flex:1;color:var(--text-muted)">${l}</span><span style="font-weight:600">${fmt(data[i])}</span></div>`
+    ).join('');
+    if (donutChart) donutChart.destroy();
+    donutChart = new Chart(document.getElementById('donut').getContext('2d'), {
+      type: 'doughnut',
+      data: { labels, datasets: [{ data: data.map(d => Math.round(d)), backgroundColor: colors, borderWidth: 3, borderColor: '#fff', hoverOffset: 4 }] },
+      options: { cutout: '70%', plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ' ' + fmt(ctx.parsed) } } }, animation: { duration: 600 } }
+    });
+  }
+
+  function buildAmortChart() {
+    if (amortChart) amortChart.destroy();
+    amortChart = new Chart(document.getElementById('amortChart').getContext('2d'), {
+      type: 'bar',
+      data: {
+        labels: amortData.map(d => 'Yr ' + d.year),
+        datasets: [
+          { label: 'Principal', data: amortData.map(d => Math.round(d.principal)), backgroundColor: '#059669', borderRadius: 2, stack: 'a' },
+          { label: 'Interest', data: amortData.map(d => Math.round(d.interest)), backgroundColor: '#FCD34D', borderRadius: 2, stack: 'a' }
+        ]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { labels: { color: '#64748B', font: { size: 12 }, boxWidth: 12, padding: 16 } }, tooltip: { callbacks: { label: ctx => ' ' + ctx.dataset.label + ': ' + fmt(ctx.parsed.y) } } },
+        scales: {
+          x: { stacked: true, ticks: { color: '#94A3B8', font: { size: 10 }, maxRotation: 0 }, grid: { display: false } },
+          y: { stacked: true, ticks: { callback: v => '$' + (v >= 1000 ? (v / 1000).toFixed(0) + 'k' : v), color: '#94A3B8', font: { size: 11 } }, grid: { color: '#F1F5F9' } }
+        }
+      }
+    });
+  }
+
+  function renderTable() {
+    const rows = showAll ? amortData : amortData.slice(0, 5);
+    document.getElementById('amort-body').innerHTML = rows.map(d =>
+      `<tr><td>Year ${d.year}</td><td class="principal-cell">${fmt(d.principal)}</td><td class="interest-cell">${fmt(d.interest)}</td><td>${fmt(d.principal + d.interest)}</td><td>${fmt(d.balance)}</td></tr>`
+    ).join('');
+    const btn = document.getElementById('show-more-btn');
+    btn.style.display = amortData.length <= 5 ? 'none' : 'block';
+    btn.textContent = showAll ? 'Show less ▴' : 'Show all years ▾';
+  }
+
+  function toggleTable() { showAll = !showAll; renderTable(); }
+  function toggleFaq(btn) { btn.classList.toggle('open'); btn.nextElementSibling.classList.toggle('open'); }
+
+  function syncRange(inputId, rangeId, labelId, fmtFn) {
+    const inp = document.getElementById(inputId);
+    const rng = document.getElementById(rangeId);
+    const lbl = document.getElementById(labelId);
+    inp.addEventListener('input', () => { rng.value = inp.value; lbl.textContent = fmtFn(inp.value); calculate(); });
+    rng.addEventListener('input', () => { inp.value = rng.value; lbl.textContent = fmtFn(rng.value); calculate(); });
+  }
+
+  syncRange('loan-amount', 'r-amount', 'lbl-amount', v => fmt(parseFloat(v)));
+  syncRange('interest-rate', 'r-rate', 'lbl-rate', v => parseFloat(v).toFixed(2) + '%');
+  syncRange('loan-term', 'r-term', 'lbl-term', v => v + ' year' + (parseInt(v) > 1 ? 's' : ''));
+  syncRange('extra-payment', 'r-extra', 'lbl-extra', v => fmt(parseFloat(v)));
+
+  calculate();
+</script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js');
+      }
+    </script></body>
+</html>

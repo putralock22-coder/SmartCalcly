@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+    <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>Time Zone Converter – World Clock 2025 | SmartCalcly</title>
+    <meta name="description" content="Convert time between any two time zones. Live world clock showing 30+ cities. Find meeting times across time zones. Free online time zone converter."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+    <style>
+      *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+      :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#ECFDF5;--amber:#D97706;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+      body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+      header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+      .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}.logo span{color:#60A5FA;}
+      nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}nav a:hover{color:var(--white);}
+      .hero{background:linear-gradient(135deg,var(--navy),var(--navy-mid));color:var(--white);padding:52px 24px 40px;text-align:center;}
+      .eyebrow{display:inline-block;background:rgba(37,99,235,.2);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+      .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin-bottom:14px;}
+      .hero h1 em{font-style:normal;color:#60A5FA;}
+      .hero p{color:#94A3B8;font-size:16px;max-width:520px;margin:0 auto;}
+      .container{max-width:1000px;margin:0 auto;padding:0 20px;}
+      .section{padding:40px 0;}
+      .card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;}
+      /* Converter */
+      .conv-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:end;}
+      @media(max-width:600px){.conv-grid{grid-template-columns:1fr;}}
+      .field label{display:block;font-size:13px;font-weight:500;color:var(--slate);margin-bottom:8px;}
+      input[type=datetime-local],select{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:11px 12px;font-size:14px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;transition:border-color .15s;}
+      input:focus,select:focus{border-color:var(--blue);}
+      .swap-btn{width:44px;height:44px;background:var(--blue-light);border:1.5px solid #BFDBFE;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:20px;margin:0 auto;}
+      .swap-btn:hover{background:#DBEAFE;}
+      .result-box{background:var(--green-light);border:2px solid #6EE7B7;border-radius:var(--radius);padding:24px;text-align:center;margin-top:16px;}
+      .result-time{font-family:'DM Serif Display',serif;font-size:40px;color:var(--green);line-height:1;}
+      .result-sub{font-size:14px;color:var(--slate);margin-top:6px;}
+      .result-diff{font-size:13px;color:var(--amber);font-weight:600;margin-top:4px;}
+      /* World clock */
+      .clock-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;}
+      .clock-card{background:var(--slate-light);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;cursor:pointer;transition:all .15s;}
+      .clock-card:hover{border-color:var(--blue);background:var(--blue-light);}
+      .clock-city{font-size:12px;font-weight:600;color:var(--slate);text-transform:uppercase;letter-spacing:.5px;}
+      .clock-flag{font-size:18px;margin-right:4px;}
+      .clock-time{font-family:'DM Serif Display',serif;font-size:24px;color:var(--text);margin:4px 0;}
+      .clock-date{font-size:11px;color:var(--slate);}
+      .clock-offset{font-size:11px;color:var(--blue);font-weight:500;}
+      .clock-day{font-size:10px;color:var(--green);font-weight:500;}
+      /* Meeting finder */
+      .meeting-grid{overflow-x:auto;}
+      .meeting-table{width:100%;border-collapse:collapse;font-size:12px;min-width:600px;}
+      .meeting-table th{padding:8px 10px;text-align:left;font-weight:600;color:var(--slate);border-bottom:2px solid var(--border);}
+      .meeting-table td{padding:8px 10px;border-bottom:1px solid var(--border);}
+      .good{background:#DCFCE7;color:#166534;font-weight:600;border-radius:4px;padding:2px 6px;}
+      .ok{background:#FEF3C7;color:#92400E;font-weight:600;border-radius:4px;padding:2px 6px;}
+      .bad{background:#FEE2E2;color:#991B1B;border-radius:4px;padding:2px 6px;}
+      footer{background:var(--navy);color:#94A3B8;padding:32px 24px 16px;margin-top:40px;}
+      .footer-bottom{border-top:1px solid #1E3A5F;padding-top:14px;text-align:center;font-size:12px;margin-top:16px;}
+    </style>
+</head>
+<body>
+<header>
+  <a href="/" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/">Home</a><a href="/date-calculator.html">Date Calc</a><a href="/countdown-timer.html">Countdown</a><a href="/age-calculator.html">Age</a></nav>
+</header>
+<div class="hero">
+  <div class="eyebrow">Time Zone Converter</div>
+  <h1>Convert Time Between <em>Any Time Zone</em></h1>
+  <p>World clock, time zone converter, and meeting planner — all in one free tool.</p>
+</div>
+<div class="container">
+  <div class="section">
+    <!-- Converter -->
+    <div class="card">
+      <h3 style="font-size:15px;font-weight:600;margin-bottom:18px;">🔄 Convert Time</h3>
+      <div class="conv-grid">
+        <div>
+          <div class="field"><label>Date & Time</label><input type="datetime-local" id="src-time" oninput="convertTime()"/></div>
+          <div class="field"><label>From Time Zone</label><select id="from-tz" onchange="convertTime()"></select></div>
+        </div>
+        <div style="padding-bottom:8px;"><div class="swap-btn" onclick="swapTZ()">⇄</div></div>
+        <div>
+          <div class="field"><label>To Time Zone</label><select id="to-tz" onchange="convertTime()"></select></div>
+        </div>
+      </div>
+      <div class="result-box" id="conv-result" style="display:none;">
+        <div class="result-time" id="conv-time">—</div>
+        <div class="result-sub" id="conv-sub">—</div>
+        <div class="result-diff" id="conv-diff">—</div>
+      </div>
+    </div>
+
+    <!-- World Clock -->
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+        <h3 style="font-size:15px;font-weight:600;">🌍 Live World Clock</h3>
+        <span style="font-size:12px;color:var(--slate);">Click a city to use in converter</span>
+      </div>
+      <div class="clock-grid" id="world-clock"></div>
+    </div>
+
+    <!-- Meeting planner -->
+    <div class="card">
+      <h3 style="font-size:15px;font-weight:600;margin-bottom:16px;">📅 Best Meeting Times (Today)</h3>
+      <p style="font-size:13px;color:var(--slate);margin-bottom:14px;">Times shown in your local timezone. Green = business hours, Yellow = early/late, Red = night.</p>
+      <div class="meeting-grid">
+        <table class="meeting-table" id="meeting-table">
+          <thead id="meeting-head"></thead>
+          <tbody id="meeting-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<footer><div style="max-width:1100px;margin:0 auto;">
+  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
+  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+</div></footer>
+<script>
+const ZONES=[
+  {tz:'America/New_York',flag:'🇺🇸',city:'New York',abbr:'EST/EDT'},
+  {tz:'America/Chicago',flag:'🇺🇸',city:'Chicago',abbr:'CST/CDT'},
+  {tz:'America/Denver',flag:'🇺🇸',city:'Denver',abbr:'MST/MDT'},
+  {tz:'America/Los_Angeles',flag:'🇺🇸',city:'Los Angeles',abbr:'PST/PDT'},
+  {tz:'America/Toronto',flag:'🇨🇦',city:'Toronto',abbr:'EST/EDT'},
+  {tz:'America/Vancouver',flag:'🇨🇦',city:'Vancouver',abbr:'PST/PDT'},
+  {tz:'America/Sao_Paulo',flag:'🇧🇷',city:'São Paulo',abbr:'BRT'},
+  {tz:'America/Mexico_City',flag:'🇲🇽',city:'Mexico City',abbr:'CST'},
+  {tz:'Europe/London',flag:'🇬🇧',city:'London',abbr:'GMT/BST'},
+  {tz:'Europe/Paris',flag:'🇫🇷',city:'Paris',abbr:'CET/CEST'},
+  {tz:'Europe/Berlin',flag:'🇩🇪',city:'Berlin',abbr:'CET/CEST'},
+  {tz:'Europe/Amsterdam',flag:'🇳🇱',city:'Amsterdam',abbr:'CET/CEST'},
+  {tz:'Europe/Moscow',flag:'🇷🇺',city:'Moscow',abbr:'MSK'},
+  {tz:'Europe/Istanbul',flag:'🇹🇷',city:'Istanbul',abbr:'TRT'},
+  {tz:'Asia/Dubai',flag:'🇦🇪',city:'Dubai',abbr:'GST'},
+  {tz:'Asia/Kolkata',flag:'🇮🇳',city:'Mumbai',abbr:'IST'},
+  {tz:'Asia/Dhaka',flag:'🇧🇩',city:'Dhaka',abbr:'BST'},
+  {tz:'Asia/Bangkok',flag:'🇹🇭',city:'Bangkok',abbr:'ICT'},
+  {tz:'Asia/Jakarta',flag:'🇮🇩',city:'Jakarta',abbr:'WIB'},
+  {tz:'Asia/Singapore',flag:'🇸🇬',city:'Singapore',abbr:'SGT'},
+  {tz:'Asia/Kuala_Lumpur',flag:'🇲🇾',city:'Kuala Lumpur',abbr:'MYT'},
+  {tz:'Asia/Shanghai',flag:'🇨🇳',city:'Shanghai',abbr:'CST'},
+  {tz:'Asia/Tokyo',flag:'🇯🇵',city:'Tokyo',abbr:'JST'},
+  {tz:'Asia/Seoul',flag:'🇰🇷',city:'Seoul',abbr:'KST'},
+  {tz:'Asia/Manila',flag:'🇵🇭',city:'Manila',abbr:'PHT'},
+  {tz:'Australia/Sydney',flag:'🇦🇺',city:'Sydney',abbr:'AEST'},
+  {tz:'Australia/Melbourne',flag:'🇦🇺',city:'Melbourne',abbr:'AEST'},
+  {tz:'Pacific/Auckland',flag:'🇳🇿',city:'Auckland',abbr:'NZST'},
+  {tz:'Africa/Cairo',flag:'🇪🇬',city:'Cairo',abbr:'EET'},
+  {tz:'Africa/Johannesburg',flag:'🇿🇦',city:'Johannesburg',abbr:'SAST'},
+];
+
+// Populate selects
+const fromSel=document.getElementById('from-tz');
+const toSel=document.getElementById('to-tz');
+ZONES.forEach(z=>{
+  fromSel.add(new Option(`${z.flag} ${z.city} (${z.abbr})`,z.tz));
+  toSel.add(new Option(`${z.flag} ${z.city} (${z.abbr})`,z.tz));
+});
+// Default from local, to Tokyo
+try{fromSel.value=Intl.DateTimeFormat().resolvedOptions().timeZone||'America/New_York';}catch(e){fromSel.value='America/New_York';}
+toSel.value='Asia/Tokyo';
+
+// Set default time to now
+const now=new Date();
+const pad=n=>String(n).padStart(2,'0');
+document.getElementById('src-time').value=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}T${pad(now.getHours())}:${pad(now.getMinutes())}`;
+
+function convertTime(){
+  const dtVal=document.getElementById('src-time').value;
+  const fromTZ=fromSel.value,toTZ=toSel.value;
+  if(!dtVal)return;
+  const src=new Date(dtVal);
+  // Convert using Intl
+  const formatter=new Intl.DateTimeFormat('en-US',{timeZone:toTZ,weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});
+  const converted=formatter.format(src);
+  // Get offset diff
+  const fmtOffset=(tz)=>{
+    const d=new Date();
+    const local=new Date(d.toLocaleString('en-US',{timeZone:tz}));
+    return (local-new Date(d.toLocaleString('en-US')))/3600000;
+  };
+  const fromOff=fmtOffset(fromTZ),toOff=fmtOffset(toTZ);
+  const diff=toOff-fromOff;
+  const diffStr=diff===0?'Same time':`${diff>0?'+':''}${diff} hours ${diff>0?'ahead':'behind'}`;
+  const timeOnly=new Intl.DateTimeFormat('en-US',{timeZone:toTZ,hour:'2-digit',minute:'2-digit',hour12:true}).format(src);
+  const dateOnly=new Intl.DateTimeFormat('en-US',{timeZone:toTZ,weekday:'short',month:'short',day:'numeric'}).format(src);
+  document.getElementById('conv-time').textContent=timeOnly;
+  document.getElementById('conv-sub').textContent=dateOnly+' · '+toTZ.replace('_',' ');
+  document.getElementById('conv-diff').textContent=diffStr;
+  document.getElementById('conv-result').style.display='block';
+}
+
+function swapTZ(){const f=fromSel.value,t=toSel.value;fromSel.value=t;toSel.value=f;convertTime();}
+
+// World clock
+function updateClocks(){
+  const now=new Date();
+  const grid=document.getElementById('world-clock');
+  grid.innerHTML=ZONES.map(z=>{
+    const time=new Intl.DateTimeFormat('en-US',{timeZone:z.tz,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(now);
+    const date=new Intl.DateTimeFormat('en-US',{timeZone:z.tz,weekday:'short',month:'short',day:'numeric'}).format(now);
+    const h=parseInt(time.split(':')[0]);
+    const isDaytime=h>=6&&h<20;
+    const isWork=h>=9&&h<18;
+    return `<div class="clock-card" onclick="setClockFrom('${z.tz}')">
+      <div class="clock-city">${z.flag} ${z.city}</div>
+      <div class="clock-time">${time}</div>
+      <div class="clock-date">${date}</div>
+      <div class="clock-offset">${z.abbr}</div>
+      <div class="clock-day">${isWork?'✅ Business hours':isDaytime?'🌤 Day':'🌙 Night'}</div>
+    </div>`;
+  }).join('');
+}
+
+function setClockFrom(tz){fromSel.value=tz;convertTime();}
+
+// Meeting planner
+function buildMeetingTable(){
+  const cities=[
+    {tz:'America/New_York',flag:'🇺🇸',name:'New York'},
+    {tz:'Europe/London',flag:'🇬🇧',name:'London'},
+    {tz:'Europe/Paris',flag:'🇫🇷',name:'Paris'},
+    {tz:'Asia/Dubai',flag:'🇦🇪',name:'Dubai'},
+    {tz:'Asia/Singapore',flag:'🇸🇬',name:'Singapore'},
+    {tz:'Asia/Tokyo',flag:'🇯🇵',name:'Tokyo'},
+  ];
+  const hours=[8,9,10,11,12,13,14,15,16,17,18];
+  const now=new Date();now.setHours(0,0,0,0);
+  document.getElementById('meeting-head').innerHTML=`<tr><th>Hour (Local)</th>${cities.map(c=>`<th>${c.flag} ${c.name}</th>`).join('')}</tr>`;
+  document.getElementById('meeting-body').innerHTML=hours.map(h=>{
+    const base=new Date(now);base.setHours(h);
+    const cells=cities.map(c=>{
+      const t=new Intl.DateTimeFormat('en-US',{timeZone:c.tz,hour:'2-digit',minute:'2-digit',hour12:false}).format(base);
+      const ch=parseInt(t.split(':')[0]);
+      const cls=ch>=9&&ch<18?'good':ch>=7&&ch<20?'ok':'bad';
+      return `<td><span class="${cls}">${t}</span></td>`;
+    }).join('');
+    return `<tr><td><strong>${h}:00</strong></td>${cells}</tr>`;
+  }).join('');
+}
+
+updateClocks();setInterval(updateClocks,1000);
+buildMeetingTable();
+convertTime();
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js');</script>
+</body></html>

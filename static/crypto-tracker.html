@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+    <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>Live Crypto Tracker – Bitcoin, Fear & Greed, Top Gainers | SmartCalcly</title>
+    <meta name="description" content="Live crypto prices, Fear & Greed index, top gainers, trending coins, Bybit spot tickers, and global market stats. Free real-time cryptocurrency tracker."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+    <style>
+      *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+      :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#ECFDF5;--red:#DC2626;--red-light:#FEF2F2;--amber:#D97706;--amber-light:#FFFBEB;--violet:#7C3AED;--violet-light:#F5F3FF;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+      body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+      header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+      .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}.logo span{color:#60A5FA;}
+      nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}nav a:hover{color:var(--white);}
+      .hero{background:linear-gradient(135deg,var(--navy),#0D2850,#13224A);color:var(--white);padding:48px 24px 36px;text-align:center;}
+      .eyebrow{display:inline-block;background:rgba(37,99,235,.2);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+      .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(26px,5vw,42px);line-height:1.15;margin-bottom:10px;}
+      .hero h1 em{font-style:normal;color:#60A5FA;}
+      .hero p{color:#94A3B8;font-size:15px;max-width:520px;margin:0 auto;}
+      .container{max-width:1100px;margin:0 auto;padding:0 20px;}
+      .section{padding:28px 0 0;}
+
+      /* Global stats ticker */
+      .stats-ticker{background:rgba(0,0,0,.25);border-top:1px solid rgba(255,255,255,.06);padding:10px 24px;display:flex;gap:28px;overflow-x:auto;white-space:nowrap;font-size:12px;color:#94A3B8;}
+      .stats-ticker span{display:inline-flex;align-items:center;gap:6px;flex-shrink:0;}
+      .stats-ticker b{color:var(--white);}
+      .up{color:#34D399!important;}
+      .dn{color:#F87171!important;}
+
+      /* Cards row */
+      .cards-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-bottom:20px;}
+      .stat-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;}
+      .stat-card .label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--slate);margin-bottom:6px;}
+      .stat-card .value{font-size:22px;font-weight:700;font-family:'DM Serif Display',serif;color:var(--text);}
+      .stat-card .sub{font-size:12px;color:var(--slate);margin-top:2px;}
+
+      /* Fear & Greed */
+      .fg-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:20px;}
+      .fg-title{font-size:14px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;}
+      .fg-main{display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+      .gauge-wrap{position:relative;width:130px;height:70px;flex-shrink:0;}
+      .gauge-svg{width:130px;height:70px;}
+      .gauge-label{position:absolute;bottom:0;left:50%;transform:translateX(-50%);text-align:center;}
+      .gauge-num{font-family:'DM Serif Display',serif;font-size:28px;font-weight:700;}
+      .gauge-text{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+      .fg-history{display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+      .fg-day{text-align:center;padding:6px 10px;border-radius:8px;font-size:11px;cursor:default;}
+      .fg-day .d{font-weight:700;font-size:14px;}
+      .fg-day .l{font-size:10px;opacity:.75;}
+      .fg-extreme-greed{background:#D1FAE5;color:#065F46;}
+      .fg-greed{background:#A7F3D0;color:#047857;}
+      .fg-neutral{background:#FEF3C7;color:#92400E;}
+      .fg-fear{background:#FDE8D8;color:#9A3412;}
+      .fg-extreme-fear{background:#FEE2E2;color:#991B1B;}
+
+      /* Two-col layout */
+      .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px;}
+      @media(max-width:680px){.two-col{grid-template-columns:1fr;}}
+      .panel{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px;}
+      .panel-title{font-size:14px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:6px;}
+
+      /* Trending */
+      .trend-list{list-style:none;}
+      .trend-item{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);}
+      .trend-item:last-child{border-bottom:none;}
+      .trend-rank{font-size:12px;font-weight:700;color:var(--slate);width:18px;text-align:center;}
+      .trend-img{width:28px;height:28px;border-radius:50%;object-fit:cover;}
+      .trend-name{font-size:13px;font-weight:600;flex:1;}
+      .trend-sym{font-size:11px;color:var(--slate);}
+      .trend-score{font-size:11px;color:var(--violet);font-weight:600;background:var(--violet-light);padding:2px 8px;border-radius:20px;}
+
+      /* Gainers */
+      .gainer-list{list-style:none;}
+      .gainer-item{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--border);}
+      .gainer-item:last-child{border-bottom:none;}
+      .gainer-img{width:26px;height:26px;border-radius:50%;}
+      .gainer-name{font-size:13px;font-weight:600;flex:1;}
+      .gainer-price{font-size:12px;color:var(--slate);margin-right:4px;}
+      .gainer-pct{font-size:13px;font-weight:700;color:var(--green);background:var(--green-light);padding:2px 8px;border-radius:20px;}
+
+      /* Bybit tickers */
+      .bybit-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:20px;}
+      .bybit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;}
+      .bybit-chip{border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:10px 12px;}
+      .bybit-pair{font-size:12px;font-weight:700;color:var(--slate);}
+      .bybit-price{font-size:16px;font-weight:700;margin:2px 0;}
+      .bybit-chg{font-size:12px;font-weight:600;}
+
+      /* Main price table */
+      .table-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:20px;}
+      .table-topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:16px 20px;border-bottom:1px solid var(--border);}
+      .cur-tabs{display:flex;gap:4px;background:var(--slate-light);border:1px solid var(--border);border-radius:var(--radius-sm);padding:3px;}
+      .cur-btn{padding:5px 12px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;border:none;background:none;font-family:'Inter',sans-serif;color:var(--slate);}
+      .cur-btn.active{background:var(--white);color:var(--blue);box-shadow:0 1px 4px rgba(0,0,0,.08);}
+      .refresh-btn{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:7px 14px;font-size:12px;font-weight:600;cursor:pointer;color:var(--slate);font-family:'Inter',sans-serif;}
+      .refresh-btn:hover{border-color:var(--blue);color:var(--blue);}
+      .updated{font-size:11px;color:var(--slate);}
+      table{width:100%;border-collapse:collapse;}
+      th{padding:9px 12px;text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--slate);border-bottom:2px solid var(--border);white-space:nowrap;}
+      td{padding:12px 12px;border-bottom:1px solid var(--border);vertical-align:middle;font-size:13px;}
+      tr:last-child td{border-bottom:none;}
+      tr:hover td{background:var(--slate-light);}
+      .coin-cell{display:flex;align-items:center;gap:9px;}
+      .coin-img{width:30px;height:30px;border-radius:50%;}
+      .coin-name{font-weight:600;font-size:14px;}
+      .coin-sym{font-size:11px;color:var(--slate);text-transform:uppercase;}
+      .price-cell{font-weight:700;font-variant-numeric:tabular-nums;}
+      .chg-chip{font-size:12px;font-weight:700;display:inline-block;padding:2px 8px;border-radius:20px;}
+      .chg-up{background:var(--green-light);color:var(--green);}
+      .chg-dn{background:var(--red-light);color:var(--red);}
+      .mcap-cell{font-size:12px;color:var(--slate);}
+
+      /* Converter */
+      .conv-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:28px;}
+      .conv-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:end;}
+      @media(max-width:540px){.conv-grid{grid-template-columns:1fr;}}
+      select,input[type=number]{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:9px 12px;font-size:14px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;}
+      select:focus,input:focus{border-color:var(--blue);}
+      .conv-result{margin-top:12px;padding:12px 16px;background:var(--green-light);border:1.5px solid #6EE7B7;border-radius:var(--radius-sm);font-size:15px;font-weight:700;color:var(--green);text-align:center;display:none;}
+
+      /* Spinner */
+      .spinner{width:28px;height:28px;border:3px solid var(--border);border-top-color:var(--blue);border-radius:50%;animation:spin .7s linear infinite;margin:24px auto;}
+      @keyframes spin{to{transform:rotate(360deg);}}
+      .loading-row{text-align:center;padding:32px;color:var(--slate);}
+
+      footer{background:var(--navy);color:#94A3B8;padding:32px 24px 16px;margin-top:20px;}
+      .footer-bottom{border-top:1px solid #1E3A5F;padding-top:14px;text-align:center;font-size:12px;margin-top:16px;}
+    </style>
+</head>
+<body>
+<header>
+  <a href="/" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/">Home</a><a href="/currency-converter.html">Currency</a><a href="/investment-calculator.html">Invest</a><a href="/percentage-calculator.html">Percentage</a></nav>
+</header>
+
+<div class="hero">
+  <div class="eyebrow">Crypto Tracker · Live Data</div>
+  <h1>Live <em>Crypto</em> Dashboard</h1>
+  <p>Prices · Fear & Greed · Trending · Top Gainers · Bybit Spot · Global Market Stats</p>
+  <!-- Global stats ticker -->
+  <div class="stats-ticker" id="stats-ticker">
+    <span>Loading market data…</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Summary stat cards -->
+  <div class="section">
+    <div class="cards-row" id="stat-cards">
+      <div class="stat-card"><div class="label">Total Market Cap</div><div class="value" id="sc-mcap">—</div><div class="sub" id="sc-mcap-chg">—</div></div>
+      <div class="stat-card"><div class="label">24h Volume</div><div class="value" id="sc-vol">—</div><div class="sub">Total global</div></div>
+      <div class="stat-card"><div class="label">BTC Dominance</div><div class="value" id="sc-btc">—</div><div class="sub" id="sc-eth">ETH: —</div></div>
+      <div class="stat-card"><div class="label">Active Cryptos</div><div class="value" id="sc-active">—</div><div class="sub" id="sc-markets">Markets: —</div></div>
+      <div class="stat-card"><div class="label">Fear & Greed</div><div class="value" id="sc-fg">—</div><div class="sub" id="sc-fg-label">—</div></div>
+    </div>
+  </div>
+
+  <!-- Fear & Greed + Trending -->
+  <div class="two-col">
+    <!-- Fear & Greed -->
+    <div class="panel">
+      <div class="panel-title">😨 Fear &amp; Greed Index <span style="font-size:11px;font-weight:400;color:var(--slate);">7-day history</span></div>
+      <div class="fg-main">
+        <div class="gauge-wrap">
+          <svg class="gauge-svg" viewBox="0 0 130 70" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="gaugeGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#EF4444"/>
+                <stop offset="25%" stop-color="#F97316"/>
+                <stop offset="50%" stop-color="#EAB308"/>
+                <stop offset="75%" stop-color="#84CC16"/>
+                <stop offset="100%" stop-color="#22C55E"/>
+              </linearGradient>
+            </defs>
+            <path d="M10 65 A55 55 0 0 1 120 65" fill="none" stroke="#E2E8F0" stroke-width="10" stroke-linecap="round"/>
+            <path id="gauge-arc" d="M10 65 A55 55 0 0 1 120 65" fill="none" stroke="url(#gaugeGrad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 172"/>
+            <line id="gauge-needle" x1="65" y1="65" x2="65" y2="18" stroke="#0F2342" stroke-width="2.5" stroke-linecap="round" transform="rotate(0,65,65)"/>
+            <circle cx="65" cy="65" r="4" fill="#0F2342"/>
+          </svg>
+          <div class="gauge-label">
+            <div class="gauge-num" id="fg-num">—</div>
+            <div class="gauge-text" id="fg-label" style="color:var(--slate);">—</div>
+          </div>
+        </div>
+        <div class="fg-history" id="fg-history">
+          <div class="spinner"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trending -->
+    <div class="panel">
+      <div class="panel-title">🔥 Trending Coins</div>
+      <ul class="trend-list" id="trend-list">
+        <div class="loading-row"><div class="spinner"></div></div>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Top Gainers + Bybit -->
+  <div class="two-col">
+    <!-- Top Gainers -->
+    <div class="panel">
+      <div class="panel-title">🚀 Top Gainers <span style="font-size:11px;font-weight:400;color:var(--slate);">24h</span></div>
+      <ul class="gainer-list" id="gainer-list">
+        <div class="loading-row"><div class="spinner"></div></div>
+      </ul>
+    </div>
+
+    <!-- Bybit Spot -->
+    <div class="panel">
+      <div class="panel-title">📊 Bybit Spot <span style="font-size:11px;font-weight:400;color:var(--slate);">Live tickers</span></div>
+      <div class="bybit-grid" id="bybit-grid">
+        <div class="loading-row"><div class="spinner"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main price table -->
+  <div class="table-wrap">
+    <div class="table-topbar">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+        <span style="font-size:14px;font-weight:700;">💹 Live Prices</span>
+        <div class="cur-tabs">
+          <button class="cur-btn active" onclick="setCur('usd',this)">USD $</button>
+          <button class="cur-btn" onclick="setCur('eur',this)">EUR €</button>
+          <button class="cur-btn" onclick="setCur('gbp',this)">GBP £</button>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <span class="updated" id="updated-at">—</span>
+        <button class="refresh-btn" onclick="refreshAll()">🔄 Refresh</button>
+      </div>
+    </div>
+    <div id="price-table-wrap">
+      <div class="loading-row"><div class="spinner"></div>Loading prices…</div>
+    </div>
+  </div>
+
+  <!-- Converter -->
+  <div class="conv-card">
+    <div class="panel-title" style="margin-bottom:12px;">💱 Crypto Converter</div>
+    <div class="conv-grid">
+      <div><label style="font-size:11px;font-weight:600;color:var(--slate);display:block;margin-bottom:5px;">Amount</label><input type="number" id="conv-amount" value="1" min="0" step="any" oninput="calcConv()"/></div>
+      <div><label style="font-size:11px;font-weight:600;color:var(--slate);display:block;margin-bottom:5px;">Crypto</label><select id="conv-coin" onchange="calcConv()"><option>Loading…</option></select></div>
+      <div><label style="font-size:11px;font-weight:600;color:var(--slate);display:block;margin-bottom:5px;">To</label><select id="conv-to" onchange="calcConv()"><option value="usd">USD $</option><option value="eur">EUR €</option><option value="gbp">GBP £</option></select></div>
+    </div>
+    <div class="conv-result" id="conv-result"></div>
+  </div>
+
+</div>
+
+<footer><div style="max-width:1100px;margin:0 auto;">
+  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> · Data: CoinGecko API · Fear & Greed: Alternative.me · Spot: Bybit</p>
+  <div class="footer-bottom">© 2025 SmartCalcly.com · For informational purposes only. Not financial advice.</div>
+</div></footer>
+
+<script>
+const CGK='CG-eJMUmA5uApdL1Z1CCcDSqXu8';
+const SYMS={usd:'$',eur:'€',gbp:'£'};
+let currency='usd';
+let pricesData=[];
+let multiPrices={};
+
+// ── Helpers ─────────────────────────────────────────────────
+function fmt(n,cur='usd'){
+  const s=SYMS[cur]||'$';
+  if(!n&&n!==0)return'—';
+  const abs=Math.abs(n);
+  if(abs>=1e12)return s+(n/1e12).toFixed(2)+'T';
+  if(abs>=1e9)return s+(n/1e9).toFixed(2)+'B';
+  if(abs>=1e6)return s+(n/1e6).toFixed(2)+'M';
+  if(abs>=1000)return s+n.toLocaleString('en',{maximumFractionDigits:2});
+  if(abs>=1)return s+n.toFixed(2);
+  if(abs>=0.01)return s+n.toFixed(4);
+  return s+n.toFixed(8);
+}
+function pct(n){
+  if(!n&&n!==0)return'—';
+  const v=parseFloat(n);
+  return (v>=0?'▲':'▼')+Math.abs(v).toFixed(2)+'%';
+}
+function fgClass(val){
+  if(val>=75)return'fg-extreme-greed';
+  if(val>=55)return'fg-greed';
+  if(val>=45)return'fg-neutral';
+  if(val>=25)return'fg-fear';
+  return'fg-extreme-fear';
+}
+function fgLabel(val){
+  if(val>=75)return'Extreme Greed';
+  if(val>=55)return'Greed';
+  if(val>=45)return'Neutral';
+  if(val>=25)return'Fear';
+  return'Extreme Fear';
+}
+function fgColor(val){
+  if(val>=75)return'#059669';
+  if(val>=55)return'#16A34A';
+  if(val>=45)return'#D97706';
+  if(val>=25)return'#EA580C';
+  return'#DC2626';
+}
+
+// ── Global Market (CoinGecko) ────────────────────────────────
+async function fetchGlobal(){
+  try{
+    const r=await fetch(`https://api.coingecko.com/api/v3/global?x_cg_demo_api_key=${CGK}`);
+    const j=await r.json();
+    const d=j.data;
+    const mcap=d.total_market_cap?.usd||0;
+    const vol=d.total_volume?.usd||0;
+    const btcD=(d.market_cap_percentage?.btc||0).toFixed(1);
+    const ethD=(d.market_cap_percentage?.eth||0).toFixed(1);
+    const active=d.active_cryptocurrencies||0;
+    const markets=d.markets||0;
+    const mcapChg=d.market_cap_change_percentage_24h_usd||0;
+
+    document.getElementById('sc-mcap').textContent=fmt(mcap);
+    document.getElementById('sc-mcap-chg').innerHTML=`<span class="${mcapChg>=0?'up':'dn'}">${pct(mcapChg)} 24h</span>`;
+    document.getElementById('sc-vol').textContent=fmt(vol);
+    document.getElementById('sc-btc').textContent=btcD+'%';
+    document.getElementById('sc-eth').textContent='ETH: '+ethD+'%';
+    document.getElementById('sc-active').textContent=active.toLocaleString();
+    document.getElementById('sc-markets').textContent='Markets: '+markets.toLocaleString();
+
+    // Ticker
+    document.getElementById('stats-ticker').innerHTML=
+      `<span>Market Cap: <b>${fmt(mcap)}</b></span>`+
+      `<span class="${mcapChg>=0?'up':'dn'}">24h: <b>${pct(mcapChg)}</b></span>`+
+      `<span>Volume: <b>${fmt(vol)}</b></span>`+
+      `<span>BTC Dom: <b>${btcD}%</b></span>`+
+      `<span>ETH Dom: <b>${ethD}%</b></span>`+
+      `<span>Active Coins: <b>${active.toLocaleString()}</b></span>`+
+      `<span>Markets: <b>${markets.toLocaleString()}</b></span>`;
+  }catch(e){console.warn('Global fetch failed',e);}
+}
+
+// ── Fear & Greed ─────────────────────────────────────────────
+async function fetchFearGreed(){
+  try{
+    const r=await fetch('https://api.alternative.me/fng/?limit=7');
+    const j=await r.json();
+    const data=j.data||[];
+    if(!data.length)return;
+    const today=data[0];
+    const val=parseInt(today.value);
+    const color=fgColor(val);
+
+    // Gauge
+    document.getElementById('fg-num').textContent=val;
+    document.getElementById('fg-num').style.color=color;
+    document.getElementById('fg-label').textContent=fgLabel(val);
+    document.getElementById('fg-label').style.color=color;
+
+    // Needle angle: 0=left(-90deg) 50=center(0deg) 100=right(90deg)
+    const angle=-90+(val/100)*180;
+    document.getElementById('gauge-needle').setAttribute('transform',`rotate(${angle},65,65)`);
+
+    // Arc stroke-dasharray
+    const arcLen=172;
+    const dash=(val/100)*arcLen;
+    document.getElementById('gauge-arc').setAttribute('stroke-dasharray',`${dash} ${arcLen-dash}`);
+
+    // Summary card
+    document.getElementById('sc-fg').textContent=val;
+    document.getElementById('sc-fg').style.color=color;
+    document.getElementById('sc-fg-label').textContent=fgLabel(val);
+
+    // History
+    const days=['Today','Yst','2d ago','3d ago','4d ago','5d ago','6d ago'];
+    document.getElementById('fg-history').innerHTML=data.map((d,i)=>{
+      const v=parseInt(d.value);
+      const cls=fgClass(v);
+      return `<div class="fg-day ${cls}" title="${d.value_classification}"><div class="d">${v}</div><div class="l">${days[i]||''}</div></div>`;
+    }).join('');
+  }catch(e){console.warn('FearGreed failed',e);}
+}
+
+// ── Trending ─────────────────────────────────────────────────
+async function fetchTrending(){
+  try{
+    const r=await fetch(`https://api.coingecko.com/api/v3/search/trending?x_cg_demo_api_key=${CGK}`);
+    const j=await r.json();
+    const coins=(j.coins||[]).slice(0,8);
+    document.getElementById('trend-list').innerHTML=coins.map((c,i)=>{
+      const d=c.item;
+      const score=d.score!==undefined?d.score+1:i+1;
+      return `<li class="trend-item">
+        <span class="trend-rank">#${score}</span>
+        <img class="trend-img" src="${d.thumb}" alt="${d.name}" onerror="this.style.display='none'"/>
+        <div style="flex:1"><div class="trend-name">${d.name}</div><div class="trend-sym">${d.symbol}</div></div>
+        <span class="trend-score">🔥 Trending</span>
+      </li>`;
+    }).join('');
+  }catch(e){document.getElementById('trend-list').innerHTML='<li style="padding:12px;color:var(--slate);font-size:13px;">Failed to load</li>';}
+}
+
+// ── Top Gainers ───────────────────────────────────────────────
+async function fetchGainers(){
+  try{
+    const r=await fetch(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=percent_change_24h_desc&per_page=20&sparkline=false&x_cg_demo_api_key=${CGK}`);
+    const data=await r.json();
+    // Filter coins with positive 24h change and market cap > $10M
+    const gainers=data
+      .filter(c=>c.price_change_percentage_24h>0&&c.market_cap>10000000)
+      .sort((a,b)=>b.price_change_percentage_24h-a.price_change_percentage_24h)
+      .slice(0,8);
+    document.getElementById('gainer-list').innerHTML=gainers.map(c=>{
+      const chg=c.price_change_percentage_24h;
+      return `<li class="gainer-item">
+        <img class="gainer-img" src="${c.image}" alt="${c.name}" onerror="this.style.display='none'"/>
+        <div style="flex:1"><div class="gainer-name">${c.name}</div><div style="font-size:11px;color:var(--slate);">${c.symbol.toUpperCase()}</div></div>
+        <span class="gainer-price">${fmt(c.current_price)}</span>
+        <span class="gainer-pct">▲${chg.toFixed(2)}%</span>
+      </li>`;
+    }).join('');
+  }catch(e){document.getElementById('gainer-list').innerHTML='<li style="padding:12px;color:var(--slate);font-size:13px;">Failed to load</li>';}
+}
+
+// ── Bybit Spot Tickers ────────────────────────────────────────
+const BYBIT_PAIRS=['BTCUSDT','ETHUSDT','SOLUSDT','BNBUSDT','XRPUSDT','DOGEUSDT','ADAUSDT','AVAXUSDT','MATICUSDT','LINKUSDT','DOTUSDT','LTCUSDT'];
+async function fetchBybit(){
+  try{
+    const r=await fetch('https://api.bytick.com/v5/market/tickers?category=spot');
+    const j=await r.json();
+    const list=j.result?.list||[];
+    const map={};
+    list.forEach(t=>{map[t.symbol]=t;});
+    const chips=BYBIT_PAIRS.map(sym=>{
+      const t=map[sym];
+      if(!t)return`<div class="bybit-chip"><div class="bybit-pair">${sym}</div><div class="bybit-price">—</div></div>`;
+      const chg=parseFloat(t.price24hPcnt||0)*100;
+      const up=chg>=0;
+      return`<div class="bybit-chip" style="border-color:${up?'#6EE7B7':'#FCA5A5'}">
+        <div class="bybit-pair">${sym.replace('USDT','')}<span style="color:var(--slate)">/USDT</span></div>
+        <div class="bybit-price">$${parseFloat(t.lastPrice).toLocaleString('en',{maximumFractionDigits:4})}</div>
+        <div class="bybit-chg ${up?'up':'dn'}">${up?'▲':'▼'}${Math.abs(chg).toFixed(2)}%</div>
+      </div>`;
+    });
+    document.getElementById('bybit-grid').innerHTML=chips.join('');
+  }catch(e){document.getElementById('bybit-grid').innerHTML='<div style="color:var(--slate);font-size:13px;grid-column:1/-1;">Failed to load Bybit tickers</div>';}
+}
+
+// ── Main Price Table ──────────────────────────────────────────
+const COIN_IDS='bitcoin,ethereum,tether,binancecoin,solana,ripple,usd-coin,cardano,avalanche-2,dogecoin,chainlink,polkadot,matic-network,litecoin,shiba-inu,bitcoin-cash,uniswap,dai,cosmos,stellar,monero,tron,ethereum-classic,filecoin,hedera-hashgraph,vechain,aave,the-graph,algorand,fantom';
+
+async function fetchPrices(){
+  try{
+    const [r1,r2]=await Promise.all([
+      fetch(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=${COIN_IDS}&order=market_cap_desc&per_page=30&sparkline=false&price_change_percentage=24h&x_cg_demo_api_key=${CGK}`),
+      fetch(`https://api.coingecko.com/api/v3/simple/price?ids=${COIN_IDS}&vs_currencies=usd,eur,gbp&x_cg_demo_api_key=${CGK}`)
+    ]);
+    pricesData=await r1.json();
+    multiPrices=await r2.json();
+    renderTable();
+    populateConverter();
+    document.getElementById('updated-at').textContent='Updated '+new Date().toLocaleTimeString();
+  }catch(e){
+    document.getElementById('price-table-wrap').innerHTML=`<div style="padding:28px;text-align:center;color:var(--red);">⚠️ Failed. CoinGecko may be rate-limited. <button onclick="fetchPrices()" style="margin-left:8px;color:var(--blue);background:none;border:none;cursor:pointer;font-weight:600;">Retry</button></div>`;
+  }
+}
+
+function renderTable(){
+  if(!pricesData.length)return;
+  const rows=pricesData.map((c,i)=>{
+    const price=currency==='eur'?(multiPrices[c.id]?.eur||c.current_price*0.92):currency==='gbp'?(multiPrices[c.id]?.gbp||c.current_price*0.79):c.current_price;
+    const mcap=currency==='eur'?(c.market_cap*0.92):currency==='gbp'?(c.market_cap*0.79):c.market_cap;
+    const vol=currency==='eur'?(c.total_volume*0.92):currency==='gbp'?(c.total_volume*0.79):(c.total_volume||0);
+    const ch=c.price_change_percentage_24h||0;
+    return`<tr>
+      <td style="color:var(--slate);font-size:12px;font-weight:700;text-align:center;">${c.market_cap_rank||i+1}</td>
+      <td><div class="coin-cell"><img class="coin-img" src="${c.image}" alt="${c.name}" onerror="this.style.display='none'"/><div><div class="coin-name">${c.name}</div><div class="coin-sym">${c.symbol}</div></div></div></td>
+      <td class="price-cell">${fmt(price,currency)}</td>
+      <td><span class="chg-chip ${ch>=0?'chg-up':'chg-dn'}">${ch>=0?'▲':'▼'}${Math.abs(ch).toFixed(2)}%</span></td>
+      <td class="mcap-cell">${fmt(mcap,currency)}</td>
+      <td class="mcap-cell">${fmt(vol,currency)}</td>
+    </tr>`;
+  }).join('');
+  document.getElementById('price-table-wrap').innerHTML=`<table>
+    <thead><tr><th>#</th><th>Coin</th><th>Price</th><th>24h</th><th>Market Cap</th><th>Volume 24h</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function setCur(cur,btn){
+  currency=cur;
+  document.querySelectorAll('.cur-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderTable();calcConv();
+}
+
+function populateConverter(){
+  const sel=document.getElementById('conv-coin');
+  sel.innerHTML=pricesData.map(c=>`<option value="${c.id}">${c.name} (${c.symbol.toUpperCase()})</option>`).join('');
+  calcConv();
+}
+
+function calcConv(){
+  if(!pricesData.length)return;
+  const id=document.getElementById('conv-coin').value;
+  const amt=parseFloat(document.getElementById('conv-amount').value)||0;
+  const to=document.getElementById('conv-to').value;
+  const coin=pricesData.find(c=>c.id===id);
+  if(!coin)return;
+  const p=to==='eur'?(multiPrices[id]?.eur||coin.current_price*0.92):to==='gbp'?(multiPrices[id]?.gbp||coin.current_price*0.79):coin.current_price;
+  const res=document.getElementById('conv-result');
+  res.textContent=`${amt} ${coin.symbol.toUpperCase()} = ${SYMS[to]}${(amt*p).toLocaleString('en',{maximumFractionDigits:2})}`;
+  res.style.display='block';
+}
+
+async function refreshAll(){
+  await Promise.allSettled([fetchGlobal(),fetchFearGreed(),fetchTrending(),fetchGainers(),fetchBybit(),fetchPrices()]);
+}
+
+// Boot
+refreshAll();
+// Auto-refresh every 60 seconds
+setInterval(()=>{fetchPrices();fetchBybit();fetchGlobal();},60000);
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js');</script>
+</body></html>

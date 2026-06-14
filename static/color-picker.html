@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+    <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>Color Picker – HEX to RGB to HSL Converter | SmartCalcly</title>
+    <meta name="description" content="Free online color picker with HEX, RGB, and HSL conversion. Pick colors, generate palettes, and copy color codes instantly. Perfect for web designers."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+    <style>
+      *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+      :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+      body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+      header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+      .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}.logo span{color:#60A5FA;}
+      nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}nav a:hover{color:var(--white);}
+      .hero{background:linear-gradient(135deg,var(--navy),var(--navy-mid));color:var(--white);padding:52px 24px 40px;text-align:center;}
+      .eyebrow{display:inline-block;background:rgba(37,99,235,.2);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+      .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin-bottom:14px;}
+      .hero h1 em{font-style:normal;color:#60A5FA;}
+      .hero p{color:#94A3B8;font-size:16px;max-width:520px;margin:0 auto;}
+      .container{max-width:900px;margin:0 auto;padding:0 20px;}
+      .section{padding:40px 0;}
+      .layout{display:grid;grid-template-columns:320px 1fr;gap:24px;align-items:start;}
+      @media(max-width:700px){.layout{grid-template-columns:1fr;}}
+      .card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;}
+      /* Color preview */
+      .color-preview{width:100%;height:160px;border-radius:var(--radius-sm);border:1px solid var(--border);margin-bottom:16px;cursor:pointer;transition:all .15s;position:relative;overflow:hidden;}
+      .color-preview-label{position:absolute;bottom:8px;right:8px;background:rgba(0,0,0,.5);color:#fff;font-size:11px;padding:2px 8px;border-radius:20px;}
+      /* Native picker */
+      .picker-wrap{display:flex;align-items:center;gap:12px;margin-bottom:16px;}
+      input[type=color]{width:52px;height:52px;border:2px solid var(--border);border-radius:var(--radius-sm);cursor:pointer;padding:2px;}
+      .hex-input{flex:1;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:10px 12px;font-size:16px;font-family:monospace;color:var(--text);outline:none;transition:border-color .15s;}
+      .hex-input:focus{border-color:var(--blue);}
+      /* Sliders */
+      .slider-group{margin-bottom:12px;}
+      .slider-label{display:flex;justify-content:space-between;font-size:12px;font-weight:500;color:var(--slate);margin-bottom:4px;}
+      input[type=range]{width:100%;height:6px;border-radius:3px;appearance:none;-webkit-appearance:none;outline:none;cursor:pointer;}
+      input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--white);border:2px solid var(--blue);cursor:pointer;}
+      /* Format outputs */
+      .format-box{background:var(--slate-light);border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:12px 14px;font-family:monospace;font-size:14px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;transition:background .15s;}
+      .format-box:hover{background:#EFF4FF;border-color:var(--blue);}
+      .format-box .copy-hint{font-size:11px;color:var(--slate);font-family:'Inter',sans-serif;}
+      /* Palette */
+      .palette-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:8px;}
+      .swatch{height:52px;border-radius:var(--radius-sm);cursor:pointer;transition:transform .15s;border:2px solid transparent;position:relative;}
+      .swatch:hover{transform:scale(1.08);border-color:var(--navy);}
+      .swatch-label{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font-size:10px;color:var(--slate);white-space:nowrap;}
+      /* Named colors */
+      .named-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;}
+      @media(max-width:500px){.named-grid{grid-template-columns:repeat(4,1fr);}}
+      .named-swatch{height:36px;border-radius:6px;cursor:pointer;transition:transform .15s;}
+      .named-swatch:hover{transform:scale(1.1);}
+      footer{background:var(--navy);color:#94A3B8;padding:32px 24px 16px;margin-top:40px;}
+      .footer-bottom{border-top:1px solid #1E3A5F;padding-top:14px;text-align:center;font-size:12px;margin-top:16px;}
+      .copied{color:#059669!important;font-weight:600;}
+    </style>
+</head>
+<body>
+<header>
+  <a href="/" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/">Home</a><a href="/css-gradient-generator.html">Gradient</a><a href="/image-compressor.html">Image</a><a href="/code-formatter.html">Code</a></nav>
+</header>
+<div class="hero">
+  <div class="eyebrow">Color Picker</div>
+  <h1>HEX ↔ RGB ↔ HSL <em>Color Converter</em></h1>
+  <p>Pick any color and instantly get HEX, RGB, HSL, and CMYK values. Generate palettes and copy with one click.</p>
+</div>
+<div class="container">
+  <div class="section">
+    <div class="layout">
+      <!-- Left: picker -->
+      <div>
+        <div class="card">
+          <div class="color-preview" id="preview" onclick="document.getElementById('color-native').click()">
+            <div class="color-preview-label">Click to pick</div>
+          </div>
+          <div class="picker-wrap">
+            <input type="color" id="color-native" value="#2563EB" oninput="fromNative(this.value)"/>
+            <input type="text" class="hex-input" id="hex-input" value="#2563EB" placeholder="#RRGGBB" oninput="fromHex(this.value)" maxlength="7"/>
+          </div>
+          <!-- RGB sliders -->
+          <div class="slider-group">
+            <div class="slider-label"><span>R</span><span id="r-val">37</span></div>
+            <input type="range" id="r-slider" min="0" max="255" value="37" oninput="fromSliders()" style="background:linear-gradient(to right,#000,#ff0000)"/>
+          </div>
+          <div class="slider-group">
+            <div class="slider-label"><span>G</span><span id="g-val">99</span></div>
+            <input type="range" id="g-slider" min="0" max="255" value="99" oninput="fromSliders()" style="background:linear-gradient(to right,#000,#00ff00)"/>
+          </div>
+          <div class="slider-group">
+            <div class="slider-label"><span>B</span><span id="b-val">235</span></div>
+            <input type="range" id="b-slider" min="0" max="255" value="235" oninput="fromSliders()" style="background:linear-gradient(to right,#000,#0000ff)"/>
+          </div>
+        </div>
+      </div>
+      <!-- Right: outputs -->
+      <div>
+        <div class="card">
+          <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">Color Codes — Click to Copy</h3>
+          <div class="format-box" onclick="copyText('hex-out')" title="Copy HEX"><span><strong>HEX</strong> &nbsp;<span id="hex-out">#2563EB</span></span><span class="copy-hint">Copy</span></div>
+          <div class="format-box" onclick="copyText('rgb-out')" title="Copy RGB"><span><strong>RGB</strong> &nbsp;<span id="rgb-out">rgb(37, 99, 235)</span></span><span class="copy-hint">Copy</span></div>
+          <div class="format-box" onclick="copyText('hsl-out')" title="Copy HSL"><span><strong>HSL</strong> &nbsp;<span id="hsl-out">hsl(221, 83%, 53%)</span></span><span class="copy-hint">Copy</span></div>
+          <div class="format-box" onclick="copyText('hsv-out')" title="Copy HSV"><span><strong>HSV</strong> &nbsp;<span id="hsv-out">hsv(221, 84%, 92%)</span></span><span class="copy-hint">Copy</span></div>
+          <div class="format-box" onclick="copyText('cmyk-out')" title="Copy CMYK"><span><strong>CMYK</strong> &nbsp;<span id="cmyk-out">cmyk(84, 58, 0, 8)</span></span><span class="copy-hint">Copy</span></div>
+          <div class="format-box" onclick="copyText('css-out')" title="Copy CSS var"><span><strong>CSS</strong> &nbsp;<span id="css-out">--color: #2563EB;</span></span><span class="copy-hint">Copy</span></div>
+          <div style="margin-top:16px;padding:14px;background:var(--slate-light);border-radius:var(--radius-sm);font-size:13px;">
+            <div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span style="color:var(--slate)">Luminance</span><span id="lum-out" style="font-weight:600">—</span></div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span style="color:var(--slate)">Brightness</span><span id="bright-out" style="font-weight:600">—</span></div>
+            <div style="display:flex;justify-content:space-between;"><span style="color:var(--slate)">Best text on this bg</span><span id="text-out" style="font-weight:600">—</span></div>
+          </div>
+        </div>
+        <!-- Palette -->
+        <div class="card">
+          <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">Generated Palette</h3>
+          <div style="margin-bottom:8px;font-size:12px;color:var(--slate);">Shades (lightest → darkest)</div>
+          <div class="palette-grid" id="shades-grid"></div>
+          <div style="margin-top:28px;margin-bottom:8px;font-size:12px;color:var(--slate);">Complementary & Analogous</div>
+          <div class="palette-grid" id="harmony-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Named colors -->
+    <div class="card">
+      <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">Named CSS Colors — Click to select</h3>
+      <div class="named-grid" id="named-grid"></div>
+    </div>
+  </div>
+</div>
+<footer><div style="max-width:1100px;margin:0 auto;">
+  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
+  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+</div></footer>
+<script>
+let currentHex='#2563EB';
+
+function hexToRgb(hex){hex=hex.replace('#','');if(hex.length===3)hex=hex[0]+hex[0]+hex[1]+hex[1]+hex[2]+hex[2];const n=parseInt(hex,16);return{r:n>>16&255,g:n>>8&255,b:n&255};}
+function rgbToHex(r,g,b){return'#'+[r,g,b].map(x=>x.toString(16).padStart(2,'0').toUpperCase()).join('');}
+function rgbToHsl(r,g,b){r/=255;g/=255;b/=255;const max=Math.max(r,g,b),min=Math.min(r,g,b);let h,s,l=(max+min)/2;if(max===min){h=s=0;}else{const d=max-min;s=l>0.5?d/(2-max-min):d/(max+min);switch(max){case r:h=(g-b)/d+(g<b?6:0);break;case g:h=(b-r)/d+2;break;case b:h=(r-g)/d+4;break;}h/=6;}return{h:Math.round(h*360),s:Math.round(s*100),l:Math.round(l*100)};}
+function rgbToCmyk(r,g,b){r/=255;g/=255;b/=255;const k=1-Math.max(r,g,b);if(k===1)return{c:0,m:0,y:0,k:100};return{c:Math.round((1-r-k)/(1-k)*100),m:Math.round((1-g-k)/(1-k)*100),y:Math.round((1-b-k)/(1-k)*100),k:Math.round(k*100)};}
+function rgbToHsv(r,g,b){r/=255;g/=255;b/=255;const max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min;let h;const s=max===0?0:d/max,v=max;if(max===min)h=0;else{switch(max){case r:h=(g-b)/d+(g<b?6:0);break;case g:h=(b-r)/d+2;break;case b:h=(r-g)/d+4;}h/=6;}return{h:Math.round(h*360),s:Math.round(s*100),v:Math.round(v*100)};}
+function luminance(r,g,b){const [rs,gs,bs]=[r,g,b].map(c=>{c/=255;return c<=0.03928?c/12.92:Math.pow((c+0.055)/1.055,2.4);});return 0.2126*rs+0.7152*gs+0.0722*bs;}
+function hslToHex(h,s,l){s/=100;l/=100;const a=s*Math.min(l,1-l);const f=n=>{const k=(n+h/30)%12;const c=l-a*Math.max(Math.min(k-3,9-k,1),-1);return Math.round(255*c).toString(16).padStart(2,'0');};return`#${f(0)}${f(8)}${f(4)}`;}
+
+function update(hex){
+  hex=hex.toUpperCase();currentHex=hex;
+  document.getElementById('preview').style.background=hex;
+  document.getElementById('color-native').value=hex;
+  document.getElementById('hex-input').value=hex;
+  const {r,g,b}=hexToRgb(hex);
+  document.getElementById('r-slider').value=r;
+  document.getElementById('g-slider').value=g;
+  document.getElementById('b-slider').value=b;
+  document.getElementById('r-val').textContent=r;
+  document.getElementById('g-val').textContent=g;
+  document.getElementById('b-val').textContent=b;
+  // update slider backgrounds
+  document.getElementById('r-slider').style.background=`linear-gradient(to right,rgb(0,${g},${b}),rgb(255,${g},${b}))`;
+  document.getElementById('g-slider').style.background=`linear-gradient(to right,rgb(${r},0,${b}),rgb(${r},255,${b}))`;
+  document.getElementById('b-slider').style.background=`linear-gradient(to right,rgb(${r},${g},0),rgb(${r},${g},255))`;
+  const {h,s,l}=rgbToHsl(r,g,b);
+  const {h:hv,s:sv,v}=rgbToHsv(r,g,b);
+  const {c,m,y,k}=rgbToCmyk(r,g,b);
+  document.getElementById('hex-out').textContent=hex;
+  document.getElementById('rgb-out').textContent=`rgb(${r}, ${g}, ${b})`;
+  document.getElementById('hsl-out').textContent=`hsl(${h}, ${s}%, ${l}%)`;
+  document.getElementById('hsv-out').textContent=`hsv(${hv}, ${sv}%, ${v}%)`;
+  document.getElementById('cmyk-out').textContent=`cmyk(${c}, ${m}, ${y}, ${k})`;
+  document.getElementById('css-out').textContent=`--color: ${hex};`;
+  const lum=luminance(r,g,b);
+  document.getElementById('lum-out').textContent=lum.toFixed(4);
+  const bright=(r*299+g*587+b*114)/1000;
+  document.getElementById('bright-out').textContent=bright.toFixed(1)+' / 255';
+  document.getElementById('text-out').textContent=lum>0.179?'⚫ Dark text':'⚪ Light text';
+  // shades
+  const sg=document.getElementById('shades-grid');
+  sg.innerHTML='';
+  [5,15,30,45,60,75,80,87,93,95].forEach(lightness=>{
+    const sh=hslToHex(h,s,lightness);
+    const sw=document.createElement('div');sw.className='swatch';sw.style.background=sh;sw.title=sh;
+    sw.onclick=()=>update(sh);sg.appendChild(sw);
+  });
+  // harmony
+  const hg=document.getElementById('harmony-grid');
+  hg.innerHTML='';
+  const harmonies=[h,(h+30)%360,(h+60)%360,(h+180)%360,(h+210)%360,(h+240)%360,(h+120)%360,(h+150)%360,(h+300)%360,(h+330)%360];
+  harmonies.forEach(hue=>{
+    const hc=hslToHex(hue,s,l);
+    const sw=document.createElement('div');sw.className='swatch';sw.style.background=hc;sw.title=hc;
+    sw.onclick=()=>update(hc);hg.appendChild(sw);
+  });
+}
+
+function fromNative(v){update(v);}
+function fromHex(v){if(/^#[0-9A-Fa-f]{6}$/.test(v))update(v);}
+function fromSliders(){
+  const r=+document.getElementById('r-slider').value;
+  const g=+document.getElementById('g-slider').value;
+  const b=+document.getElementById('b-slider').value;
+  update(rgbToHex(r,g,b));
+}
+
+function copyText(id){
+  const txt=document.getElementById(id).textContent;
+  navigator.clipboard&&navigator.clipboard.writeText(txt);
+  const el=document.getElementById(id);
+  const prev=el.textContent;
+  el.textContent='Copied!';el.classList.add('copied');
+  setTimeout(()=>{el.textContent=prev;el.classList.remove('copied');},1200);
+}
+
+// Named colors
+const NAMED=[['Red','#FF0000'],['Tomato','#FF6347'],['Orange','#FFA500'],['Gold','#FFD700'],['Yellow','#FFFF00'],['GreenYellow','#ADFF2F'],['Lime','#00FF00'],['Green','#008000'],['Teal','#008080'],['Cyan','#00FFFF'],['SteelBlue','#4682B4'],['RoyalBlue','#4169E1'],['Blue','#0000FF'],['Navy','#000080'],['Purple','#800080'],['Violet','#EE82EE'],['Magenta','#FF00FF'],['Pink','#FFC0CB'],['HotPink','#FF69B4'],['White','#FFFFFF'],['Silver','#C0C0C0'],['Gray','#808080'],['DarkGray','#A9A9A9'],['Black','#000000']];
+const ng=document.getElementById('named-grid');
+ng.innerHTML=NAMED.map(([n,c])=>`<div class="named-swatch" style="background:${c};border:1px solid #0002;" title="${n} ${c}" onclick="update('${c}')"></div>`).join('');
+
+update('#2563EB');
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js');</script>
+</body></html>

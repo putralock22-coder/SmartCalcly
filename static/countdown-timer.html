@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+    <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+    <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+    <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>Countdown Timer – Count Down to Any Event | SmartCalcly</title>
+    <meta name="description" content="Free online countdown timer to any date and time. Count down to your birthday, holiday, event, or deadline. Shows days, hours, minutes, and seconds live."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+    <style>
+      *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+      :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#ECFDF5;--amber:#D97706;--red:#DC2626;--violet:#7C3AED;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+      body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+      header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+      .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}
+      .logo span{color:#60A5FA;}
+      nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}nav a:hover{color:var(--white);}
+      .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);color:var(--white);padding:52px 24px 40px;text-align:center;}
+      .eyebrow{display:inline-block;background:rgba(37,99,235,.2);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+      .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin-bottom:14px;}
+      .hero h1 em{font-style:normal;color:#60A5FA;}
+      .hero p{color:#94A3B8;font-size:16px;max-width:520px;margin:0 auto;}
+      .container{max-width:860px;margin:0 auto;padding:0 20px;}
+      .section{padding:40px 0;}
+      .card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:28px;margin-bottom:20px;}
+      /* Countdown display */
+      .countdown-display{background:linear-gradient(135deg,var(--navy),var(--navy-mid));border-radius:var(--radius);padding:40px 24px;text-align:center;margin-bottom:24px;}
+      .event-name-display{font-size:14px;font-weight:600;color:#93C5FD;letter-spacing:.5px;margin-bottom:20px;text-transform:uppercase;}
+      .timer-units{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;}
+      .timer-unit{text-align:center;min-width:80px;}
+      .timer-num{font-family:'DM Serif Display',serif;font-size:clamp(48px,10vw,80px);color:var(--white);line-height:1;display:block;}
+      .timer-lbl{font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#93C5FD;margin-top:4px;}
+      .timer-sep{font-family:'DM Serif Display',serif;font-size:60px;color:#3B5A8A;align-self:flex-start;padding-top:8px;line-height:1;}
+      .progress-bar{background:rgba(255,255,255,.1);border-radius:4px;height:6px;margin-top:28px;overflow:hidden;}
+      .progress-fill{height:100%;background:linear-gradient(90deg,#60A5FA,#A78BFA);border-radius:4px;transition:width 1s linear;}
+      /* Controls */
+      .field{margin-bottom:18px;}
+      .field label{display:block;font-size:13px;font-weight:500;color:var(--slate);margin-bottom:8px;}
+      input[type=text],input[type=date],input[type=time]{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:11px 12px;font-size:15px;font-family:'Inter',sans-serif;color:var(--text);outline:none;transition:border-color .15s;}
+      input:focus{border-color:var(--blue);}
+      .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+      @media(max-width:520px){.two-col{grid-template-columns:1fr;}.timer-sep{display:none;}.timer-units{gap:8px;}.timer-unit{min-width:64px;}}
+      .btn{width:100%;background:var(--blue);color:var(--white);border:none;border-radius:var(--radius-sm);padding:12px;font-size:15px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;margin-top:4px;}
+      .btn:hover{background:#1D4ED8;}
+      .btn-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+      .btn-outline{background:var(--white);color:var(--blue);border:2px solid var(--blue);border-radius:var(--radius-sm);padding:11px;font-size:14px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;}
+      .btn-outline:hover{background:var(--blue-light);}
+      /* Quick events */
+      .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+      @media(max-width:520px){.quick-grid{grid-template-columns:repeat(2,1fr);}}
+      .quick-btn{border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:12px 8px;text-align:center;cursor:pointer;transition:all .15s;background:var(--white);}
+      .quick-btn:hover{border-color:var(--blue);background:var(--blue-light);}
+      .quick-icon{font-size:22px;display:block;margin-bottom:4px;}
+      .quick-name{font-size:12px;font-weight:600;color:var(--text);}
+      .quick-date{font-size:11px;color:var(--slate);}
+      /* Stats */
+      .stat-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px;}
+      .stat-row:last-child{border-bottom:none;}
+      /* Stopwatch */
+      .sw-display{font-family:'DM Serif Display',serif;font-size:64px;text-align:center;color:var(--navy);letter-spacing:4px;padding:24px 0;}
+      .sw-btn-row{display:flex;gap:12px;justify-content:center;}
+      .sw-btn{padding:12px 28px;border-radius:var(--radius-sm);font-size:14px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;border:none;}
+      .sw-start{background:var(--green);color:#fff;}
+      .sw-stop{background:var(--red);color:#fff;}
+      .sw-reset{background:var(--slate-light);color:var(--text);border:1.5px solid var(--border);}
+      .laps{margin-top:16px;max-height:200px;overflow-y:auto;}
+      .lap{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border);font-size:13px;}
+      /* Tabs */
+      .tabs{display:flex;gap:4px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:4px;margin-bottom:24px;}
+      .tab{flex:1;padding:10px;text-align:center;font-size:14px;font-weight:500;border-radius:var(--radius-sm);cursor:pointer;color:var(--slate);}
+      .tab.active{background:var(--blue);color:var(--white);}
+      .tab:hover:not(.active){background:var(--slate-light);}
+      .pane{display:none;}.pane.active{display:block;}
+      footer{background:var(--navy);color:#94A3B8;padding:40px 24px 20px;margin-top:40px;}
+      .footer-bottom{border-top:1px solid #1E3A5F;padding-top:16px;text-align:center;font-size:12px;margin-top:20px;}
+      .done-banner{background:linear-gradient(135deg,#059669,#10B981);border-radius:var(--radius);padding:32px;text-align:center;color:#fff;margin-bottom:24px;}
+      .done-banner h2{font-family:'DM Serif Display',serif;font-size:36px;margin-bottom:8px;}
+    </style>
+</head>
+<body>
+<header>
+  <a href="/" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/">Home</a><a href="/date-calculator.html">Date Calc</a><a href="/age-calculator.html">Age Calc</a><a href="/percentage-calculator.html">Percentage</a></nav>
+</header>
+<div class="hero">
+  <div class="eyebrow">Countdown Timer</div>
+  <h1>Count Down to <em>Any Event</em></h1>
+  <p>Set a countdown to your birthday, holiday, deadline, or any date. Live countdown with days, hours, minutes, and seconds.</p>
+</div>
+<div class="container">
+  <div class="section">
+    <div class="tabs">
+      <div class="tab active" onclick="switchTab('countdown')">⏳ Countdown</div>
+      <div class="tab" onclick="switchTab('stopwatch')">⏱️ Stopwatch</div>
+    </div>
+
+    <!-- COUNTDOWN -->
+    <div class="pane active" id="pane-countdown">
+      <div class="countdown-display" id="countdown-display">
+        <div class="event-name-display" id="event-name-display">Your Event</div>
+        <div class="timer-units">
+          <div class="timer-unit"><span class="timer-num" id="cd-days">000</span><div class="timer-lbl">Days</div></div>
+          <div class="timer-sep">:</div>
+          <div class="timer-unit"><span class="timer-num" id="cd-hours">00</span><div class="timer-lbl">Hours</div></div>
+          <div class="timer-sep">:</div>
+          <div class="timer-unit"><span class="timer-num" id="cd-mins">00</span><div class="timer-lbl">Minutes</div></div>
+          <div class="timer-sep">:</div>
+          <div class="timer-unit"><span class="timer-num" id="cd-secs">00</span><div class="timer-lbl">Seconds</div></div>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="cd-progress" style="width:50%"></div></div>
+      </div>
+
+      <div class="card">
+        <div class="field"><label>Event Name</label><input type="text" id="event-name" value="My Countdown" placeholder="e.g. New Year 2026, My Birthday…"/></div>
+        <div class="two-col">
+          <div class="field"><label>Target Date</label><input type="date" id="target-date"/></div>
+          <div class="field"><label>Target Time</label><input type="time" id="target-time" value="00:00"/></div>
+        </div>
+        <div class="btn-row">
+          <button class="btn" onclick="startCountdown()">Start Countdown</button>
+          <button class="btn-outline" onclick="shareCountdown()">Share 🔗</button>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="card" id="stats-card" style="display:none;">
+        <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">📊 Time Remaining</h3>
+        <div class="stat-row"><span style="color:var(--slate)">Total hours</span><span id="stat-hours" style="font-weight:600">—</span></div>
+        <div class="stat-row"><span style="color:var(--slate)">Total minutes</span><span id="stat-mins" style="font-weight:600">—</span></div>
+        <div class="stat-row"><span style="color:var(--slate)">Total seconds</span><span id="stat-secs" style="font-weight:600">—</span></div>
+        <div class="stat-row"><span style="color:var(--slate)">Weeks remaining</span><span id="stat-weeks" style="font-weight:600">—</span></div>
+        <div class="stat-row"><span style="color:var(--slate)">Months remaining</span><span id="stat-months" style="font-weight:600">—</span></div>
+      </div>
+
+      <!-- Quick events -->
+      <div class="card">
+        <h3 style="font-size:14px;font-weight:600;margin-bottom:16px;">🎯 Quick Events</h3>
+        <div class="quick-grid" id="quick-events"></div>
+      </div>
+    </div>
+
+    <!-- STOPWATCH -->
+    <div class="pane" id="pane-stopwatch">
+      <div class="card">
+        <div class="sw-display" id="sw-display">00:00:00.0</div>
+        <div class="sw-btn-row">
+          <button class="sw-btn sw-start" id="sw-start-btn" onclick="swToggle()">Start</button>
+          <button class="sw-btn sw-reset" onclick="swReset()">Reset</button>
+          <button class="sw-btn" style="background:var(--amber);color:#fff;" onclick="swLap()">Lap</button>
+        </div>
+        <div class="laps" id="lap-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<footer><div style="max-width:1100px;margin:0 auto;">
+  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
+  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+</div></footer>
+<script>
+let countdownInterval=null;
+let targetDate=null;
+
+function switchTab(id){
+  document.querySelectorAll('.tab').forEach((t,i)=>t.classList.toggle('active',['countdown','stopwatch'][i]===id));
+  document.querySelectorAll('.pane').forEach(p=>p.classList.remove('active'));
+  document.getElementById('pane-'+id).classList.add('active');
+}
+
+// Set default to next new year
+const now=new Date();
+const defaultTarget=new Date(now.getFullYear()+1,0,1);
+document.getElementById('target-date').value=defaultTarget.toISOString().split('T')[0];
+document.getElementById('event-name').value='New Year '+(now.getFullYear()+1);
+
+function pad(n,d=2){return String(Math.floor(n)).padStart(d,'0');}
+
+function startCountdown(){
+  clearInterval(countdownInterval);
+  const dateVal=document.getElementById('target-date').value;
+  const timeVal=document.getElementById('target-time').value||'00:00';
+  const name=document.getElementById('event-name').value||'Your Event';
+  if(!dateVal)return;
+  targetDate=new Date(dateVal+'T'+timeVal);
+  document.getElementById('event-name-display').textContent=name;
+  document.getElementById('stats-card').style.display='block';
+  const created=new Date();
+  const totalDuration=targetDate-created;
+  tick(created,totalDuration);
+  countdownInterval=setInterval(()=>tick(created,totalDuration),1000);
+}
+
+function tick(created,totalDuration){
+  const diff=targetDate-new Date();
+  if(diff<=0){
+    clearInterval(countdownInterval);
+    document.getElementById('countdown-display').innerHTML=`<div class="done-banner"><h2>🎉 It\'s Time!</h2><p>${document.getElementById('event-name-display').textContent} has arrived!</p></div>`;
+    return;
+  }
+  const days=Math.floor(diff/86400000);
+  const hours=Math.floor((diff%86400000)/3600000);
+  const mins=Math.floor((diff%3600000)/60000);
+  const secs=Math.floor((diff%60000)/1000);
+  document.getElementById('cd-days').textContent=pad(days,3);
+  document.getElementById('cd-hours').textContent=pad(hours);
+  document.getElementById('cd-mins').textContent=pad(mins);
+  document.getElementById('cd-secs').textContent=pad(secs);
+  const pct=totalDuration>0?Math.max(0,Math.min(100,(1-diff/totalDuration)*100)):0;
+  document.getElementById('cd-progress').style.width=pct+'%';
+  // stats
+  document.getElementById('stat-hours').textContent=Math.floor(diff/3600000).toLocaleString();
+  document.getElementById('stat-mins').textContent=Math.floor(diff/60000).toLocaleString();
+  document.getElementById('stat-secs').textContent=Math.floor(diff/1000).toLocaleString();
+  document.getElementById('stat-weeks').textContent=(days/7).toFixed(1);
+  document.getElementById('stat-months').textContent=(days/30.44).toFixed(1);
+}
+
+function shareCountdown(){
+  const url=window.location.href;
+  if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>alert('Link copied!'));
+}
+
+// Quick events
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function getNext(month,day,label,icon){
+  const n=new Date();
+  let y=n.getFullYear();
+  const t=new Date(y,month-1,day);
+  if(t<=n)t.setFullYear(y+1);
+  return{label,icon,date:t};
+}
+const events=[
+  getNext(1,1,'New Year','🎆'),
+  getNext(12,25,'Christmas','🎄'),
+  getNext(10,31,'Halloween','🎃'),
+  getNext(11,11,'Veterans Day','🎖️'),
+  getNext(7,4,'Independence Day','🇺🇸'),
+  getNext(2,14,'Valentine\'s Day','💝'),
+];
+const qg=document.getElementById('quick-events');
+qg.innerHTML=events.map(e=>{
+  const diff=Math.ceil((e.date-new Date())/86400000);
+  return `<div class="quick-btn" onclick="setQuick('${e.label}','${e.date.toISOString().split('T')[0]}')">
+    <span class="quick-icon">${e.icon}</span>
+    <div class="quick-name">${e.label}</div>
+    <div class="quick-date">${diff} days away</div>
+  </div>`;
+}).join('');
+
+function setQuick(name,date){
+  document.getElementById('event-name').value=name;
+  document.getElementById('target-date').value=date;
+  document.getElementById('target-time').value='00:00';
+  startCountdown();
+}
+
+// Auto-start
+startCountdown();
+
+// Stopwatch
+let swRunning=false,swInterval=null,swElapsed=0,swStart=0,lapCount=0;
+function swToggle(){
+  if(swRunning){
+    clearInterval(swInterval);swRunning=false;
+    swElapsed+=Date.now()-swStart;
+    document.getElementById('sw-start-btn').textContent='Resume';
+    document.getElementById('sw-start-btn').className='sw-btn sw-start';
+  } else {
+    swStart=Date.now();swRunning=true;
+    document.getElementById('sw-start-btn').textContent='Stop';
+    document.getElementById('sw-start-btn').className='sw-btn sw-stop';
+    swInterval=setInterval(swTick,100);
+  }
+}
+function swTick(){
+  const elapsed=swElapsed+(swRunning?Date.now()-swStart:0);
+  const h=Math.floor(elapsed/3600000);
+  const m=Math.floor((elapsed%3600000)/60000);
+  const s=Math.floor((elapsed%60000)/1000);
+  const t=Math.floor((elapsed%1000)/100);
+  document.getElementById('sw-display').textContent=`${pad(h)}:${pad(m)}:${pad(s)}.${t}`;
+}
+function swReset(){
+  clearInterval(swInterval);swRunning=false;swElapsed=0;lapCount=0;
+  document.getElementById('sw-display').textContent='00:00:00.0';
+  document.getElementById('sw-start-btn').textContent='Start';
+  document.getElementById('sw-start-btn').className='sw-btn sw-start';
+  document.getElementById('lap-list').innerHTML='';
+}
+function swLap(){
+  if(!swRunning&&!swElapsed)return;
+  lapCount++;
+  const elapsed=swElapsed+(swRunning?Date.now()-swStart:0);
+  const h=Math.floor(elapsed/3600000),m=Math.floor((elapsed%3600000)/60000),s=Math.floor((elapsed%60000)/1000),t=Math.floor((elapsed%1000)/100);
+  const time=`${pad(h)}:${pad(m)}:${pad(s)}.${t}`;
+  document.getElementById('lap-list').innerHTML=`<div class="lap"><span>Lap ${lapCount}</span><span>${time}</span></div>`+document.getElementById('lap-list').innerHTML;
+}
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js');</script>
+</body></html>
