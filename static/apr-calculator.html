@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+  <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+  <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>APR Calculator – True Annual Percentage Rate | SmartCalcly</title>
+  <meta name="description" content="Calculate the true APR of any loan including fees and points. Compare loan offers using APR to find the real cost of borrowing."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#ECFDF5;--amber:#D97706;--amber-light:#FFFBEB;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--text-muted:#64748B;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+    body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+    header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+    .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}
+    .logo span{color:#60A5FA;}
+    nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}
+    nav a:hover{color:var(--white);}
+    .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);color:var(--white);padding:52px 24px 40px;text-align:center;}
+    .hero-eyebrow{display:inline-block;background:rgba(96,165,250,0.15);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+    .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin-bottom:14px;}
+    .hero h1 em{font-style:normal;color:#60A5FA;}
+    .hero p{color:#94A3B8;font-size:16px;max-width:520px;margin:0 auto;}
+    .container{max-width:1000px;margin:0 auto;padding:0 20px;}
+    .calc-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:32px 0 24px;}
+    @media(max-width:768px){.calc-wrapper{grid-template-columns:1fr;}}
+    .card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:28px;}
+    .card-title{font-size:15px;font-weight:600;margin-bottom:22px;}
+    .field{margin-bottom:18px;}
+    .field label{display:block;font-size:13px;font-weight:500;color:var(--slate);margin-bottom:8px;}
+    .field .hint{font-size:11px;color:var(--text-muted);margin-top:4px;}
+    .input-wrap{position:relative;}
+    .input-prefix{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--slate);}
+    .input-suffix{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--slate);}
+    input[type="number"],select{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:11px 36px 11px 28px;font-size:15px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;transition:border-color .15s;-moz-appearance:textfield;}
+    input[type="number"]::-webkit-inner-spin-button{-webkit-appearance:none;}
+    input[type="number"]:focus,select:focus{border-color:var(--blue);}
+    select{padding-left:12px;}
+    .fees-section{border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:16px;margin-bottom:18px;}
+    .fees-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--slate);margin-bottom:12px;}
+    .fee-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+    .fee-label{font-size:13px;color:var(--slate);flex:1;}
+    .fee-input{position:relative;width:120px;flex-shrink:0;}
+    .fee-prefix{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--slate);}
+    .fee-input input{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:7px 8px 7px 20px;font-size:13px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;-moz-appearance:textfield;}
+    .fee-input input::-webkit-inner-spin-button{-webkit-appearance:none;}
+    .fee-input input:focus{border-color:var(--blue);}
+    .result-panel{background:var(--navy);border-radius:var(--radius-sm);padding:24px;margin-bottom:20px;}
+    .result-hero{text-align:center;padding:8px 0 20px;margin-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.1);}
+    .res-label{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:#94A3B8;margin-bottom:4px;}
+    .res-big{font-family:'DM Serif Display',serif;font-size:48px;color:#FCD34D;line-height:1;}
+    .res-sub{font-size:13px;color:#94A3B8;margin-top:6px;}
+    .result-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.07);}
+    .result-row:last-child{border-bottom:none;}
+    .r-label{font-size:13px;color:#94A3B8;}
+    .r-val{font-size:14px;font-weight:600;color:var(--white);}
+    .diff-badge{display:inline-block;background:rgba(220,38,38,0.2);color:#FCA5A5;font-size:12px;font-weight:600;padding:2px 8px;border-radius:20px;margin-left:6px;}
+    .compare-table{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin:24px 0;}
+    thead{background:var(--navy);color:var(--white);}
+    th{padding:11px 14px;text-align:left;font-size:12px;font-weight:500;}
+    td{padding:10px 14px;border-bottom:1px solid var(--border);font-size:13px;}
+    tr:last-child td{border-bottom:none;}
+    .best-rate{background:var(--green-light);}
+    .best-rate td{font-weight:600;}
+    .section-title{font-family:'DM Serif Display',serif;font-size:24px;color:var(--text);margin-bottom:6px;}
+    .section-sub{font-size:14px;color:var(--text-muted);margin-bottom:20px;}
+    .info-box{background:var(--amber-light);border:1px solid #FDE68A;border-radius:var(--radius-sm);padding:16px 20px;font-size:13px;color:#92400E;margin-bottom:24px;line-height:1.6;}
+    .faq-section{padding:32px 0;}
+    .faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;}
+    .faq-q{width:100%;text-align:left;background:none;border:none;padding:16px 20px;font-size:14px;font-weight:500;font-family:'Inter',sans-serif;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;}
+    .faq-q svg{width:16px;height:16px;flex-shrink:0;transition:transform .2s;color:var(--slate);}
+    .faq-q.open svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 20px 16px;font-size:14px;color:var(--text-muted);line-height:1.7;}
+    .faq-a.open{display:block;}
+    .aff-section{background:linear-gradient(135deg,#EFF4FF 0%,#F0FDF4 100%);border:1px solid #DBEAFE;border-radius:var(--radius);padding:32px 28px;margin-bottom:40px;}
+    .aff-section h2{font-family:'DM Serif Display',serif;font-size:22px;color:var(--navy);margin-bottom:6px;}
+    .aff-section>p{font-size:14px;color:var(--slate);margin-bottom:22px;}
+    .aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:16px;}
+    .aff-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:18px;display:flex;flex-direction:column;gap:8px;transition:box-shadow .15s,transform .15s;}
+    .aff-card:hover{box-shadow:0 4px 16px rgba(37,99,235,0.12);transform:translateY(-2px);}
+    .aff-name{font-size:15px;font-weight:600;}
+    .aff-tag{display:inline-block;font-size:11px;font-weight:500;background:var(--blue-light);color:var(--blue);padding:2px 8px;border-radius:20px;}
+    .aff-desc{font-size:13px;color:var(--slate);flex:1;line-height:1.55;}
+    .aff-cta{display:block;text-align:center;background:var(--blue);color:var(--white);text-decoration:none;font-size:13px;font-weight:600;padding:9px 14px;border-radius:var(--radius-sm);}
+    .aff-cta:hover{background:#1D4ED8;}
+    .aff-cta.green{background:var(--green);}
+    .aff-disclosure{font-size:11px;color:#94A3B8;text-align:center;margin-top:4px;}
+    footer{background:var(--navy);color:#64748B;padding:32px 24px;text-align:center;font-size:13px;}
+    footer a{color:#94A3B8;text-decoration:none;margin:0 12px;}
+    footer .disclaimer{font-size:11px;color:#475569;margin-top:12px;}
+  </style>
+</head>
+<body>
+<header>
+  <a href="/index.html" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/index.html">All Tools</a><a href="/loan-calculator.html">Loan</a><a href="/mortgage-calculator.html">Mortgage</a></nav>
+</header>
+<div class="hero">
+  <div class="hero-eyebrow">Loan Calculator</div>
+  <h1>APR <em>Calculator</em></h1>
+  <p>Calculate the true Annual Percentage Rate of any loan including all fees, points, and costs. Always compare loans by APR, not interest rate.</p>
+</div>
+<div class="container">
+  <div class="info-box">⚠️ <strong>Interest rate ≠ APR.</strong> A loan with 6.5% interest rate and $3,000 in fees can have a 7.2% APR. Lenders are required by law (TILA) to disclose APR. Always compare APR — not just interest rates — when shopping for loans.</div>
+  <div class="calc-wrapper">
+    <div class="card">
+      <div class="card-title">Loan Details</div>
+      <div class="field">
+        <label>Loan Amount</label>
+        <div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="loan" value="300000" min="0" oninput="calc()"/></div>
+      </div>
+      <div class="field">
+        <label>Nominal Interest Rate</label>
+        <div class="input-wrap"><input type="number" id="rate" value="6.5" min="0.1" max="30" step="0.01" oninput="calc()"/><span class="input-suffix">%</span></div>
+      </div>
+      <div class="field">
+        <label>Loan Term</label>
+        <select id="term" onchange="calc()" style="padding-left:12px;">
+          <option value="60">5 years (60 months)</option>
+          <option value="120">10 years (120 months)</option>
+          <option value="180">15 years (180 months)</option>
+          <option value="240">20 years (240 months)</option>
+          <option value="360" selected>30 years (360 months)</option>
+        </select>
+      </div>
+      <div class="fees-section">
+        <div class="fees-title">Loan Fees & Costs</div>
+        <div class="fee-row"><span class="fee-label">Origination Fee</span><div class="fee-input"><span class="fee-prefix">$</span><input type="number" value="1500" min="0" class="fee" oninput="calc()"/></div></div>
+        <div class="fee-row"><span class="fee-label">Discount Points</span><div class="fee-input"><span class="fee-prefix">$</span><input type="number" value="3000" min="0" class="fee" oninput="calc()"/></div></div>
+        <div class="fee-row"><span class="fee-label">Broker Fee</span><div class="fee-input"><span class="fee-prefix">$</span><input type="number" value="0" min="0" class="fee" oninput="calc()"/></div></div>
+        <div class="fee-row"><span class="fee-label">Application Fee</span><div class="fee-input"><span class="fee-prefix">$</span><input type="number" value="400" min="0" class="fee" oninput="calc()"/></div></div>
+        <div class="fee-row"><span class="fee-label">Underwriting Fee</span><div class="fee-input"><span class="fee-prefix">$</span><input type="number" value="600" min="0" class="fee" oninput="calc()"/></div></div>
+        <div class="fee-row"><span class="fee-label">Other Fees</span><div class="fee-input"><span class="fee-prefix">$</span><input type="number" value="0" min="0" class="fee" oninput="calc()"/></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="result-panel">
+        <div class="result-hero">
+          <div class="res-label">True APR</div>
+          <div class="res-big" id="res-apr">7.04%</div>
+          <div class="res-sub" id="res-sub">vs. 6.5% nominal rate</div>
+        </div>
+        <div class="result-row"><span class="r-label">Nominal Interest Rate</span><span class="r-val" id="r-rate">6.50%</span></div>
+        <div class="result-row"><span class="r-label">True APR</span><span class="r-val" style="color:#FCD34D;" id="r-apr">7.04%</span></div>
+        <div class="result-row"><span class="r-label">APR Premium</span><span class="r-val" style="color:#F87171;" id="r-diff">+0.54%</span></div>
+        <div class="result-row"><span class="r-label">Total Fees</span><span class="r-val" id="r-fees">$5,500</span></div>
+        <div class="result-row"><span class="r-label">Monthly Payment</span><span class="r-val" id="r-payment">$1,896</span></div>
+        <div class="result-row"><span class="r-label">Total Interest</span><span class="r-val" id="r-int">$382,633</span></div>
+        <div class="result-row"><span class="r-label">Total Cost of Loan</span><span class="r-val" id="r-total">$688,133</span></div>
+      </div>
+    </div>
+  </div>
+  <h2 class="section-title">Loan Comparison by APR</h2>
+  <p class="section-sub">Compare how fees affect the true cost of different loan offers on a $300,000 loan.</p>
+  <table class="compare-table">
+    <thead><tr><th>Scenario</th><th>Interest Rate</th><th>Fees</th><th>APR</th><th>Monthly Payment</th><th>Total Cost</th></tr></thead>
+    <tbody id="compare-body"></tbody>
+  </table>
+  <section class="faq-section">
+    <h2 class="section-title">APR FAQs</h2>
+    <p class="section-sub">Understanding the true cost of borrowing.</p>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is APR and how is it different from interest rate?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">The interest rate is the base cost of borrowing the principal — it doesn't include fees. APR (Annual Percentage Rate) includes the interest rate plus most fees (origination, points, broker fees) expressed as a yearly rate. APR gives you a more complete picture of the loan's true cost. A loan with a lower interest rate but high fees can be more expensive than a higher-rate loan with no fees.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">When is a lower rate worth paying points?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">One discount point = 1% of loan amount, typically reduces rate by 0.25%. To evaluate: calculate monthly savings from lower rate, then divide upfront cost by monthly savings to get your break-even in months. Example: $3,000 points saves $50/month → break-even in 60 months (5 years). If you'll keep the loan longer than 5 years, paying points makes sense. If you might refinance or move sooner, skip the points.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What fees are included in APR?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Typically included in APR: origination fees, discount points, broker fees, underwriting fees, application fees, mortgage insurance premiums (for FHA loans). NOT included: appraisal fees, title insurance, settlement/closing costs that are paid to third parties. This is why the "APR" disclosed by lenders may not match our calculator — lenders have some discretion in what they include. Always ask for a Loan Estimate (LE) document to compare apples-to-apples.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How do I compare loan offers correctly?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Step 1: Get at least 3 Loan Estimates (required from lenders within 3 business days of application). Step 2: Compare APR — not just interest rate. Step 3: Check closing costs on Page 2 of the Loan Estimate. Step 4: Consider your time horizon — low rate + high fees might be worth it for a 30-year loan but not a 5-year loan. Step 5: Look at cash to close vs. ongoing monthly payment tradeoff.</div></div>
+  </section>
+  <section class="aff-section">
+    <h2>Find the Lowest APR on Your Loan</h2>
+    <p>Compare real rates from top lenders in minutes — no impact to your credit score to check.</p>
+    <div class="aff-grid">
+      <div class="aff-card"><div class="aff-name">LendingTree</div><span class="aff-tag">Compare 5+ Offers</span><p class="aff-desc">Get up to 5 competing loan offers from top lenders. Compare APR side by side.</p><a class="aff-cta green" href="https://www.lendingtree.com/" target="_blank" rel="noopener sponsored">Compare Rates →</a></div>
+      <div class="aff-card"><div class="aff-name">Credible</div><span class="aff-tag">Mortgage + Personal</span><p class="aff-desc">Compare mortgage and personal loan rates from multiple lenders with one form. No SSN required to check.</p><a class="aff-cta" href="https://www.credible.com/" target="_blank" rel="noopener sponsored">Check Rates →</a></div>
+      <div class="aff-card"><div class="aff-name">Rocket Mortgage</div><span class="aff-tag">Fast Pre-Approval</span><p class="aff-desc">Get pre-approved in minutes. Transparent fees and competitive APR on mortgage loans.</p><a class="aff-cta" href="https://www.rocketmortgage.com/" target="_blank" rel="noopener sponsored">Get Pre-Approved →</a></div>
+      <div class="aff-card"><div class="aff-name">LightStream</div><span class="aff-tag">No-Fee Personal Loans</span><p class="aff-desc">Zero origination fees on personal loans — so your APR equals your interest rate. Rates from 6.99%.</p><a class="aff-cta" href="https://www.lightstream.com/" target="_blank" rel="noopener sponsored">Check Rate →</a></div>
+    </div>
+    <p class="aff-disclosure">Disclosure: Some links above are affiliate links. We may earn a commission at no extra cost to you.</p>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="/index.html">All Tools</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+  <p class="disclaimer">APR calculations are estimates. Actual APR may vary based on lender disclosures. Always review your official Loan Estimate document.</p>
+</footer>
+<script>
+function c(n){return n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});}
+function toggleFaq(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('open');}
+function calcAPR(principal,annualRate,months,fees){
+  const mr=annualRate/100/12;
+  const payment=mr===0?principal/months:principal*mr/(1-Math.pow(1+mr,-months));
+  const netProceeds=principal-fees;
+  if(netProceeds<=0)return{apr:annualRate,payment};
+  let lo=0,hi=1,mid;
+  for(let i=0;i<200;i++){
+    mid=(lo+hi)/2;
+    const m=mid/12;
+    const pv=m===0?payment*months:payment*(1-Math.pow(1+m,-months))/m;
+    if(pv>netProceeds)lo=mid;else hi=mid;
+  }
+  return{apr:mid*100,payment};
+}
+function calc(){
+  const loan=parseFloat(document.getElementById('loan').value)||0;
+  const rate=parseFloat(document.getElementById('rate').value)||0;
+  const months=parseInt(document.getElementById('term').value)||360;
+  let fees=0;document.querySelectorAll('.fee').forEach(f=>fees+=parseFloat(f.value)||0);
+  const {apr,payment}=calcAPR(loan,rate,months,fees);
+  const totalPaid=payment*months;
+  const totalInt=totalPaid-loan;
+  document.getElementById('res-apr').textContent=apr.toFixed(2)+'%';
+  document.getElementById('res-sub').textContent='vs. '+rate+'% nominal rate';
+  document.getElementById('r-rate').textContent=rate.toFixed(2)+'%';
+  document.getElementById('r-apr').textContent=apr.toFixed(2)+'%';
+  document.getElementById('r-diff').textContent='+'+(apr-rate).toFixed(2)+'%';
+  document.getElementById('r-fees').textContent=c(fees);
+  document.getElementById('r-payment').textContent=c(payment);
+  document.getElementById('r-int').textContent=c(totalInt);
+  document.getElementById('r-total').textContent=c(totalPaid+fees);
+  const scenarios=[
+    {name:'No-fee loan',rate:rate+0.25,fees:0},
+    {name:'Your loan',rate:rate,fees:fees,current:true},
+    {name:'Low rate + points',rate:rate-0.25,fees:fees+loan*0.01},
+    {name:'Low rate + high fees',rate:rate-0.5,fees:fees+loan*0.02}
+  ];
+  let minAPR=Infinity,minIdx=0;
+  const rows=scenarios.map((s,i)=>{
+    const r=calcAPR(loan,s.rate,months,s.fees);
+    if(r.apr<minAPR){minAPR=r.apr;minIdx=i;}
+    return{...s,...r,totalCost:r.payment*months+s.fees};
+  });
+  document.getElementById('compare-body').innerHTML=rows.map((r,i)=>`
+    <tr class="${i===minIdx?'best-rate':''}">
+      <td>${r.name}${i===minIdx?' ✓ Best APR':''}</td>
+      <td>${r.rate.toFixed(2)}%</td>
+      <td>${c(r.fees)}</td>
+      <td><strong>${r.apr.toFixed(2)}%</strong></td>
+      <td>${c(r.payment)}/mo</td>
+      <td>${c(r.totalCost)}</td>
+    </tr>`).join('');
+}
+calc();
+</script>
+</body>
+</html>

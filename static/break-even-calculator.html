@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+  <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+  <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Break-Even Calculator – Find Your Break-Even Point | SmartCalcly</title>
+  <meta name="description" content="Calculate your business break-even point in units and revenue. See profit/loss at any sales volume with an interactive chart."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#ECFDF5;--red:#DC2626;--red-light:#FEF2F2;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--text-muted:#64748B;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+    body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+    header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+    .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}
+    .logo span{color:#60A5FA;}
+    nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}
+    nav a:hover{color:var(--white);}
+    .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);color:var(--white);padding:52px 24px 40px;text-align:center;}
+    .hero-eyebrow{display:inline-block;background:rgba(96,165,250,0.15);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+    .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin-bottom:14px;}
+    .hero h1 em{font-style:normal;color:#60A5FA;}
+    .hero p{color:#94A3B8;font-size:16px;max-width:520px;margin:0 auto;}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px;}
+    .calc-section{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:28px;margin:32px 0 24px;}
+    .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+    @media(max-width:768px){.calc-grid{grid-template-columns:1fr;}}
+    .field{margin-bottom:18px;}
+    .field label{display:block;font-size:13px;font-weight:500;color:var(--slate);margin-bottom:8px;}
+    .input-wrap{position:relative;}
+    .input-prefix{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:14px;font-weight:500;color:var(--slate);}
+    .input-suffix{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:14px;font-weight:500;color:var(--slate);}
+    input[type="number"]{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:11px 36px 11px 28px;font-size:15px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;transition:border-color .15s;-moz-appearance:textfield;}
+    input[type="number"]::-webkit-inner-spin-button{-webkit-appearance:none;}
+    input[type="number"]:focus{border-color:var(--blue);}
+    .divider{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--slate);margin:20px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+    .result-panel{background:var(--navy);border-radius:var(--radius-sm);padding:24px;}
+    .result-hero{text-align:center;padding:8px 0 20px;margin-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.1);}
+    .res-label{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:#94A3B8;margin-bottom:4px;}
+    .res-big{font-family:'DM Serif Display',serif;font-size:44px;color:var(--white);line-height:1;}
+    .res-sub{font-size:13px;color:#94A3B8;margin-top:6px;}
+    .result-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.07);}
+    .result-row:last-child{border-bottom:none;}
+    .r-label{font-size:13px;color:#94A3B8;}
+    .r-val{font-size:15px;font-weight:600;color:var(--white);}
+    .profit-field{margin-top:20px;background:rgba(255,255,255,0.04);border-radius:var(--radius-sm);padding:14px 16px;}
+    .profit-label{font-size:12px;color:#94A3B8;margin-bottom:6px;}
+    .profit-input{display:flex;align-items:center;gap:10px;}
+    .profit-input input{flex:1;background:rgba(255,255,255,0.07);border:1.5px solid rgba(255,255,255,0.1);border-radius:var(--radius-sm);padding:8px 12px;font-size:14px;color:var(--white);font-family:'Inter',sans-serif;outline:none;-moz-appearance:textfield;}
+    .profit-input input::-webkit-inner-spin-button{-webkit-appearance:none;}
+    .profit-result{font-size:14px;font-weight:600;color:#4ADE80;}
+    .chart-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:24px;}
+    .section-title{font-family:'DM Serif Display',serif;font-size:24px;color:var(--text);margin-bottom:6px;}
+    .section-sub{font-size:14px;color:var(--text-muted);margin-bottom:20px;}
+    .formula-box{background:var(--blue-light);border:1px solid #BFDBFE;border-radius:var(--radius-sm);padding:20px 24px;margin-bottom:24px;}
+    .formula-box h3{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:12px;}
+    .formula{font-family:'DM Serif Display',serif;font-size:18px;color:var(--navy);text-align:center;padding:12px;background:var(--white);border-radius:var(--radius-sm);border:1px solid #BFDBFE;}
+    .faq-section{padding:32px 0;}
+    .faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;}
+    .faq-q{width:100%;text-align:left;background:none;border:none;padding:16px 20px;font-size:14px;font-weight:500;font-family:'Inter',sans-serif;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;}
+    .faq-q svg{width:16px;height:16px;flex-shrink:0;transition:transform .2s;color:var(--slate);}
+    .faq-q.open svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 20px 16px;font-size:14px;color:var(--text-muted);line-height:1.7;}
+    .faq-a.open{display:block;}
+    .aff-section{background:linear-gradient(135deg,#EFF4FF 0%,#F0FDF4 100%);border:1px solid #DBEAFE;border-radius:var(--radius);padding:32px 28px;margin-bottom:40px;}
+    .aff-section h2{font-family:'DM Serif Display',serif;font-size:22px;color:var(--navy);margin-bottom:6px;}
+    .aff-section>p{font-size:14px;color:var(--slate);margin-bottom:22px;}
+    .aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:16px;}
+    .aff-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:18px;display:flex;flex-direction:column;gap:8px;transition:box-shadow .15s,transform .15s;}
+    .aff-card:hover{box-shadow:0 4px 16px rgba(37,99,235,0.12);transform:translateY(-2px);}
+    .aff-name{font-size:15px;font-weight:600;}
+    .aff-tag{display:inline-block;font-size:11px;font-weight:500;background:var(--blue-light);color:var(--blue);padding:2px 8px;border-radius:20px;}
+    .aff-desc{font-size:13px;color:var(--slate);flex:1;line-height:1.55;}
+    .aff-cta{display:block;text-align:center;background:var(--blue);color:var(--white);text-decoration:none;font-size:13px;font-weight:600;padding:9px 14px;border-radius:var(--radius-sm);}
+    .aff-cta:hover{background:#1D4ED8;}
+    .aff-disclosure{font-size:11px;color:#94A3B8;text-align:center;margin-top:4px;}
+    footer{background:var(--navy);color:#64748B;padding:32px 24px;text-align:center;font-size:13px;}
+    footer a{color:#94A3B8;text-decoration:none;margin:0 12px;}
+    footer .disclaimer{font-size:11px;color:#475569;margin-top:12px;}
+  </style>
+</head>
+<body>
+<header>
+  <a href="/index.html" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/index.html">All Tools</a><a href="/roi-calculator.html">ROI</a><a href="/markup-margin-calculator.html">Margin</a></nav>
+</header>
+<div class="hero">
+  <div class="hero-eyebrow">Business Calculator</div>
+  <h1>Break-Even <em>Calculator</em></h1>
+  <p>Find the exact sales volume where your business covers all costs — and see profit at any volume with an interactive chart.</p>
+</div>
+<div class="container">
+  <div class="calc-section">
+    <div class="calc-grid">
+      <div>
+        <div class="divider">Fixed Costs (monthly or per period)</div>
+        <div class="field"><label>Rent / Office</label><div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="fc-rent" value="2000" min="0" oninput="calc()"/></div></div>
+        <div class="field"><label>Salaries / Payroll</label><div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="fc-salary" value="5000" min="0" oninput="calc()"/></div></div>
+        <div class="field"><label>Marketing / Advertising</label><div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="fc-mktg" value="1000" min="0" oninput="calc()"/></div></div>
+        <div class="field"><label>Other Fixed Costs</label><div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="fc-other" value="500" min="0" oninput="calc()"/></div></div>
+        <div class="divider">Per-Unit Economics</div>
+        <div class="field"><label>Selling Price per Unit</label><div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="price" value="50" min="0.01" step="0.01" oninput="calc()"/></div></div>
+        <div class="field"><label>Variable Cost per Unit (materials, shipping)</label><div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="vc" value="20" min="0" step="0.01" oninput="calc()"/></div></div>
+      </div>
+      <div>
+        <div class="result-panel">
+          <div class="result-hero">
+            <div class="res-label">Break-Even Point</div>
+            <div class="res-big" id="res-units">283 units</div>
+            <div class="res-sub" id="res-rev">= $14,167 in revenue</div>
+          </div>
+          <div class="result-row"><span class="r-label">Total Fixed Costs</span><span class="r-val" id="res-fc">$8,500</span></div>
+          <div class="result-row"><span class="r-label">Contribution Margin</span><span class="r-val" id="res-cm">$30/unit</span></div>
+          <div class="result-row"><span class="r-label">Contribution Margin %</span><span class="r-val" id="res-cmpct">60%</span></div>
+          <div class="result-row"><span class="r-label">Break-Even Units</span><span class="r-val" id="res-bu">283</span></div>
+          <div class="result-row"><span class="r-label">Break-Even Revenue</span><span class="r-val" id="res-br">$14,167</span></div>
+          <div class="profit-field">
+            <div class="profit-label">Profit/Loss at custom sales volume:</div>
+            <div class="profit-input">
+              <input type="number" id="custom-units" value="400" min="0" placeholder="units sold" oninput="calcProfit()"/>
+              <span class="profit-result" id="profit-result">+$3,500</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="chart-wrap">
+    <h2 class="section-title">Revenue vs. Total Cost</h2>
+    <p class="section-sub">The break-even point is where the revenue line crosses total cost.</p>
+    <div style="position:relative;width:100%;height:300px;"><canvas id="beChart"></canvas></div>
+  </div>
+  <div class="formula-box">
+    <h3>Break-Even Formula</h3>
+    <div class="formula">Break-Even Units = Fixed Costs ÷ (Selling Price − Variable Cost per Unit)</div>
+  </div>
+  <section class="faq-section">
+    <h2 class="section-title">Break-Even Analysis FAQs</h2>
+    <p class="section-sub">Understanding break-even analysis for your business.</p>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the contribution margin?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Contribution margin is the revenue left over after paying variable costs — it "contributes" to covering fixed costs and then generates profit. Formula: Contribution Margin = Selling Price − Variable Cost per Unit. A 60% contribution margin means for every $1 in sales, $0.60 goes toward fixed costs and profit.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What are fixed vs. variable costs?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Fixed costs stay the same regardless of sales volume: rent, salaries, insurance, subscriptions. Variable costs change proportionally with production or sales: raw materials, packaging, shipping, sales commissions. Some costs are "semi-variable" (like utilities) — include the base portion as fixed and the variable portion per unit in variable costs.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How do I lower my break-even point?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Three levers: (1) Increase your selling price — even a 5% price increase dramatically reduces break-even units; (2) Reduce variable costs — negotiate better supplier deals, find cheaper materials, optimize processes; (3) Cut fixed costs — reduce overhead, renegotiate rent, use part-time staff. The most powerful lever is usually price since it directly expands the contribution margin.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the margin of safety?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Margin of safety = (Current Sales − Break-Even Sales) / Current Sales × 100%. It shows how much sales can decline before you hit a loss. A 20% margin of safety means sales can drop 20% before you start losing money. Higher is safer. Businesses with high fixed costs (airlines, factories) have thin margins of safety; service businesses often have wider ones.</div></div>
+  </section>
+  <section class="aff-section">
+    <h2>Run Your Business Smarter</h2>
+    <p>These platforms help entrepreneurs track costs, manage finances, and scale profitably.</p>
+    <div class="aff-grid">
+      <div class="aff-card"><div class="aff-name">QuickBooks</div><span class="aff-tag">Accounting</span><p class="aff-desc">Track revenue, expenses, and profitability automatically. 50% off first 3 months for new users.</p><a class="aff-cta" href="https://quickbooks.intuit.com/" target="_blank" rel="noopener sponsored">Try QuickBooks →</a></div>
+      <div class="aff-card"><div class="aff-name">Shopify</div><span class="aff-tag">E-commerce</span><p class="aff-desc">Launch and manage your online store. Built-in analytics track your break-even in real time.</p><a class="aff-cta" href="https://www.shopify.com/" target="_blank" rel="noopener sponsored">Start Free Trial →</a></div>
+      <div class="aff-card"><div class="aff-name">Gusto</div><span class="aff-tag">Payroll</span><p class="aff-desc">Automated payroll, benefits, and HR tools for small businesses. First month free.</p><a class="aff-cta" href="https://gusto.com/" target="_blank" rel="noopener sponsored">Get Started →</a></div>
+      <div class="aff-card"><div class="aff-name">Brex</div><span class="aff-tag">Business Card</span><p class="aff-desc">Corporate card with high limits, expense tracking, and rewards built for growing businesses.</p><a class="aff-cta" href="https://www.brex.com/" target="_blank" rel="noopener sponsored">Apply Free →</a></div>
+    </div>
+    <p class="aff-disclosure">Disclosure: Some links above are affiliate links. We may earn a commission at no extra cost to you.</p>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="/index.html">All Tools</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+  <p class="disclaimer">This calculator is for informational purposes only and does not constitute financial or business advice.</p>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+function c(n){return n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});}
+function toggleFaq(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('open');}
+let chart=null,lastFC=8500,lastPrice=50,lastVC=20;
+function calc(){
+  const fc=(parseFloat(document.getElementById('fc-rent').value)||0)+(parseFloat(document.getElementById('fc-salary').value)||0)+(parseFloat(document.getElementById('fc-mktg').value)||0)+(parseFloat(document.getElementById('fc-other').value)||0);
+  const price=parseFloat(document.getElementById('price').value)||0;
+  const vc=parseFloat(document.getElementById('vc').value)||0;
+  const cm=price-vc;
+  if(cm<=0||price<=0){document.getElementById('res-units').textContent='N/A — price must exceed variable cost';return;}
+  const beu=fc/cm;
+  const ber=beu*price;
+  const cmpct=cm/price*100;
+  document.getElementById('res-units').textContent=Math.ceil(beu).toLocaleString()+' units';
+  document.getElementById('res-rev').textContent='= '+c(ber)+' in revenue';
+  document.getElementById('res-fc').textContent=c(fc);
+  document.getElementById('res-cm').textContent=c(cm)+'/unit';
+  document.getElementById('res-cmpct').textContent=cmpct.toFixed(1)+'%';
+  document.getElementById('res-bu').textContent=Math.ceil(beu).toLocaleString();
+  document.getElementById('res-br').textContent=c(ber);
+  lastFC=fc;lastPrice=price;lastVC=vc;
+  calcProfit();
+  const maxUnits=Math.ceil(beu*2.5);
+  const labels=[],revenueData=[],totalCostData=[];
+  const step=Math.max(1,Math.ceil(maxUnits/20));
+  for(let u=0;u<=maxUnits;u+=step){
+    labels.push(u.toLocaleString());
+    revenueData.push(Math.round(u*price));
+    totalCostData.push(Math.round(fc+u*vc));
+  }
+  if(chart)chart.destroy();
+  chart=new Chart(document.getElementById('beChart'),{
+    type:'line',
+    data:{labels,datasets:[
+      {label:'Revenue',data:revenueData,borderColor:'#059669',backgroundColor:'rgba(5,150,105,0.06)',fill:false,tension:.2,pointRadius:0,borderWidth:2.5},
+      {label:'Total Cost',data:totalCostData,borderColor:'#DC2626',backgroundColor:'rgba(220,38,38,0.06)',fill:false,tension:.2,pointRadius:0,borderWidth:2.5,borderDash:[6,3]}
+    ]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:true},tooltip:{callbacks:{label:ctx=>ctx.dataset.label+': $'+ctx.parsed.y.toLocaleString()}}},scales:{y:{ticks:{callback:v=>'$'+Math.round(v/1000)+'K'},grid:{color:'rgba(0,0,0,0.04)'}},x:{title:{display:true,text:'Units Sold',font:{size:12}},grid:{display:false},ticks:{maxTicksLimit:10}}}}
+  });
+}
+function calcProfit(){
+  const units=parseFloat(document.getElementById('custom-units').value)||0;
+  const profit=units*lastPrice-units*lastVC-lastFC;
+  const el=document.getElementById('profit-result');
+  el.textContent=(profit>=0?'+':'')+c(profit);
+  el.style.color=profit>=0?'#4ADE80':'#F87171';
+}
+calc();
+</script>
+</body>
+</html>

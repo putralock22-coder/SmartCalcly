@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+  <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+  <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Inflation Calculator – US CPI 1913–2026 | SmartCalcly</title>
+  <meta name="description" content="Calculate the purchasing power of money over time using US CPI data. See how inflation erodes value from 1913 to 2026."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#ECFDF5;--amber:#D97706;--amber-light:#FFFBEB;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--text-muted:#64748B;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+    body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+    header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+    .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}
+    .logo span{color:#60A5FA;}
+    nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}
+    nav a:hover{color:var(--white);}
+    .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);color:var(--white);padding:52px 24px 40px;text-align:center;}
+    .hero-eyebrow{display:inline-block;background:rgba(96,165,250,0.15);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+    .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin-bottom:14px;}
+    .hero h1 em{font-style:normal;color:#60A5FA;}
+    .hero p{color:#94A3B8;font-size:16px;max-width:520px;margin:0 auto;}
+    .container{max-width:1000px;margin:0 auto;padding:0 20px;}
+    .calc-section{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:28px;margin:32px 0 24px;}
+    .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+    @media(max-width:680px){.calc-grid{grid-template-columns:1fr;}}
+    .field{margin-bottom:18px;}
+    .field label{display:block;font-size:13px;font-weight:500;color:var(--slate);margin-bottom:8px;}
+    .input-wrap{position:relative;}
+    .input-prefix{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:14px;font-weight:500;color:var(--slate);}
+    input[type="number"],select{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:11px 12px 11px 28px;font-size:15px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;transition:border-color .15s;-moz-appearance:textfield;}
+    input[type="number"]::-webkit-inner-spin-button{-webkit-appearance:none;}
+    input[type="number"]:focus,select:focus{border-color:var(--blue);}
+    select{padding-left:12px;}
+    .calc-btn{width:100%;background:var(--blue);color:var(--white);border:none;border-radius:var(--radius-sm);padding:14px;font-size:15px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;margin-top:4px;}
+    .calc-btn:hover{background:#1D4ED8;}
+    .result-panel{background:var(--navy);border-radius:var(--radius-sm);padding:24px;}
+    .result-hero{text-align:center;padding:12px 0 20px;margin-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.1);}
+    .res-label{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:#94A3B8;margin-bottom:4px;}
+    .res-big{font-family:'DM Serif Display',serif;font-size:44px;color:var(--white);line-height:1;}
+    .res-sub{font-size:13px;color:#94A3B8;margin-top:6px;}
+    .result-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.07);}
+    .result-row:last-child{border-bottom:none;}
+    .r-label{font-size:13px;color:#94A3B8;}
+    .r-val{font-size:15px;font-weight:600;color:var(--white);}
+    .chart-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:24px;}
+    .section-title{font-family:'DM Serif Display',serif;font-size:24px;color:var(--text);margin-bottom:6px;}
+    .section-sub{font-size:14px;color:var(--text-muted);margin-bottom:20px;}
+    .milestones{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:32px;}
+    .ms-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px;}
+    .ms-year{font-size:11px;font-weight:500;color:var(--slate);text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px;}
+    .ms-val{font-size:20px;font-weight:600;color:var(--text);}
+    .ms-note{font-size:12px;color:var(--text-muted);margin-top:2px;}
+    .faq-section{padding:32px 0;}
+    .faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;}
+    .faq-q{width:100%;text-align:left;background:none;border:none;padding:16px 20px;font-size:14px;font-weight:500;font-family:'Inter',sans-serif;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;}
+    .faq-q svg{width:16px;height:16px;flex-shrink:0;transition:transform .2s;color:var(--slate);}
+    .faq-q.open svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 20px 16px;font-size:14px;color:var(--text-muted);line-height:1.7;}
+    .faq-a.open{display:block;}
+    .aff-section{background:linear-gradient(135deg,#EFF4FF 0%,#F0FDF4 100%);border:1px solid #DBEAFE;border-radius:var(--radius);padding:32px 28px;margin-bottom:40px;}
+    .aff-section h2{font-family:'DM Serif Display',serif;font-size:22px;color:var(--navy);margin-bottom:6px;}
+    .aff-section>p{font-size:14px;color:var(--slate);margin-bottom:22px;}
+    .aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:16px;}
+    .aff-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:18px;display:flex;flex-direction:column;gap:8px;transition:box-shadow .15s,transform .15s;}
+    .aff-card:hover{box-shadow:0 4px 16px rgba(37,99,235,0.12);transform:translateY(-2px);}
+    .aff-name{font-size:15px;font-weight:600;}
+    .aff-tag{display:inline-block;font-size:11px;font-weight:500;background:var(--blue-light);color:var(--blue);padding:2px 8px;border-radius:20px;}
+    .aff-desc{font-size:13px;color:var(--slate);flex:1;line-height:1.55;}
+    .aff-cta{display:block;text-align:center;background:var(--blue);color:var(--white);text-decoration:none;font-size:13px;font-weight:600;padding:9px 14px;border-radius:var(--radius-sm);}
+    .aff-cta:hover{background:#1D4ED8;}
+    .aff-cta.green{background:var(--green);}
+    .aff-disclosure{font-size:11px;color:#94A3B8;text-align:center;margin-top:4px;}
+    footer{background:var(--navy);color:#64748B;padding:32px 24px;text-align:center;font-size:13px;}
+    footer a{color:#94A3B8;text-decoration:none;margin:0 12px;}
+    footer .disclaimer{font-size:11px;color:#475569;margin-top:12px;}
+  </style>
+</head>
+<body>
+<header>
+  <a href="/index.html" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/index.html">All Tools</a><a href="/compound-interest-calculator.html">Compound Interest</a><a href="/roi-calculator.html">ROI</a></nav>
+</header>
+<div class="hero">
+  <div class="hero-eyebrow">Finance Calculator</div>
+  <h1>Inflation <em>Calculator</em></h1>
+  <p>Discover how inflation erodes purchasing power over time. Uses historical US CPI data from 1913 to 2026.</p>
+</div>
+<div class="container">
+  <div class="calc-section">
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <label>Amount</label>
+          <div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="amount" value="1000" min="1" step="1" oninput="calc()"/></div>
+        </div>
+        <div class="field">
+          <label>From Year</label>
+          <select id="from-year" onchange="calc()"></select>
+        </div>
+        <div class="field">
+          <label>To Year</label>
+          <select id="to-year" onchange="calc()"></select>
+        </div>
+        <div class="field">
+          <label>Custom Inflation Rate (overrides CPI data)</label>
+          <div class="input-wrap" style="position:relative;"><input type="number" id="custom-rate" value="" min="0" max="50" step="0.1" placeholder="e.g. 3.5" oninput="calc()" style="padding-left:12px;"/></div>
+        </div>
+      </div>
+      <div>
+        <div class="result-panel">
+          <div class="result-hero">
+            <div class="res-label">Equivalent Value</div>
+            <div class="res-big" id="res-equiv">$3,850</div>
+            <div class="res-sub" id="res-sub">in 2026 dollars</div>
+          </div>
+          <div class="result-row"><span class="r-label">Original Amount</span><span class="r-val" id="res-orig">$1,000</span></div>
+          <div class="result-row"><span class="r-label">Equivalent Today</span><span class="r-val" id="res-today">$3,850</span></div>
+          <div class="result-row"><span class="r-label">Cumulative Inflation</span><span class="r-val" style="color:#F87171;" id="res-cumul">285%</span></div>
+          <div class="result-row"><span class="r-label">Avg Annual Inflation</span><span class="r-val" id="res-avg">3.2%</span></div>
+          <div class="result-row"><span class="r-label">Purchasing Power Lost</span><span class="r-val" style="color:#F87171;" id="res-lost">74%</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="chart-wrap">
+    <h2 class="section-title">Purchasing Power Over Time</h2>
+    <p class="section-sub">How $1,000 in your selected year changes in value.</p>
+    <div style="position:relative;width:100%;height:280px;"><canvas id="inflChart"></canvas></div>
+  </div>
+  <h2 class="section-title">$100 in 1950 = ? Today</h2>
+  <p class="section-sub">Historical milestones showing cumulative US inflation.</p>
+  <div class="milestones">
+    <div class="ms-card"><div class="ms-year">1950 → 2026</div><div class="ms-val" id="ms1950">$1,340</div><div class="ms-note">76 years of inflation</div></div>
+    <div class="ms-card"><div class="ms-year">1970 → 2026</div><div class="ms-val" id="ms1970">$856</div><div class="ms-note">56 years of inflation</div></div>
+    <div class="ms-card"><div class="ms-year">1980 → 2026</div><div class="ms-val" id="ms1980">$422</div><div class="ms-note">46 years of inflation</div></div>
+    <div class="ms-card"><div class="ms-year">1990 → 2026</div><div class="ms-val" id="ms1990">$262</div><div class="ms-note">36 years of inflation</div></div>
+    <div class="ms-card"><div class="ms-year">2000 → 2026</div><div class="ms-val" id="ms2000">$183</div><div class="ms-note">26 years of inflation</div></div>
+    <div class="ms-card"><div class="ms-year">2010 → 2026</div><div class="ms-val" id="ms2010">$142</div><div class="ms-note">16 years of inflation</div></div>
+  </div>
+  <section class="faq-section">
+    <h2 class="section-title">Inflation FAQs</h2>
+    <p class="section-sub">Understanding how inflation affects your money.</p>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is CPI and how is it calculated?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">The Consumer Price Index (CPI) measures the average change in prices paid by urban consumers for a "basket" of goods and services including food, housing, clothing, transportation, and medical care. The Bureau of Labor Statistics (BLS) publishes CPI monthly. An increase in CPI from year to year indicates inflation — the rate at which prices are rising.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What has been the average US inflation rate historically?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">The long-term average US inflation rate from 1913 to 2026 is approximately 3.2% per year. By decade: 1970s averaged 7.2% (energy crisis), 1980s averaged 5.6%, 1990s–2000s averaged ~2.5%, and 2020s averaged about 4.5% due to post-pandemic supply chain disruptions. The Fed targets 2% annual inflation.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How can I protect my savings from inflation?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Common inflation hedges include: (1) Treasury Inflation-Protected Securities (TIPS) — government bonds that adjust with CPI; (2) I-Bonds — inflation-indexed US savings bonds; (3) Stock market investments — historically return ~7% real after inflation; (4) Real estate — property values and rents typically rise with inflation; (5) Commodities like gold. Cash savings lose purchasing power if the interest rate is below inflation.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the difference between inflation and deflation?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Inflation means prices rise and money buys less over time. Deflation is the opposite — prices fall, meaning your money buys more. While deflation sounds good for consumers, it's actually dangerous for the economy because it discourages spending (why buy today if it'll be cheaper tomorrow?) and can spiral into recessions. Central banks target mild positive inflation (~2%) as the "sweet spot."</div></div>
+  </section>
+  <section class="aff-section">
+    <h2>Beat Inflation — Where to Put Your Money</h2>
+    <p>Protect your purchasing power with these inflation-beating investment accounts.</p>
+    <div class="aff-grid">
+      <div class="aff-card"><div class="aff-name">I Bonds (TreasuryDirect)</div><span class="aff-tag">Inflation-Protected</span><p class="aff-desc">US government I-Bonds pay a rate tied to CPI. Currently one of the safest inflation hedges available.</p><a class="aff-cta" href="https://www.treasurydirect.gov/" target="_blank" rel="noopener">Buy I-Bonds →</a></div>
+      <div class="aff-card"><div class="aff-name">Betterment</div><span class="aff-tag">Inflation-Aware Portfolio</span><p class="aff-desc">Automated investing with TIPS and diversified assets designed to keep pace with inflation long-term.</p><a class="aff-cta" href="https://www.betterment.com/" target="_blank" rel="noopener sponsored">Invest Now →</a></div>
+      <div class="aff-card"><div class="aff-name">Marcus by Goldman Sachs</div><span class="aff-tag">High-Yield Savings</span><p class="aff-desc">Earn 4.5%+ APY on savings — one of the best rates available to help offset inflation impact.</p><a class="aff-cta green" href="https://www.marcus.com/" target="_blank" rel="noopener sponsored">Earn More →</a></div>
+      <div class="aff-card"><div class="aff-name">Fundrise</div><span class="aff-tag">Real Estate</span><p class="aff-desc">Invest in real estate portfolios starting at $10. Real assets historically outpace inflation.</p><a class="aff-cta" href="https://fundrise.com/" target="_blank" rel="noopener sponsored">Start Investing →</a></div>
+    </div>
+    <p class="aff-disclosure">Disclosure: Some links above are affiliate links. We may earn a commission at no extra cost to you.</p>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="/index.html">All Tools</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+  <p class="disclaimer">CPI data sourced from US Bureau of Labor Statistics. Results are estimates for informational purposes only.</p>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+// Annual CPI values (avg) — US BLS data
+const CPI={
+  1913:9.9,1914:10.0,1915:10.1,1916:10.9,1917:12.8,1918:15.0,1919:17.3,1920:20.0,1921:17.9,1922:16.8,
+  1923:17.1,1924:17.1,1925:17.5,1926:17.7,1927:17.4,1928:17.1,1929:17.1,1930:16.7,1931:15.2,1932:13.6,
+  1933:12.9,1934:13.4,1935:13.7,1936:13.9,1937:14.4,1938:14.1,1939:13.9,1940:14.0,1941:14.7,1942:16.3,
+  1943:17.3,1944:17.6,1945:18.0,1946:19.5,1947:22.3,1948:24.1,1949:23.8,1950:24.1,1951:26.0,1952:26.5,
+  1953:26.7,1954:26.9,1955:26.8,1956:27.2,1957:28.1,1958:28.9,1959:29.1,1960:29.6,1961:29.9,1962:30.2,
+  1963:30.6,1964:31.0,1965:31.5,1966:32.4,1967:33.4,1968:34.8,1969:36.7,1970:38.8,1971:40.5,1972:41.8,
+  1973:44.4,1974:49.3,1975:53.8,1976:56.9,1977:60.6,1978:65.2,1979:72.6,1980:82.4,1981:90.9,1982:96.5,
+  1983:99.6,1984:103.9,1985:107.6,1986:109.6,1987:113.6,1988:118.3,1989:124.0,1990:130.7,1991:136.2,1992:140.3,
+  1993:144.5,1994:148.2,1995:152.4,1996:156.9,1997:160.5,1998:163.0,1999:166.6,2000:172.2,2001:177.1,2002:179.9,
+  2003:184.0,2004:188.9,2005:195.3,2006:201.6,2007:207.3,2008:215.3,2009:214.5,2010:218.1,2011:224.9,2012:229.6,
+  2013:232.9,2014:236.7,2015:237.0,2016:240.0,2017:245.1,2018:251.1,2019:255.7,2020:258.8,2021:271.0,2022:296.8,
+  2023:304.7,2024:314.2,2025:320.1,2026:326.5
+};
+const years=Object.keys(CPI).map(Number);
+function c(n){return n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});}
+function toggleFaq(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('open');}
+// Populate year selectors
+const fyEl=document.getElementById('from-year'),tyEl=document.getElementById('to-year');
+years.forEach(y=>{
+  fyEl.add(new Option(y,y));
+  tyEl.add(new Option(y,y));
+});
+fyEl.value=2000;tyEl.value=2026;
+let chart=null;
+function adjustForInflation(amount,fromY,toY,customRate){
+  if(customRate){
+    const n=toY-fromY;
+    return amount*Math.pow(1+customRate/100,n);
+  }
+  if(!CPI[fromY]||!CPI[toY])return amount;
+  return amount*(CPI[toY]/CPI[fromY]);
+}
+function calc(){
+  const amount=parseFloat(document.getElementById('amount').value)||0;
+  const fromY=parseInt(document.getElementById('from-year').value);
+  const toY=parseInt(document.getElementById('to-year').value);
+  const cr=document.getElementById('custom-rate').value;
+  const customRate=cr?parseFloat(cr):null;
+  const equiv=adjustForInflation(amount,fromY,toY,customRate);
+  const cumul=(equiv/amount-1)*100;
+  const years2=toY-fromY;
+  const avg=years2>0?((Math.pow(equiv/amount,1/years2)-1)*100):0;
+  const lost=Math.max(0,(1-amount/equiv)*100);
+  document.getElementById('res-equiv').textContent=c(equiv);
+  document.getElementById('res-sub').textContent='in '+toY+' dollars';
+  document.getElementById('res-orig').textContent=c(amount)+' in '+fromY;
+  document.getElementById('res-today').textContent=c(equiv)+' in '+toY;
+  document.getElementById('res-cumul').textContent=(cumul>0?'+':'')+cumul.toFixed(1)+'%';
+  document.getElementById('res-avg').textContent=avg.toFixed(2)+'%/yr';
+  document.getElementById('res-lost').textContent=lost.toFixed(1)+'%';
+  const minY=Math.min(fromY,toY),maxY=Math.max(fromY,toY);
+  const labels=[],data=[];
+  for(let y=minY;y<=maxY;y+=Math.max(1,Math.floor((maxY-minY)/30))){
+    if(CPI[y]){labels.push(y);data.push(Math.round(adjustForInflation(amount,fromY,y,customRate)));}
+  }
+  if(chart)chart.destroy();
+  chart=new Chart(document.getElementById('inflChart'),{
+    type:'line',
+    data:{labels,datasets:[{label:'Value ('+toY+' $)',data,borderColor:'#D97706',backgroundColor:'rgba(217,119,6,0.08)',fill:true,tension:.4,pointRadius:0}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString()},grid:{color:'rgba(0,0,0,0.04)'}},x:{grid:{display:false}}}}
+  });
+  // Milestones
+  const mstones=[{id:'ms1950',y:1950},{id:'ms1970',y:1970},{id:'ms1980',y:1980},{id:'ms1990',y:1990},{id:'ms2000',y:2000},{id:'ms2010',y:2010}];
+  mstones.forEach(m=>{const v=adjustForInflation(100,m.y,2026,null);document.getElementById(m.id).textContent=c(v);});
+}
+calc();
+</script>
+</body>
+</html>

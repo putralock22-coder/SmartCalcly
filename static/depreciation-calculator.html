@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-62Z5YBMCPB');</script>
+  <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
+  <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Depreciation Calculator – Straight Line, Declining Balance & MACRS | SmartCalcly</title>
+  <meta name="description" content="Calculate asset depreciation using straight-line, declining balance, sum-of-years-digits, or MACRS methods. Get a full depreciation schedule."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{--navy:#0F2342;--navy-mid:#1A3A6B;--blue:#2563EB;--blue-light:#EFF4FF;--green:#059669;--green-light:#ECFDF5;--slate:#64748B;--slate-light:#F8FAFC;--border:#E2E8F0;--text:#0F172A;--text-muted:#64748B;--white:#FFFFFF;--radius:12px;--radius-sm:8px;}
+    body{font-family:'Inter',sans-serif;background:var(--slate-light);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+    header{background:var(--navy);color:var(--white);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
+    .logo{font-family:'DM Serif Display',serif;font-size:20px;color:var(--white);text-decoration:none;}
+    .logo span{color:#60A5FA;}
+    nav a{color:#94A3B8;text-decoration:none;font-size:13px;margin-left:20px;}
+    nav a:hover{color:var(--white);}
+    .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);color:var(--white);padding:52px 24px 40px;text-align:center;}
+    .hero-eyebrow{display:inline-block;background:rgba(96,165,250,0.15);color:#93C5FD;font-size:12px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:16px;}
+    .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin-bottom:14px;}
+    .hero h1 em{font-style:normal;color:#60A5FA;}
+    .hero p{color:#94A3B8;font-size:16px;max-width:520px;margin:0 auto;}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px;}
+    .calc-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:32px 0 24px;}
+    @media(max-width:768px){.calc-wrapper{grid-template-columns:1fr;}}
+    .card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:28px;}
+    .card-title{font-size:15px;font-weight:600;margin-bottom:22px;}
+    .field{margin-bottom:18px;}
+    .field label{display:block;font-size:13px;font-weight:500;color:var(--slate);margin-bottom:8px;}
+    .input-wrap{position:relative;}
+    .input-prefix{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--slate);}
+    .input-suffix{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--slate);}
+    input[type="number"]{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:11px 36px 11px 28px;font-size:15px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;transition:border-color .15s;-moz-appearance:textfield;}
+    input[type="number"]::-webkit-inner-spin-button{-webkit-appearance:none;}
+    input[type="number"]:focus{border-color:var(--blue);}
+    select{width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:11px 12px;font-size:15px;font-family:'Inter',sans-serif;color:var(--text);background:var(--white);outline:none;}
+    select:focus{border-color:var(--blue);}
+    .result-panel{background:var(--navy);border-radius:var(--radius-sm);padding:24px;margin-bottom:16px;}
+    .result-hero{text-align:center;padding:8px 0 20px;margin-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.1);}
+    .res-label{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:#94A3B8;margin-bottom:4px;}
+    .res-big{font-family:'DM Serif Display',serif;font-size:44px;color:var(--white);line-height:1;}
+    .res-sub{font-size:13px;color:#94A3B8;margin-top:6px;}
+    .result-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,0.07);}
+    .result-row:last-child{border-bottom:none;}
+    .r-label{font-size:13px;color:#94A3B8;}
+    .r-val{font-size:14px;font-weight:600;color:var(--white);}
+    .chart-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:24px;}
+    .section-title{font-family:'DM Serif Display',serif;font-size:24px;color:var(--text);margin-bottom:6px;}
+    .section-sub{font-size:14px;color:var(--text-muted);margin-bottom:20px;}
+    .schedule-wrap{overflow-x:auto;margin-bottom:32px;}
+    table{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);}
+    thead{background:var(--navy);color:var(--white);}
+    th{padding:10px 14px;text-align:right;font-size:12px;font-weight:500;}
+    th:first-child{text-align:left;}
+    td{padding:9px 14px;border-bottom:1px solid var(--border);text-align:right;}
+    td:first-child{text-align:left;font-weight:500;}
+    tr:last-child td{border-bottom:none;font-weight:600;background:#F8FAFC;}
+    .faq-section{padding:32px 0;}
+    .faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;}
+    .faq-q{width:100%;text-align:left;background:none;border:none;padding:16px 20px;font-size:14px;font-weight:500;font-family:'Inter',sans-serif;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;}
+    .faq-q svg{width:16px;height:16px;flex-shrink:0;transition:transform .2s;color:var(--slate);}
+    .faq-q.open svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 20px 16px;font-size:14px;color:var(--text-muted);line-height:1.7;}
+    .faq-a.open{display:block;}
+    .aff-section{background:linear-gradient(135deg,#EFF4FF 0%,#F0FDF4 100%);border:1px solid #DBEAFE;border-radius:var(--radius);padding:32px 28px;margin-bottom:40px;}
+    .aff-section h2{font-family:'DM Serif Display',serif;font-size:22px;color:var(--navy);margin-bottom:6px;}
+    .aff-section>p{font-size:14px;color:var(--slate);margin-bottom:22px;}
+    .aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:16px;}
+    .aff-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:18px;display:flex;flex-direction:column;gap:8px;transition:box-shadow .15s,transform .15s;}
+    .aff-card:hover{box-shadow:0 4px 16px rgba(37,99,235,0.12);transform:translateY(-2px);}
+    .aff-name{font-size:15px;font-weight:600;}
+    .aff-tag{display:inline-block;font-size:11px;font-weight:500;background:var(--blue-light);color:var(--blue);padding:2px 8px;border-radius:20px;}
+    .aff-desc{font-size:13px;color:var(--slate);flex:1;line-height:1.55;}
+    .aff-cta{display:block;text-align:center;background:var(--blue);color:var(--white);text-decoration:none;font-size:13px;font-weight:600;padding:9px 14px;border-radius:var(--radius-sm);}
+    .aff-cta:hover{background:#1D4ED8;}
+    .aff-disclosure{font-size:11px;color:#94A3B8;text-align:center;margin-top:4px;}
+    footer{background:var(--navy);color:#64748B;padding:32px 24px;text-align:center;font-size:13px;}
+    footer a{color:#94A3B8;text-decoration:none;margin:0 12px;}
+    footer .disclaimer{font-size:11px;color:#475569;margin-top:12px;}
+  </style>
+</head>
+<body>
+<header>
+  <a href="/index.html" class="logo">Smart<span>Calcly</span></a>
+  <nav><a href="/index.html">All Tools</a><a href="/roi-calculator.html">ROI</a><a href="/break-even-calculator.html">Break-Even</a></nav>
+</header>
+<div class="hero">
+  <div class="hero-eyebrow">Business & Tax Calculator</div>
+  <h1>Depreciation <em>Calculator</em></h1>
+  <p>Calculate asset depreciation using straight-line, declining balance, sum-of-years-digits, or MACRS. Full schedule included.</p>
+</div>
+<div class="container">
+  <div class="calc-wrapper">
+    <div class="card">
+      <div class="card-title">Asset Details</div>
+      <div class="field">
+        <label>Asset Cost (Purchase Price)</label>
+        <div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="cost" value="50000" min="0" oninput="calc()"/></div>
+      </div>
+      <div class="field">
+        <label>Salvage Value (Residual Value)</label>
+        <div class="input-wrap"><span class="input-prefix">$</span><input type="number" id="salvage" value="5000" min="0" oninput="calc()"/></div>
+      </div>
+      <div class="field">
+        <label>Useful Life</label>
+        <div class="input-wrap"><input type="number" id="life" value="5" min="1" max="40" oninput="calc()"/><span class="input-suffix">yrs</span></div>
+      </div>
+      <div class="field">
+        <label>Depreciation Method</label>
+        <select id="method" onchange="calc()">
+          <option value="sl">Straight-Line (SL)</option>
+          <option value="db2">Double Declining Balance (200% DB)</option>
+          <option value="db15">150% Declining Balance</option>
+          <option value="syd">Sum-of-Years-Digits (SYD)</option>
+          <option value="macrs5">MACRS 5-Year</option>
+          <option value="macrs7">MACRS 7-Year</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>First Year (for schedule)</label>
+        <div class="input-wrap"><input type="number" id="start-year" value="2024" min="2000" max="2050" style="padding-left:12px;" oninput="calc()"/></div>
+      </div>
+    </div>
+    <div>
+      <div class="result-panel">
+        <div class="result-hero">
+          <div class="res-label">Year 1 Depreciation</div>
+          <div class="res-big" id="res-y1">$9,000</div>
+          <div class="res-sub" id="res-method">Straight-Line method</div>
+        </div>
+        <div class="result-row"><span class="r-label">Asset Cost</span><span class="r-val" id="r-cost">$50,000</span></div>
+        <div class="result-row"><span class="r-label">Salvage Value</span><span class="r-val" id="r-salvage">$5,000</span></div>
+        <div class="result-row"><span class="r-label">Depreciable Base</span><span class="r-val" id="r-base">$45,000</span></div>
+        <div class="result-row"><span class="r-label">Useful Life</span><span class="r-val" id="r-life">5 years</span></div>
+        <div class="result-row"><span class="r-label">Annual Deduction (Yr 1)</span><span class="r-val" id="r-annual">$9,000</span></div>
+        <div class="result-row"><span class="r-label">Book Value After Yr 1</span><span class="r-val" id="r-bv1">$41,000</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="chart-wrap">
+    <h2 class="section-title">Book Value Over Time</h2>
+    <p class="section-sub">How the asset's book value declines each year.</p>
+    <div style="position:relative;width:100%;height:280px;"><canvas id="deprChart"></canvas></div>
+  </div>
+  <div class="schedule-wrap">
+    <h2 class="section-title">Depreciation Schedule</h2>
+    <p class="section-sub">Full year-by-year breakdown of depreciation expense, accumulated depreciation, and book value.</p>
+    <table>
+      <thead><tr><th>Year</th><th>Depreciation</th><th>Accum. Depr.</th><th>Book Value</th><th>% Deducted</th></tr></thead>
+      <tbody id="schedule-body"></tbody>
+    </table>
+  </div>
+  <section class="faq-section">
+    <h2 class="section-title">Depreciation FAQs</h2>
+    <p class="section-sub">Understanding depreciation for tax and accounting purposes.</p>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the best depreciation method?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">For tax purposes: MACRS (Modified Accelerated Cost Recovery System) is required by the IRS for most US business assets. It front-loads deductions. For financial reporting (GAAP): Straight-line is most common — it simplifies financial statements with equal annual charges. For assets that lose value fastest early (cars, computers): double declining balance matches economic reality better. Match the method to your purpose — tax vs. accounting.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is Section 179 expensing?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Section 179 allows businesses to deduct the full cost of qualifying equipment and property in the year it was purchased, instead of depreciating over multiple years. In 2026, the limit is up to $1,160,000 in equipment expensed in year 1. This is often combined with bonus depreciation (80% in 2026) to maximize first-year deductions. Consult a tax professional to optimize your depreciation strategy.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is MACRS depreciation?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">MACRS (Modified Accelerated Cost Recovery System) is the standard US tax depreciation method required by the IRS. It assigns assets to property classes (3, 5, 7, 10, 15, 20, 27.5, or 39 years) and applies accelerated depreciation rates. Common classes: 5-year (cars, computers, office equipment), 7-year (office furniture, most business equipment), 27.5-year (residential rental property), 39-year (commercial real estate).</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What's the difference between depreciation and amortization?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a">Both spread the cost of an asset over its useful life. Depreciation applies to tangible (physical) assets: buildings, equipment, vehicles, machinery. Amortization applies to intangible assets: patents, copyrights, goodwill, trademarks, franchise agreements. The accounting treatment is similar; the difference is simply the type of asset involved. Both create tax deductions that reduce taxable income.</div></div>
+  </section>
+  <section class="aff-section">
+    <h2>Manage Business Finances & Tax Deductions</h2>
+    <p>These tools help you track assets, depreciation, and maximize your business tax deductions.</p>
+    <div class="aff-grid">
+      <div class="aff-card"><div class="aff-name">QuickBooks</div><span class="aff-tag">Asset Tracking</span><p class="aff-desc">Automatically tracks fixed assets and depreciation schedules. Integrates with your tax filing.</p><a class="aff-cta" href="https://quickbooks.intuit.com/" target="_blank" rel="noopener sponsored">Try Free →</a></div>
+      <div class="aff-card"><div class="aff-name">TurboTax Business</div><span class="aff-tag">Business Taxes</span><p class="aff-desc">File business taxes with Section 179, MACRS, and depreciation all handled automatically.</p><a class="aff-cta" href="https://turbotax.intuit.com/small-business-taxes/" target="_blank" rel="noopener sponsored">File Now →</a></div>
+      <div class="aff-card"><div class="aff-name">H&R Block Business</div><span class="aff-tag">Tax Filing</span><p class="aff-desc">Expert guidance on depreciation deductions and asset expensing for small businesses.</p><a class="aff-cta" href="https://www.hrblock.com/business-taxes/" target="_blank" rel="noopener sponsored">Get Help →</a></div>
+      <div class="aff-card"><div class="aff-name">Bench</div><span class="aff-tag">Bookkeeping</span><p class="aff-desc">Online bookkeeping service that handles your books monthly, including asset depreciation tracking.</p><a class="aff-cta" href="https://bench.co/" target="_blank" rel="noopener sponsored">Try Free →</a></div>
+    </div>
+    <p class="aff-disclosure">Disclosure: Some links above are affiliate links. We may earn a commission at no extra cost to you.</p>
+  </section>
+</div>
+<footer>
+  <div class="logo" style="margin-bottom:12px;">Smart<span style="color:#60A5FA;">Calcly</span></div>
+  <div><a href="/index.html">All Tools</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+  <p class="disclaimer">For tax purposes, consult a qualified tax professional. MACRS rates shown are approximations; actual IRS tables may vary.</p>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+function c(n){return n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});}
+function pct(n){return n.toFixed(1)+'%';}
+function toggleFaq(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('open');}
+const MACRS5=[20,32,19.2,11.52,11.52,5.76];
+const MACRS7=[14.29,24.49,17.49,12.49,8.93,8.92,8.93,4.46];
+let chart=null;
+function getSchedule(cost,salvage,life,method){
+  const base=cost-salvage;
+  const rows=[];
+  if(method==='sl'){
+    const annual=base/life;
+    let accum=0;
+    for(let y=1;y<=life;y++){accum+=annual;rows.push({y,depr:annual,accum,bv:cost-accum});}
+  }else if(method==='db2'||method==='db15'){
+    const rate=(method==='db2'?2:1.5)/life;
+    let bv=cost,accum=0;
+    for(let y=1;y<=life;y++){
+      const slRate=bv>salvage?(bv-salvage)/(life-y+1):0;
+      const dbAmt=bv*rate;
+      const depr=Math.min(bv-salvage,Math.max(dbAmt,slRate));
+      accum+=depr;bv-=depr;
+      rows.push({y,depr,accum,bv:Math.max(bv,salvage)});
+      if(bv<=salvage)break;
+    }
+  }else if(method==='syd'){
+    const n=life*(life+1)/2;
+    let accum=0,bv=cost;
+    for(let y=1;y<=life;y++){const depr=base*(life-y+1)/n;accum+=depr;bv-=depr;rows.push({y,depr,accum,bv});}
+  }else if(method==='macrs5'||method==='macrs7'){
+    const rates=method==='macrs5'?MACRS5:MACRS7;
+    let accum=0,bv=cost;
+    rates.forEach((r,i)=>{const depr=cost*r/100;accum+=depr;bv-=depr;rows.push({y:i+1,depr,accum,bv:Math.max(0,bv)});});
+  }
+  return rows;
+}
+function calc(){
+  const cost=parseFloat(document.getElementById('cost').value)||0;
+  const salvage=parseFloat(document.getElementById('salvage').value)||0;
+  const life=parseInt(document.getElementById('life').value)||1;
+  const method=document.getElementById('method').value;
+  const startYear=parseInt(document.getElementById('start-year').value)||2024;
+  const methodNames={'sl':'Straight-Line','db2':'Double Declining Balance','db15':'150% Declining Balance','syd':'Sum-of-Years-Digits','macrs5':'MACRS 5-Year','macrs7':'MACRS 7-Year'};
+  const sched=getSchedule(cost,salvage,life,method);
+  const y1=sched[0];
+  document.getElementById('res-y1').textContent=c(y1?y1.depr:0);
+  document.getElementById('res-method').textContent=methodNames[method]+' method';
+  document.getElementById('r-cost').textContent=c(cost);
+  document.getElementById('r-salvage').textContent=c(salvage);
+  document.getElementById('r-base').textContent=c(cost-salvage);
+  document.getElementById('r-life').textContent=life+' years';
+  document.getElementById('r-annual').textContent=c(y1?y1.depr:0);
+  document.getElementById('r-bv1').textContent=c(y1?y1.bv:cost);
+  const labels=[String(startYear),...sched.map(r=>String(startYear+r.y))];
+  const bvData=[cost,...sched.map(r=>r.bv)];
+  if(chart)chart.destroy();
+  chart=new Chart(document.getElementById('deprChart'),{
+    type:'line',
+    data:{labels,datasets:[{label:'Book Value',data:bvData,borderColor:'#2563EB',backgroundColor:'rgba(37,99,235,0.08)',fill:true,tension:.3,pointRadius:4,borderWidth:2.5}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>'$'+Math.round(v/1000)+'K'},grid:{color:'rgba(0,0,0,0.04)'}},x:{grid:{display:false}}}}
+  });
+  const tbody=document.getElementById('schedule-body');
+  tbody.innerHTML=sched.map(r=>`<tr><td>${startYear+r.y-1}</td><td>${c(r.depr)}</td><td>${c(r.accum)}</td><td>${c(r.bv)}</td><td>${pct(r.accum/cost*100)}</td></tr>`).join('');
+  const totDepr=sched.reduce((s,r)=>s+r.depr,0);
+  tbody.innerHTML+=`<tr><td>Total</td><td>${c(totDepr)}</td><td>—</td><td>${c(Math.max(salvage,cost-totDepr))}</td><td>${pct(totDepr/cost*100)}</td></tr>`;
+}
+calc();
+</script>
+</body>
+</html>
