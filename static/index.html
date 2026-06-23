@@ -121,6 +121,20 @@
     .footer-bottom { border-top: 1px solid #1E293B; padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 12px; }
     .footer-bottom a { color: #475569; text-decoration: none; margin-left: 16px; }
     .hidden { display: none !important; }
+    /* Articles section */
+    .articles-section{background:var(--white);padding:64px 24px;}
+    .articles-inner{max-width:1140px;margin:0 auto;}
+    .articles-eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--blue);margin-bottom:8px;}
+    .articles-title{font-family:'DM Serif Display',serif;font-size:32px;color:var(--navy);margin-bottom:8px;}
+    .articles-sub{font-size:15px;color:var(--slate);margin-bottom:32px;}
+    .articles-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
+    .article-card{background:var(--slate-light);border:1px solid var(--border);border-radius:var(--radius);padding:24px;text-decoration:none;color:var(--text);transition:all .18s;display:flex;flex-direction:column;gap:10px;}
+    .article-card:hover{transform:translateY(-3px);box-shadow:0 8px 32px rgba(0,0,0,0.08);border-color:rgba(37,99,235,0.3);background:var(--white);}
+    .article-cat{font-size:12px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.5px;}
+    .article-card h3{font-size:16px;font-weight:600;color:var(--navy);line-height:1.4;margin:0;}
+    .article-card p{font-size:13px;color:var(--slate);line-height:1.6;margin:0;flex:1;}
+    .article-meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--slate);margin-top:4px;}
+    .article-link{color:var(--blue);font-weight:600;}
     /* Responsive */
     @media (max-width: 480px) { nav { display: none; } .hero-stat .num { font-size: 24px; } }
   </style>
@@ -508,6 +522,39 @@
     <div style="font-size:32px;margin-bottom:8px;">🔍</div>
     <div style="font-size:16px;font-weight:600;margin-bottom:4px;">No tools found</div>
     <div style="font-size:14px;">Try a different search term</div>
+  </div>
+</div>
+
+<!-- Articles -->
+<div class="articles-section">
+  <div class="articles-inner">
+    <div class="articles-header">
+      <div>
+        <div class="articles-eyebrow">Finance Guides</div>
+        <h2 class="articles-title">Free Personal Finance Articles</h2>
+        <p class="articles-sub">Practical guides with real numbers — no fluff, no paywall.</p>
+      </div>
+    </div>
+    <div class="articles-grid">
+      <a href="how-much-rent-can-i-afford.html" class="article-card">
+        <div class="article-cat">🏠 Renting</div>
+        <h3>How Much Rent Can I Afford? The 30% Rule Explained</h3>
+        <p>3 methods to calculate your rent budget: 30% rule, 50/30/20, and DTI. Real examples for every income level.</p>
+        <div class="article-meta"><span>6 min read</span><span class="article-link">Read Article →</span></div>
+      </a>
+      <a href="net-worth-by-age.html" class="article-card">
+        <div class="article-cat">💎 Net Worth</div>
+        <h3>Average Net Worth by Age in 2026: Are You on Track?</h3>
+        <p>Federal Reserve data on median net worth by age group, plus Fidelity benchmarks and how to close the gap.</p>
+        <div class="article-meta"><span>7 min read</span><span class="article-link">Read Article →</span></div>
+      </a>
+      <a href="how-much-should-i-have-in-savings.html" class="article-card">
+        <div class="article-cat">🎯 Savings</div>
+        <h3>How Much Should I Have in Savings? Benchmarks by Age</h3>
+        <p>Emergency fund rules, savings benchmarks from 25 to 60, the 4-bucket framework, and where to keep your cash.</p>
+        <div class="article-meta"><span>6 min read</span><span class="article-link">Read Article →</span></div>
+      </a>
+    </div>
   </div>
 </div>
 
