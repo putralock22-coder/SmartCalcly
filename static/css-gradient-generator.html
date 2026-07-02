@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,7 +6,7 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>CSS Gradient Generator – Free Online Tool | SmartCalcly</title>
+    <title>CSS Gradient Generator â€“ Free Online Tool | SmartCalcly</title>
     <meta name="description" content="Generate beautiful CSS gradients online. Linear, radial, and conic gradients with live preview. Copy CSS code instantly. Free gradient maker for web designers."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
@@ -87,8 +87,8 @@
             </div>
           </div>
           <div class="field" id="angle-field">
-            <label>Angle: <span id="angle-display">135°</span></label>
-            <input type="range" id="angle" min="0" max="360" value="135" oninput="document.getElementById('angle-display').textContent=this.value+'°';generate()"/>
+            <label>Angle: <span id="angle-display">135Â°</span></label>
+            <input type="range" id="angle" min="0" max="360" value="135" oninput="document.getElementById('angle-display').textContent=this.value+'Â°';generate()"/>
           </div>
           <div class="field" id="radial-shape-field" style="display:none;">
             <label>Shape</label>
@@ -113,16 +113,23 @@
           <div class="code-box" id="css-full" style="font-size:12px;"></div>
         </div>
         <div class="card">
-          <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">🎨 Preset Gradients — Click to apply</h3>
+          <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">ðŸŽ¨ Preset Gradients â€” Click to apply</h3>
           <div class="preset-grid" id="preset-grid"></div>
         </div>
       </div>
     </div>
   </div>
 </div>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 <footer><div style="max-width:1100px;margin:0 auto;">
-  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
-  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+  <p style="text-align:center;font-size:13px;">Â© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
+  <div class="footer-bottom">Â© 2025 SmartCalcly.com</div>
 </div></footer>
 <script>
 let gradType='linear';
@@ -144,7 +151,7 @@ function renderStops(){
       <input type="color" value="${s.color}" oninput="stops[${i}].color=this.value;generate()"/>
       <input type="number" value="${s.pos}" min="0" max="100" oninput="stops[${i}].pos=+this.value;generate()" title="Position %"/>
       <span style="font-size:12px;color:var(--slate);">%</span>
-      <button class="stop-del" onclick="removeStop(${i})" title="Remove">×</button>
+      <button class="stop-del" onclick="removeStop(${i})" title="Remove">Ã—</button>
     </div>`).join('');
 }
 
@@ -180,7 +187,7 @@ function copyCss(){
   const txt=document.getElementById('css-output').textContent;
   navigator.clipboard&&navigator.clipboard.writeText(txt);
   const btn=document.querySelector('.copy-btn');
-  btn.textContent='Copied! ✓';btn.style.background='#059669';
+  btn.textContent='Copied! âœ“';btn.style.background='#059669';
   setTimeout(()=>{btn.textContent='Copy CSS';btn.style.background='';},1500);
 }
 
@@ -211,7 +218,7 @@ function applyPreset(i){
   const p=PRESETS[i];
   stops=p.stops.map(s=>({...s}));
   if(p.angle!==undefined)document.getElementById('angle').value=p.angle;
-  document.getElementById('angle-display').textContent=(p.angle||135)+'°';
+  document.getElementById('angle-display').textContent=(p.angle||135)+'Â°';
   renderStops();generate();
 }
 

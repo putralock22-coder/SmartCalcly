@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -80,7 +80,7 @@
   <button class="tb-btn" onclick="insertLine('### ')">H3</button>
   <div class="tb-sep"></div>
   <span class="tb-label">Insert</span>
-  <button class="tb-btn" onclick="insertLine('- ')">• List</button>
+  <button class="tb-btn" onclick="insertLine('- ')">â€¢ List</button>
   <button class="tb-btn" onclick="insertLine('1. ')">1. List</button>
   <button class="tb-btn" onclick="insertLine('> ')">Quote</button>
   <button class="tb-btn" onclick="insertLine('---')">HR</button>
@@ -94,18 +94,18 @@
 <div class="editor-wrap">
   <div class="pane">
     <div class="pane-header">
-      <span>✏️ Markdown</span>
+      <span>âœï¸ Markdown</span>
       <div class="action-row">
         <button class="act-btn" onclick="copyMd()">Copy MD</button>
         <button class="act-btn" onclick="downloadMd()">Download .md</button>
       </div>
     </div>
-    <textarea id="md-input" placeholder="Type your Markdown here…" oninput="render()" spellcheck="false"></textarea>
+    <textarea id="md-input" placeholder="Type your Markdown hereâ€¦" oninput="render()" spellcheck="false"></textarea>
   </div>
   <div class="pane-divider"></div>
   <div class="pane">
     <div class="pane-header">
-      <span>👁️ Preview</span>
+      <span>ðŸ‘ï¸ Preview</span>
       <div class="action-row">
         <button class="act-btn" onclick="copyHtml()">Copy HTML</button>
         <button class="act-btn" onclick="downloadHtml()">Download .html</button>
@@ -151,7 +151,7 @@ console.log(greet('World'));
 
 ## Blockquote
 
-> "The best way to predict the future is to invent it." — Alan Kay
+> "The best way to predict the future is to invent it." â€” Alan Kay
 
 ## Links & Images
 
@@ -159,7 +159,7 @@ Visit [SmartCalcly](https://smartcalcly.com) for more free tools.
 
 ---
 
-*Happy writing!* 🎉
+*Happy writing!* ðŸŽ‰
 `;
 
 function mdToHtml(md){
@@ -259,7 +259,14 @@ function downloadMd(){
   a.download='document.md';a.click();
 }
 function downloadHtml(){
-  const html=`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Document</title><style>body{font-family:sans-serif;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.7;}pre{background:#1e293b;color:#e2e8f0;padding:16px;border-radius:8px;overflow-x:auto;}code{background:#f1f5f9;padding:2px 6px;border-radius:4px;}table{border-collapse:collapse;width:100%;}th,td{border:1px solid #e2e8f0;padding:8px 12px;}th{background:#f8fafc;}</style></head><body>${document.getElementById('preview').innerHTML}</body></html>`;
+  const html=`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Document</title><style>body{font-family:sans-serif;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.7;}pre{background:#1e293b;color:#e2e8f0;padding:16px;border-radius:8px;overflow-x:auto;}code{background:#f1f5f9;padding:2px 6px;border-radius:4px;}table{border-collapse:collapse;width:100%;}th,td{border:1px solid #e2e8f0;padding:8px 12px;}th{background:#f8fafc;}</style></head><body>${document.getElementById('preview').innerHTML}
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+</body></html>`;
   const a=document.createElement('a');
   a.href='data:text/html;charset=utf-8,'+encodeURIComponent(html);
   a.download='document.html';a.click();
@@ -268,4 +275,11 @@ function downloadHtml(){
 loadSample();
 </script>
 <script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js');</script>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 </body></html>

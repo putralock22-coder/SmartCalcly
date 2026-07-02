@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,7 +6,7 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>Random Generator – Numbers, Names, Colors, Lists | SmartCalcly</title>
+    <title>Random Generator â€“ Numbers, Names, Colors, Lists | SmartCalcly</title>
     <meta name="description" content="Free random generator for numbers, names, passwords, colors, dice, coins, and list pickers. All-in-one random tool with instant results."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
@@ -70,7 +70,7 @@
 <div class="hero">
   <div class="eyebrow">Random Generator</div>
   <h1>Generate <em>Random</em> Anything</h1>
-  <p>Numbers, names, colors, dice, coin flips, list pickers — all in one free random generator tool.</p>
+  <p>Numbers, names, colors, dice, coin flips, list pickers â€” all in one free random generator tool.</p>
 </div>
 <div class="container">
   <div class="section">
@@ -78,7 +78,7 @@
 
       <!-- Random Number -->
       <div class="card">
-        <div class="card-title">🎲 Random Number</div>
+        <div class="card-title">ðŸŽ² Random Number</div>
         <div class="two-col">
           <div class="field"><label>Min</label><input type="number" id="num-min" value="1"/></div>
           <div class="field"><label>Max</label><input type="number" id="num-max" value="100"/></div>
@@ -87,7 +87,7 @@
         <label class="check-label"><input type="checkbox" id="num-unique"/> No duplicates</label>
         <button class="btn" onclick="randNum()">Generate</button>
         <div class="result" id="num-result" onclick="randNum()">
-          <div class="result-big" id="num-out">—</div>
+          <div class="result-big" id="num-out">â€”</div>
           <div class="result-hint">Click to regenerate</div>
         </div>
         <div class="history" id="num-hist"></div>
@@ -95,7 +95,7 @@
 
       <!-- Dice Roller -->
       <div class="card">
-        <div class="card-title">🎰 Dice Roller</div>
+        <div class="card-title">ðŸŽ° Dice Roller</div>
         <div class="field"><label>Dice type</label>
           <select id="dice-type">
             <option value="4">D4 (4 sides)</option>
@@ -110,7 +110,7 @@
         <div class="field"><label>Number of dice</label><input type="number" id="dice-count" value="1" min="1" max="20"/></div>
         <button class="btn" onclick="rollDice()">Roll!</button>
         <div id="dice-display" style="text-align:center;">
-          <div class="dice-face" id="dice-face" onclick="rollDice()">🎲</div>
+          <div class="dice-face" id="dice-face" onclick="rollDice()">ðŸŽ²</div>
         </div>
         <div class="result" id="dice-result" style="margin-top:8px;display:none;">
           <div class="result-sm" id="dice-out"></div>
@@ -120,21 +120,21 @@
 
       <!-- Coin Flip -->
       <div class="card">
-        <div class="card-title">🪙 Coin Flip</div>
+        <div class="card-title">ðŸª™ Coin Flip</div>
         <div class="field"><label>Number of flips</label><input type="number" id="coin-count" value="1" min="1" max="100"/></div>
         <button class="btn" onclick="flipCoin()">Flip!</button>
         <div id="coin-display" style="text-align:center;margin-top:10px;">
-          <div class="coin coin-heads" id="coin-face" onclick="flipCoin()">🦅</div>
+          <div class="coin coin-heads" id="coin-face" onclick="flipCoin()">ðŸ¦…</div>
         </div>
         <div class="result" id="coin-result" style="margin-top:8px;">
-          <div class="result-big" id="coin-main">—</div>
+          <div class="result-big" id="coin-main">â€”</div>
           <div class="result-sm" id="coin-stats" style="font-size:12px;"></div>
         </div>
       </div>
 
       <!-- Random Color -->
       <div class="card">
-        <div class="card-title">🎨 Random Color</div>
+        <div class="card-title">ðŸŽ¨ Random Color</div>
         <label class="check-label"><input type="checkbox" id="col-pastel"/> Pastel only</label>
         <label class="check-label"><input type="checkbox" id="col-dark"/> Dark only</label>
         <div class="field" style="margin-top:8px;"><label>How many colors</label><input type="number" id="col-count" value="1" min="1" max="10"/></div>
@@ -147,7 +147,7 @@
 
       <!-- List Picker -->
       <div class="card">
-        <div class="card-title">📋 Random List Picker</div>
+        <div class="card-title">ðŸ“‹ Random List Picker</div>
         <div class="field"><label>Items (one per line)</label>
           <textarea id="list-input" placeholder="Alice&#10;Bob&#10;Charlie&#10;Diana&#10;Edward">Alice
 Bob
@@ -159,14 +159,14 @@ Edward</textarea>
         <label class="check-label"><input type="checkbox" id="list-unique" checked/> No duplicates</label>
         <button class="btn" onclick="pickList()">Pick!</button>
         <div class="result" id="list-result" onclick="pickList()">
-          <div class="result-big" id="list-out">—</div>
+          <div class="result-big" id="list-out">â€”</div>
           <div class="result-hint">Click to re-pick</div>
         </div>
       </div>
 
       <!-- Random Name -->
       <div class="card">
-        <div class="card-title">👤 Random Name Generator</div>
+        <div class="card-title">ðŸ‘¤ Random Name Generator</div>
         <div class="field"><label>Gender</label>
           <select id="name-gender"><option value="any">Any</option><option value="male">Male</option><option value="female">Female</option></select>
         </div>
@@ -182,14 +182,14 @@ Edward</textarea>
         <div class="field"><label>How many names</label><input type="number" id="name-count" value="5" min="1" max="20"/></div>
         <button class="btn" onclick="randName()">Generate Names</button>
         <div class="result" id="name-result" onclick="randName()">
-          <div class="result-sm" id="name-out">—</div>
+          <div class="result-sm" id="name-out">â€”</div>
           <div class="result-hint">Click to regenerate</div>
         </div>
       </div>
 
       <!-- UUID Generator -->
       <div class="card">
-        <div class="card-title">🔑 UUID / ID Generator</div>
+        <div class="card-title">ðŸ”‘ UUID / ID Generator</div>
         <div class="field"><label>Type</label>
           <select id="uuid-type">
             <option value="uuid">UUID v4</option>
@@ -202,14 +202,14 @@ Edward</textarea>
         <div class="field"><label>How many</label><input type="number" id="uuid-count" value="5" min="1" max="50"/></div>
         <button class="btn" onclick="genUUID()">Generate</button>
         <div class="result" id="uuid-result" onclick="genUUID()" style="text-align:left;">
-          <div class="result-sm" id="uuid-out" style="font-family:monospace;font-size:12px;line-height:2;">—</div>
+          <div class="result-sm" id="uuid-out" style="font-family:monospace;font-size:12px;line-height:2;">â€”</div>
           <div class="result-hint" style="text-align:center;">Click to copy all</div>
         </div>
       </div>
 
       <!-- Random Date -->
       <div class="card">
-        <div class="card-title">📅 Random Date</div>
+        <div class="card-title">ðŸ“… Random Date</div>
         <div class="two-col">
           <div class="field"><label>From year</label><input type="number" id="date-from" value="2000" min="1900" max="2100"/></div>
           <div class="field"><label>To year</label><input type="number" id="date-to" value="2025" min="1900" max="2100"/></div>
@@ -217,7 +217,7 @@ Edward</textarea>
         <div class="field"><label>How many dates</label><input type="number" id="date-count" value="5" min="1" max="50"/></div>
         <button class="btn" onclick="randDate()">Generate</button>
         <div class="result" id="date-result" onclick="randDate()">
-          <div class="result-sm" id="date-out">—</div>
+          <div class="result-sm" id="date-out">â€”</div>
           <div class="result-hint">Click to regenerate</div>
         </div>
       </div>
@@ -225,9 +225,16 @@ Edward</textarea>
     </div>
   </div>
 </div>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 <footer><div style="max-width:1100px;margin:0 auto;">
-  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> — All results generated locally in your browser</p>
-  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+  <p style="text-align:center;font-size:13px;">Â© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> â€” All results generated locally in your browser</p>
+  <div class="footer-bottom">Â© 2025 SmartCalcly.com</div>
 </div></footer>
 <script>
 // Random Number
@@ -259,8 +266,8 @@ function rollDice(){
   const total=rolls.reduce((a,b)=>a+b,0);
   const face=document.getElementById('dice-face');
   face.classList.remove('shake');void face.offsetWidth;face.classList.add('shake');
-  const icons={1:'⚀',2:'⚁',3:'⚂',4:'⚃',5:'⚄',6:'⚅'};
-  face.textContent=sides===6&&count===1?(icons[rolls[0]]||rolls[0]):count===1?rolls[0]:'🎲';
+  const icons={1:'âš€',2:'âš',3:'âš‚',4:'âšƒ',5:'âš„',6:'âš…'};
+  face.textContent=sides===6&&count===1?(icons[rolls[0]]||rolls[0]):count===1?rolls[0]:'ðŸŽ²';
   document.getElementById('dice-out').textContent=count>1?`Rolls: ${rolls.join(', ')}`:` `;
   document.getElementById('dice-total').textContent=count>1?`Total: ${total}`:rolls[0];
   document.getElementById('dice-result').style.display='block';
@@ -274,7 +281,7 @@ function flipCoin(){
   const last=results[results.length-1]==='H';
   const face=document.getElementById('coin-face');
   face.className='coin '+(last?'coin-heads':'coin-tails');
-  face.textContent=last?'🦅':'🦁';
+  face.textContent=last?'ðŸ¦…':'ðŸ¦';
   face.classList.remove('shake');void face.offsetWidth;face.classList.add('shake');
   document.getElementById('coin-main').textContent=count===1?(last?'HEADS':'TAILS'):`H:${h} T:${t}`;
   document.getElementById('coin-stats').textContent=count>1?results.join(' '):'';
@@ -315,7 +322,7 @@ function pickList(){
 }
 
 // Names
-const NAMES={english:{m:['James','Oliver','William','Henry','George','Arthur','Charlie','Harry','Jack','Thomas','Noah','Liam','Sebastian','Ethan','Mason','Logan','Lucas','Aiden','Jackson','Owen'],f:['Emma','Olivia','Ava','Sophia','Isabella','Charlotte','Mia','Amelia','Harper','Evelyn','Abigail','Emily','Ella','Madison','Scarlett','Victoria','Aria','Grace','Chloe','Penelope'],last:['Smith','Johnson','Williams','Brown','Jones','Garcia','Miller','Davis','Wilson','Moore','Taylor','Anderson','Thomas','Jackson','White','Harris','Martin','Thompson','Young','Lewis']},spanish:{m:['Santiago','Mateo','Diego','Sebastián','Alejandro','Nicolás','Samuel','Carlos','Miguel','José','Luis','Eduardo','Ricardo','Fernando','Pablo','Andrés','Jorge','Ramón','Víctor','Rafael'],f:['Valentina','Sofía','Isabella','Camila','Lucía','María','Paula','Daniela','Ana','Carmen','Elena','Laura','Sandra','Patricia','Rosa','Claudia','Fernanda','Gabriela','Pilar','Beatriz'],last:['García','Martínez','López','Sánchez','González','Rodríguez','Pérez','Gómez','Fernández','Jiménez']},japanese:{m:['Haruto','Yuto','Sota','Yuki','Hayato','Keito','Ryusei','Kento','Sora','Ren','Kaito','Tsubasa','Itsuki','Daisuke','Takuya','Shota','Naoki','Ryo','Shun','Yuya'],f:['Yui','Hana','Aoi','Sakura','Rin','Mei','Mio','Koharu','Saki','Nana','Yuna','Hinata','Akari','Hina','Riko','Shiori','Nanami','Ayaka','Kotone','Mizuki'],last:['Sato','Suzuki','Takahashi','Tanaka','Watanabe','Ito','Yamamoto','Nakamura','Hayashi','Kobayashi']},arabic:{m:['Mohammed','Ahmed','Ali','Ibrahim','Omar','Khalid','Yusuf','Hassan','Abdullah','Mustafa','Rayan','Hamza','Kareem','Tariq','Ziad','Nabil','Faris','Bassam','Ramzi','Walid'],f:['Fatima','Aisha','Maryam','Nour','Layla','Zainab','Sarah','Hana','Rania','Dina','Yasmine','Amira','Lina','Rana','Sana','Huda','Nadia','Ghada','Rima','Sahar'],last:['Al-Rashid','Hassan','Ibrahim','Al-Mansur','Khalil','Nasser','Saleh','Ahmed','Omar','Aziz']},fantasy:{m:['Aeron','Baldric','Caspian','Dorian','Eldric','Fabian','Gavin','Hadrian','Iorek','Jasper','Kael','Leoric','Magnus','Nereus','Orion','Percival','Quinn','Ronan','Soren','Theron'],f:['Aelindra','Briar','Calypso','Daenerys','Elowen','Faelar','Galadriel','Hestia','Idris','Juniper','Kira','Lyra','Miriel','Nerissa','Ondine','Phaedra','Quinzel','Rowena','Seraphina','Thalassa'],last:['Shadowmend','Ironforge','Dawnbringer','Stormweaver','Nightwhisper','Goldbrook','Flameheart','Frostborn','Moonsong','Starfall']}};
+const NAMES={english:{m:['James','Oliver','William','Henry','George','Arthur','Charlie','Harry','Jack','Thomas','Noah','Liam','Sebastian','Ethan','Mason','Logan','Lucas','Aiden','Jackson','Owen'],f:['Emma','Olivia','Ava','Sophia','Isabella','Charlotte','Mia','Amelia','Harper','Evelyn','Abigail','Emily','Ella','Madison','Scarlett','Victoria','Aria','Grace','Chloe','Penelope'],last:['Smith','Johnson','Williams','Brown','Jones','Garcia','Miller','Davis','Wilson','Moore','Taylor','Anderson','Thomas','Jackson','White','Harris','Martin','Thompson','Young','Lewis']},spanish:{m:['Santiago','Mateo','Diego','SebastiÃ¡n','Alejandro','NicolÃ¡s','Samuel','Carlos','Miguel','JosÃ©','Luis','Eduardo','Ricardo','Fernando','Pablo','AndrÃ©s','Jorge','RamÃ³n','VÃ­ctor','Rafael'],f:['Valentina','SofÃ­a','Isabella','Camila','LucÃ­a','MarÃ­a','Paula','Daniela','Ana','Carmen','Elena','Laura','Sandra','Patricia','Rosa','Claudia','Fernanda','Gabriela','Pilar','Beatriz'],last:['GarcÃ­a','MartÃ­nez','LÃ³pez','SÃ¡nchez','GonzÃ¡lez','RodrÃ­guez','PÃ©rez','GÃ³mez','FernÃ¡ndez','JimÃ©nez']},japanese:{m:['Haruto','Yuto','Sota','Yuki','Hayato','Keito','Ryusei','Kento','Sora','Ren','Kaito','Tsubasa','Itsuki','Daisuke','Takuya','Shota','Naoki','Ryo','Shun','Yuya'],f:['Yui','Hana','Aoi','Sakura','Rin','Mei','Mio','Koharu','Saki','Nana','Yuna','Hinata','Akari','Hina','Riko','Shiori','Nanami','Ayaka','Kotone','Mizuki'],last:['Sato','Suzuki','Takahashi','Tanaka','Watanabe','Ito','Yamamoto','Nakamura','Hayashi','Kobayashi']},arabic:{m:['Mohammed','Ahmed','Ali','Ibrahim','Omar','Khalid','Yusuf','Hassan','Abdullah','Mustafa','Rayan','Hamza','Kareem','Tariq','Ziad','Nabil','Faris','Bassam','Ramzi','Walid'],f:['Fatima','Aisha','Maryam','Nour','Layla','Zainab','Sarah','Hana','Rania','Dina','Yasmine','Amira','Lina','Rana','Sana','Huda','Nadia','Ghada','Rima','Sahar'],last:['Al-Rashid','Hassan','Ibrahim','Al-Mansur','Khalil','Nasser','Saleh','Ahmed','Omar','Aziz']},fantasy:{m:['Aeron','Baldric','Caspian','Dorian','Eldric','Fabian','Gavin','Hadrian','Iorek','Jasper','Kael','Leoric','Magnus','Nereus','Orion','Percival','Quinn','Ronan','Soren','Theron'],f:['Aelindra','Briar','Calypso','Daenerys','Elowen','Faelar','Galadriel','Hestia','Idris','Juniper','Kira','Lyra','Miriel','Nerissa','Ondine','Phaedra','Quinzel','Rowena','Seraphina','Thalassa'],last:['Shadowmend','Ironforge','Dawnbringer','Stormweaver','Nightwhisper','Goldbrook','Flameheart','Frostborn','Moonsong','Starfall']}};
 function randName(){
   const gender=document.getElementById('name-gender').value;
   const style=document.getElementById('name-style').value;

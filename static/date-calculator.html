@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,7 +6,7 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>Date Calculator – Days Between Dates, Add/Subtract Days | SmartCalcly</title>
+    <title>Date Calculator â€“ Days Between Dates, Add/Subtract Days | SmartCalcly</title>
     <meta name="description" content="Calculate days between two dates, add or subtract days from a date, find weekdays, business days, and more. Free date calculator tool."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
@@ -81,9 +81,9 @@
 <div class="container">
   <div class="section">
     <div class="tabs">
-      <div class="tab active" onclick="switchTab('diff')">📅 Days Between</div>
-      <div class="tab" onclick="switchTab('add')">➕ Add / Subtract</div>
-      <div class="tab" onclick="switchTab('biz')">💼 Business Days</div>
+      <div class="tab active" onclick="switchTab('diff')">ðŸ“… Days Between</div>
+      <div class="tab" onclick="switchTab('add')">âž• Add / Subtract</div>
+      <div class="tab" onclick="switchTab('biz')">ðŸ’¼ Business Days</div>
     </div>
 
     <!-- Days between -->
@@ -101,12 +101,12 @@
             <div class="stat-box"><div class="stat-val" id="diff-years">0</div><div class="stat-lbl">Years</div></div>
           </div>
           <div class="card" style="margin-top:0;padding:16px;">
-            <div class="info-row"><span class="lbl">Weekdays (Mon–Fri)</span><span class="val" id="diff-weekdays">—</span></div>
-            <div class="info-row"><span class="lbl">Weekend days</span><span class="val" id="diff-weekends">—</span></div>
-            <div class="info-row"><span class="lbl">Hours total</span><span class="val" id="diff-hours">—</span></div>
-            <div class="info-row"><span class="lbl">Minutes total</span><span class="val" id="diff-mins">—</span></div>
-            <div class="info-row"><span class="lbl">Start day of week</span><span class="val" id="diff-startdow">—</span></div>
-            <div class="info-row"><span class="lbl">End day of week</span><span class="val" id="diff-enddow">—</span></div>
+            <div class="info-row"><span class="lbl">Weekdays (Monâ€“Fri)</span><span class="val" id="diff-weekdays">â€”</span></div>
+            <div class="info-row"><span class="lbl">Weekend days</span><span class="val" id="diff-weekends">â€”</span></div>
+            <div class="info-row"><span class="lbl">Hours total</span><span class="val" id="diff-hours">â€”</span></div>
+            <div class="info-row"><span class="lbl">Minutes total</span><span class="val" id="diff-mins">â€”</span></div>
+            <div class="info-row"><span class="lbl">Start day of week</span><span class="val" id="diff-startdow">â€”</span></div>
+            <div class="info-row"><span class="lbl">End day of week</span><span class="val" id="diff-enddow">â€”</span></div>
           </div>
         </div>
       </div>
@@ -119,17 +119,17 @@
         <div class="two-col">
           <div class="field"><label>Days to add/subtract</label><input type="number" id="a-days" value="30" placeholder="e.g. 30"/></div>
           <div class="field"><label>Operation</label>
-            <select id="a-op"><option value="add">Add days ➕</option><option value="sub">Subtract days ➖</option></select>
+            <select id="a-op"><option value="add">Add days âž•</option><option value="sub">Subtract days âž–</option></select>
           </div>
         </div>
         <button class="btn" onclick="calcAdd()">Calculate Date</button>
         <div id="add-result" class="result-date" style="display:none;">
-          <div class="result-date-main" id="add-result-date">—</div>
-          <div class="result-date-sub" id="add-result-sub">—</div>
+          <div class="result-date-main" id="add-result-date">â€”</div>
+          <div class="result-date-sub" id="add-result-sub">â€”</div>
         </div>
       </div>
       <div class="card">
-        <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">Quick Add — Days from Today</h3>
+        <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">Quick Add â€” Days from Today</h3>
         <div id="quick-dates"></div>
       </div>
     </div>
@@ -149,17 +149,24 @@
             <div class="stat-box"><div class="stat-val" id="biz-wknd">0</div><div class="stat-lbl">Weekends</div></div>
           </div>
           <div class="card" style="margin-top:0;padding:16px;">
-            <div class="info-row"><span class="lbl">Business days added to start</span><span class="val" id="biz-add30">—</span></div>
-            <div class="info-row"><span class="lbl">Business weeks</span><span class="val" id="biz-bizweeks">—</span></div>
+            <div class="info-row"><span class="lbl">Business days added to start</span><span class="val" id="biz-add30">â€”</span></div>
+            <div class="info-row"><span class="lbl">Business weeks</span><span class="val" id="biz-bizweeks">â€”</span></div>
           </div>
         </div>
       </div>
     </div>
   </div>
 </div>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 <footer><div class="footer-inner" style="max-width:1100px;margin:0 auto;">
-  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
-  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+  <p style="text-align:center;font-size:13px;">Â© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
+  <div class="footer-bottom">Â© 2025 SmartCalcly.com</div>
 </div></footer>
 <script>
 const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -215,7 +222,7 @@ function calcAdd(){
   result.setDate(result.getDate()+(op==='add'?days:-days));
   const dow=DAYS[result.getDay()];
   document.getElementById('add-result-date').textContent=`${MONTHS[result.getMonth()]} ${result.getDate()}, ${result.getFullYear()}`;
-  document.getElementById('add-result-sub').textContent=`${dow} • ${op==='add'?'+':'−'}${days} days from ${MONTHS[s.getMonth()]} ${s.getDate()}, ${s.getFullYear()}`;
+  document.getElementById('add-result-sub').textContent=`${dow} â€¢ ${op==='add'?'+':'âˆ’'}${days} days from ${MONTHS[s.getMonth()]} ${s.getDate()}, ${s.getFullYear()}`;
   document.getElementById('add-result').style.display='block';
 }
 

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,7 +6,7 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>Online Dictionary – Word Definitions, Synonyms & Phonetics | SmartCalcly</title>
+    <title>Online Dictionary â€“ Word Definitions, Synonyms & Phonetics | SmartCalcly</title>
     <meta name="description" content="Look up any English word for definitions, phonetics, synonyms, antonyms, and example sentences. Free online dictionary powered by open data."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
@@ -69,7 +69,7 @@
   <nav><a href="/">Home</a><a href="/word-counter.html">Word Counter</a><a href="/lorem-ipsum-generator.html">Lorem Ipsum</a><a href="/text-case-converter.html">Text Case</a></nav>
 </header>
 <div class="hero">
-  <div class="eyebrow">Dictionary · Live Data</div>
+  <div class="eyebrow">Dictionary Â· Live Data</div>
   <h1>Free Online <em>Dictionary</em></h1>
   <p>Definitions, phonetics, synonyms, antonyms, and example sentences for any English word.</p>
 </div>
@@ -77,8 +77,8 @@
   <div class="section">
     <div class="card">
       <div class="search-row">
-        <input type="text" id="word-input" placeholder="Search a word… e.g. serendipity" onkeydown="if(event.key==='Enter')search()"/>
-        <button class="btn" onclick="search()">🔍 Define</button>
+        <input type="text" id="word-input" placeholder="Search a wordâ€¦ e.g. serendipity" onkeydown="if(event.key==='Enter')search()"/>
+        <button class="btn" onclick="search()">ðŸ” Define</button>
       </div>
       <div class="history-chips" id="history" style="margin-top:12px;"></div>
     </div>
@@ -87,16 +87,23 @@
 
     <!-- Word of the day -->
     <div class="card">
-      <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">💡 Try These Words</h3>
+      <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">ðŸ’¡ Try These Words</h3>
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         ${['serendipity','ephemeral','ubiquitous','melancholy','eloquent','resilience','ambiguous','perseverance','cacophony','luminous'].map(w=>`<span style="background:var(--blue-light);border:1px solid #BFDBFE;border-radius:20px;padding:4px 14px;font-size:13px;color:var(--blue);cursor:pointer;" onclick="lookupWord('${w}')">${w}</span>`).join('')}
       </div>
     </div>
   </div>
 </div>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 <footer><div style="max-width:1100px;margin:0 auto;">
-  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> · Definitions via Free Dictionary API</p>
-  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+  <p style="text-align:center;font-size:13px;">Â© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> Â· Definitions via Free Dictionary API</p>
+  <div class="footer-bottom">Â© 2025 SmartCalcly.com</div>
 </div></footer>
 <script>
 let history=JSON.parse(localStorage.getItem('dict-history')||'[]');
@@ -115,7 +122,7 @@ function search(){
 
 async function lookupWord(word){
   document.getElementById('word-input').value=word;
-  document.getElementById('result-area').innerHTML=`<div class="loading"><div class="spinner"></div>Looking up "${word}"…</div>`;
+  document.getElementById('result-area').innerHTML=`<div class="loading"><div class="spinner"></div>Looking up "${word}"â€¦</div>`;
   audioUrl=null;
   try{
     const res=await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
@@ -126,7 +133,7 @@ async function lookupWord(word){
     if(!history.includes(word)){history.unshift(word);if(history.length>20)history.pop();localStorage.setItem('dict-history',JSON.stringify(history));}
     renderHistory();
   }catch(e){
-    document.getElementById('result-area').innerHTML=`<div class="card" style="text-align:center;padding:32px;"><div style="font-size:32px;margin-bottom:8px;">🔍</div><div style="font-weight:600;margin-bottom:4px;">Word not found</div><div style="font-size:14px;color:var(--slate);">Try a different spelling or another word.</div></div>`;
+    document.getElementById('result-area').innerHTML=`<div class="card" style="text-align:center;padding:32px;"><div style="font-size:32px;margin-bottom:8px;">ðŸ”</div><div style="font-weight:600;margin-bottom:4px;">Word not found</div><div style="font-size:14px;color:var(--slate);">Try a different spelling or another word.</div></div>`;
   }
 }
 
@@ -139,7 +146,7 @@ function renderResult(d,word){
     <div class="word-header">
       <div class="word-title">${d.word||word}</div>
       ${phonetic?`<div class="word-phonetic">${phonetic}</div>`:''}
-      ${audio?`<button class="audio-btn" onclick="playAudio()">🔊 Pronounce</button>`:''}
+      ${audio?`<button class="audio-btn" onclick="playAudio()">ðŸ”Š Pronounce</button>`:''}
     </div>`;
 
   d.meanings?.forEach(m=>{

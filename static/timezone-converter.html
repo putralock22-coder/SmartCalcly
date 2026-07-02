@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,7 +6,7 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>Time Zone Converter – World Clock 2025 | SmartCalcly</title>
+    <title>Time Zone Converter â€“ World Clock 2025 | SmartCalcly</title>
     <meta name="description" content="Convert time between any two time zones. Live world clock showing 30+ cities. Find meeting times across time zones. Free online time zone converter."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
@@ -68,34 +68,34 @@
 <div class="hero">
   <div class="eyebrow">Time Zone Converter</div>
   <h1>Convert Time Between <em>Any Time Zone</em></h1>
-  <p>World clock, time zone converter, and meeting planner — all in one free tool.</p>
+  <p>World clock, time zone converter, and meeting planner â€” all in one free tool.</p>
 </div>
 <div class="container">
   <div class="section">
     <!-- Converter -->
     <div class="card">
-      <h3 style="font-size:15px;font-weight:600;margin-bottom:18px;">🔄 Convert Time</h3>
+      <h3 style="font-size:15px;font-weight:600;margin-bottom:18px;">ðŸ”„ Convert Time</h3>
       <div class="conv-grid">
         <div>
           <div class="field"><label>Date & Time</label><input type="datetime-local" id="src-time" oninput="convertTime()"/></div>
           <div class="field"><label>From Time Zone</label><select id="from-tz" onchange="convertTime()"></select></div>
         </div>
-        <div style="padding-bottom:8px;"><div class="swap-btn" onclick="swapTZ()">⇄</div></div>
+        <div style="padding-bottom:8px;"><div class="swap-btn" onclick="swapTZ()">â‡„</div></div>
         <div>
           <div class="field"><label>To Time Zone</label><select id="to-tz" onchange="convertTime()"></select></div>
         </div>
       </div>
       <div class="result-box" id="conv-result" style="display:none;">
-        <div class="result-time" id="conv-time">—</div>
-        <div class="result-sub" id="conv-sub">—</div>
-        <div class="result-diff" id="conv-diff">—</div>
+        <div class="result-time" id="conv-time">â€”</div>
+        <div class="result-sub" id="conv-sub">â€”</div>
+        <div class="result-diff" id="conv-diff">â€”</div>
       </div>
     </div>
 
     <!-- World Clock -->
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
-        <h3 style="font-size:15px;font-weight:600;">🌍 Live World Clock</h3>
+        <h3 style="font-size:15px;font-weight:600;">ðŸŒ Live World Clock</h3>
         <span style="font-size:12px;color:var(--slate);">Click a city to use in converter</span>
       </div>
       <div class="clock-grid" id="world-clock"></div>
@@ -103,7 +103,7 @@
 
     <!-- Meeting planner -->
     <div class="card">
-      <h3 style="font-size:15px;font-weight:600;margin-bottom:16px;">📅 Best Meeting Times (Today)</h3>
+      <h3 style="font-size:15px;font-weight:600;margin-bottom:16px;">ðŸ“… Best Meeting Times (Today)</h3>
       <p style="font-size:13px;color:var(--slate);margin-bottom:14px;">Times shown in your local timezone. Green = business hours, Yellow = early/late, Red = night.</p>
       <div class="meeting-grid">
         <table class="meeting-table" id="meeting-table">
@@ -114,42 +114,49 @@
     </div>
   </div>
 </div>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 <footer><div style="max-width:1100px;margin:0 auto;">
-  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
-  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+  <p style="text-align:center;font-size:13px;">Â© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
+  <div class="footer-bottom">Â© 2025 SmartCalcly.com</div>
 </div></footer>
 <script>
 const ZONES=[
-  {tz:'America/New_York',flag:'🇺🇸',city:'New York',abbr:'EST/EDT'},
-  {tz:'America/Chicago',flag:'🇺🇸',city:'Chicago',abbr:'CST/CDT'},
-  {tz:'America/Denver',flag:'🇺🇸',city:'Denver',abbr:'MST/MDT'},
-  {tz:'America/Los_Angeles',flag:'🇺🇸',city:'Los Angeles',abbr:'PST/PDT'},
-  {tz:'America/Toronto',flag:'🇨🇦',city:'Toronto',abbr:'EST/EDT'},
-  {tz:'America/Vancouver',flag:'🇨🇦',city:'Vancouver',abbr:'PST/PDT'},
-  {tz:'America/Sao_Paulo',flag:'🇧🇷',city:'São Paulo',abbr:'BRT'},
-  {tz:'America/Mexico_City',flag:'🇲🇽',city:'Mexico City',abbr:'CST'},
-  {tz:'Europe/London',flag:'🇬🇧',city:'London',abbr:'GMT/BST'},
-  {tz:'Europe/Paris',flag:'🇫🇷',city:'Paris',abbr:'CET/CEST'},
-  {tz:'Europe/Berlin',flag:'🇩🇪',city:'Berlin',abbr:'CET/CEST'},
-  {tz:'Europe/Amsterdam',flag:'🇳🇱',city:'Amsterdam',abbr:'CET/CEST'},
-  {tz:'Europe/Moscow',flag:'🇷🇺',city:'Moscow',abbr:'MSK'},
-  {tz:'Europe/Istanbul',flag:'🇹🇷',city:'Istanbul',abbr:'TRT'},
-  {tz:'Asia/Dubai',flag:'🇦🇪',city:'Dubai',abbr:'GST'},
-  {tz:'Asia/Kolkata',flag:'🇮🇳',city:'Mumbai',abbr:'IST'},
-  {tz:'Asia/Dhaka',flag:'🇧🇩',city:'Dhaka',abbr:'BST'},
-  {tz:'Asia/Bangkok',flag:'🇹🇭',city:'Bangkok',abbr:'ICT'},
-  {tz:'Asia/Jakarta',flag:'🇮🇩',city:'Jakarta',abbr:'WIB'},
-  {tz:'Asia/Singapore',flag:'🇸🇬',city:'Singapore',abbr:'SGT'},
-  {tz:'Asia/Kuala_Lumpur',flag:'🇲🇾',city:'Kuala Lumpur',abbr:'MYT'},
-  {tz:'Asia/Shanghai',flag:'🇨🇳',city:'Shanghai',abbr:'CST'},
-  {tz:'Asia/Tokyo',flag:'🇯🇵',city:'Tokyo',abbr:'JST'},
-  {tz:'Asia/Seoul',flag:'🇰🇷',city:'Seoul',abbr:'KST'},
-  {tz:'Asia/Manila',flag:'🇵🇭',city:'Manila',abbr:'PHT'},
-  {tz:'Australia/Sydney',flag:'🇦🇺',city:'Sydney',abbr:'AEST'},
-  {tz:'Australia/Melbourne',flag:'🇦🇺',city:'Melbourne',abbr:'AEST'},
-  {tz:'Pacific/Auckland',flag:'🇳🇿',city:'Auckland',abbr:'NZST'},
-  {tz:'Africa/Cairo',flag:'🇪🇬',city:'Cairo',abbr:'EET'},
-  {tz:'Africa/Johannesburg',flag:'🇿🇦',city:'Johannesburg',abbr:'SAST'},
+  {tz:'America/New_York',flag:'ðŸ‡ºðŸ‡¸',city:'New York',abbr:'EST/EDT'},
+  {tz:'America/Chicago',flag:'ðŸ‡ºðŸ‡¸',city:'Chicago',abbr:'CST/CDT'},
+  {tz:'America/Denver',flag:'ðŸ‡ºðŸ‡¸',city:'Denver',abbr:'MST/MDT'},
+  {tz:'America/Los_Angeles',flag:'ðŸ‡ºðŸ‡¸',city:'Los Angeles',abbr:'PST/PDT'},
+  {tz:'America/Toronto',flag:'ðŸ‡¨ðŸ‡¦',city:'Toronto',abbr:'EST/EDT'},
+  {tz:'America/Vancouver',flag:'ðŸ‡¨ðŸ‡¦',city:'Vancouver',abbr:'PST/PDT'},
+  {tz:'America/Sao_Paulo',flag:'ðŸ‡§ðŸ‡·',city:'SÃ£o Paulo',abbr:'BRT'},
+  {tz:'America/Mexico_City',flag:'ðŸ‡²ðŸ‡½',city:'Mexico City',abbr:'CST'},
+  {tz:'Europe/London',flag:'ðŸ‡¬ðŸ‡§',city:'London',abbr:'GMT/BST'},
+  {tz:'Europe/Paris',flag:'ðŸ‡«ðŸ‡·',city:'Paris',abbr:'CET/CEST'},
+  {tz:'Europe/Berlin',flag:'ðŸ‡©ðŸ‡ª',city:'Berlin',abbr:'CET/CEST'},
+  {tz:'Europe/Amsterdam',flag:'ðŸ‡³ðŸ‡±',city:'Amsterdam',abbr:'CET/CEST'},
+  {tz:'Europe/Moscow',flag:'ðŸ‡·ðŸ‡º',city:'Moscow',abbr:'MSK'},
+  {tz:'Europe/Istanbul',flag:'ðŸ‡¹ðŸ‡·',city:'Istanbul',abbr:'TRT'},
+  {tz:'Asia/Dubai',flag:'ðŸ‡¦ðŸ‡ª',city:'Dubai',abbr:'GST'},
+  {tz:'Asia/Kolkata',flag:'ðŸ‡®ðŸ‡³',city:'Mumbai',abbr:'IST'},
+  {tz:'Asia/Dhaka',flag:'ðŸ‡§ðŸ‡©',city:'Dhaka',abbr:'BST'},
+  {tz:'Asia/Bangkok',flag:'ðŸ‡¹ðŸ‡­',city:'Bangkok',abbr:'ICT'},
+  {tz:'Asia/Jakarta',flag:'ðŸ‡®ðŸ‡©',city:'Jakarta',abbr:'WIB'},
+  {tz:'Asia/Singapore',flag:'ðŸ‡¸ðŸ‡¬',city:'Singapore',abbr:'SGT'},
+  {tz:'Asia/Kuala_Lumpur',flag:'ðŸ‡²ðŸ‡¾',city:'Kuala Lumpur',abbr:'MYT'},
+  {tz:'Asia/Shanghai',flag:'ðŸ‡¨ðŸ‡³',city:'Shanghai',abbr:'CST'},
+  {tz:'Asia/Tokyo',flag:'ðŸ‡¯ðŸ‡µ',city:'Tokyo',abbr:'JST'},
+  {tz:'Asia/Seoul',flag:'ðŸ‡°ðŸ‡·',city:'Seoul',abbr:'KST'},
+  {tz:'Asia/Manila',flag:'ðŸ‡µðŸ‡­',city:'Manila',abbr:'PHT'},
+  {tz:'Australia/Sydney',flag:'ðŸ‡¦ðŸ‡º',city:'Sydney',abbr:'AEST'},
+  {tz:'Australia/Melbourne',flag:'ðŸ‡¦ðŸ‡º',city:'Melbourne',abbr:'AEST'},
+  {tz:'Pacific/Auckland',flag:'ðŸ‡³ðŸ‡¿',city:'Auckland',abbr:'NZST'},
+  {tz:'Africa/Cairo',flag:'ðŸ‡ªðŸ‡¬',city:'Cairo',abbr:'EET'},
+  {tz:'Africa/Johannesburg',flag:'ðŸ‡¿ðŸ‡¦',city:'Johannesburg',abbr:'SAST'},
 ];
 
 // Populate selects
@@ -188,7 +195,7 @@ function convertTime(){
   const timeOnly=new Intl.DateTimeFormat('en-US',{timeZone:toTZ,hour:'2-digit',minute:'2-digit',hour12:true}).format(src);
   const dateOnly=new Intl.DateTimeFormat('en-US',{timeZone:toTZ,weekday:'short',month:'short',day:'numeric'}).format(src);
   document.getElementById('conv-time').textContent=timeOnly;
-  document.getElementById('conv-sub').textContent=dateOnly+' · '+toTZ.replace('_',' ');
+  document.getElementById('conv-sub').textContent=dateOnly+' Â· '+toTZ.replace('_',' ');
   document.getElementById('conv-diff').textContent=diffStr;
   document.getElementById('conv-result').style.display='block';
 }
@@ -210,7 +217,7 @@ function updateClocks(){
       <div class="clock-time">${time}</div>
       <div class="clock-date">${date}</div>
       <div class="clock-offset">${z.abbr}</div>
-      <div class="clock-day">${isWork?'✅ Business hours':isDaytime?'🌤 Day':'🌙 Night'}</div>
+      <div class="clock-day">${isWork?'âœ… Business hours':isDaytime?'ðŸŒ¤ Day':'ðŸŒ™ Night'}</div>
     </div>`;
   }).join('');
 }
@@ -220,12 +227,12 @@ function setClockFrom(tz){fromSel.value=tz;convertTime();}
 // Meeting planner
 function buildMeetingTable(){
   const cities=[
-    {tz:'America/New_York',flag:'🇺🇸',name:'New York'},
-    {tz:'Europe/London',flag:'🇬🇧',name:'London'},
-    {tz:'Europe/Paris',flag:'🇫🇷',name:'Paris'},
-    {tz:'Asia/Dubai',flag:'🇦🇪',name:'Dubai'},
-    {tz:'Asia/Singapore',flag:'🇸🇬',name:'Singapore'},
-    {tz:'Asia/Tokyo',flag:'🇯🇵',name:'Tokyo'},
+    {tz:'America/New_York',flag:'ðŸ‡ºðŸ‡¸',name:'New York'},
+    {tz:'Europe/London',flag:'ðŸ‡¬ðŸ‡§',name:'London'},
+    {tz:'Europe/Paris',flag:'ðŸ‡«ðŸ‡·',name:'Paris'},
+    {tz:'Asia/Dubai',flag:'ðŸ‡¦ðŸ‡ª',name:'Dubai'},
+    {tz:'Asia/Singapore',flag:'ðŸ‡¸ðŸ‡¬',name:'Singapore'},
+    {tz:'Asia/Tokyo',flag:'ðŸ‡¯ðŸ‡µ',name:'Tokyo'},
   ];
   const hours=[8,9,10,11,12,13,14,15,16,17,18];
   const now=new Date();now.setHours(0,0,0,0);

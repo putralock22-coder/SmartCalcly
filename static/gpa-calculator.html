@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,7 +6,7 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>GPA Calculator – Weighted & Cumulative GPA | SmartCalcly</title>
+    <title>GPA Calculator â€“ Weighted & Cumulative GPA | SmartCalcly</title>
     <meta name="description" content="Calculate your GPA instantly. Weighted GPA, cumulative GPA, semester GPA. Convert letter grades to GPA. Free online GPA calculator for high school and college."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
@@ -68,14 +68,14 @@
 <div class="hero">
   <div class="eyebrow">GPA Calculator</div>
   <h1>Calculate Your <em>GPA</em> Instantly</h1>
-  <p>Semester GPA, cumulative GPA, weighted GPA — all in one free calculator. Enter grades & credits below.</p>
+  <p>Semester GPA, cumulative GPA, weighted GPA â€” all in one free calculator. Enter grades & credits below.</p>
 </div>
 <div class="container">
   <div class="section">
     <div class="tabs">
-      <div class="tab active" onclick="switchTab('semester',this)">📚 Semester GPA</div>
-      <div class="tab" onclick="switchTab('cumulative',this)">📊 Cumulative GPA</div>
-      <div class="tab" onclick="switchTab('target',this)">🎯 Target GPA</div>
+      <div class="tab active" onclick="switchTab('semester',this)">ðŸ“š Semester GPA</div>
+      <div class="tab" onclick="switchTab('cumulative',this)">ðŸ“Š Cumulative GPA</div>
+      <div class="tab" onclick="switchTab('target',this)">ðŸŽ¯ Target GPA</div>
     </div>
 
     <!-- Semester GPA -->
@@ -95,7 +95,7 @@
         <div class="gpa-display">
           <div class="gpa-num" id="sem-gpa">0.00</div>
           <div class="gpa-label">Semester GPA</div>
-          <div class="gpa-letter" id="sem-letter">—</div>
+          <div class="gpa-letter" id="sem-letter">â€”</div>
         </div>
         <div class="stat-grid">
           <div class="stat-box"><div class="stat-val" id="sem-credits">0</div><div class="stat-lbl">Total Credits</div></div>
@@ -116,7 +116,7 @@
         <div class="gpa-display">
           <div class="gpa-num" id="cum-gpa">0.00</div>
           <div class="gpa-label">Cumulative GPA</div>
-          <div class="gpa-letter" id="cum-letter">—</div>
+          <div class="gpa-letter" id="cum-letter">â€”</div>
         </div>
       </div>
     </div>
@@ -133,37 +133,44 @@
         <button class="calc-btn" onclick="calcTarget()">Calculate Required GPA</button>
       </div>
       <div id="tgt-result" style="display:none;" class="gpa-display">
-        <div class="gpa-num" id="tgt-needed">—</div>
+        <div class="gpa-num" id="tgt-needed">â€”</div>
         <div class="gpa-label" id="tgt-label">GPA needed in remaining credits</div>
       </div>
     </div>
 
     <!-- Grade reference table -->
     <div class="card">
-      <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">📖 Grade Point Reference</h3>
+      <h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">ðŸ“– Grade Point Reference</h3>
       <table class="grade-table">
         <thead><tr><th>Letter Grade</th><th>GPA Points</th><th>Percentage</th><th>Description</th></tr></thead>
         <tbody>
-          <tr><td><strong>A+</strong></td><td>4.0</td><td>97–100%</td><td>Exceptional</td></tr>
-          <tr><td><strong>A</strong></td><td>4.0</td><td>93–96%</td><td>Excellent</td></tr>
-          <tr><td><strong>A-</strong></td><td>3.7</td><td>90–92%</td><td>Very Good</td></tr>
-          <tr><td><strong>B+</strong></td><td>3.3</td><td>87–89%</td><td>Good</td></tr>
-          <tr><td><strong>B</strong></td><td>3.0</td><td>83–86%</td><td>Above Average</td></tr>
-          <tr><td><strong>B-</strong></td><td>2.7</td><td>80–82%</td><td>Average</td></tr>
-          <tr><td><strong>C+</strong></td><td>2.3</td><td>77–79%</td><td>Below Average</td></tr>
-          <tr><td><strong>C</strong></td><td>2.0</td><td>73–76%</td><td>Satisfactory</td></tr>
-          <tr><td><strong>C-</strong></td><td>1.7</td><td>70–72%</td><td>Passing</td></tr>
-          <tr><td><strong>D+</strong></td><td>1.3</td><td>67–69%</td><td>Poor</td></tr>
-          <tr><td><strong>D</strong></td><td>1.0</td><td>63–66%</td><td>Barely Passing</td></tr>
-          <tr><td><strong>F</strong></td><td>0.0</td><td>0–59%</td><td>Failing</td></tr>
+          <tr><td><strong>A+</strong></td><td>4.0</td><td>97â€“100%</td><td>Exceptional</td></tr>
+          <tr><td><strong>A</strong></td><td>4.0</td><td>93â€“96%</td><td>Excellent</td></tr>
+          <tr><td><strong>A-</strong></td><td>3.7</td><td>90â€“92%</td><td>Very Good</td></tr>
+          <tr><td><strong>B+</strong></td><td>3.3</td><td>87â€“89%</td><td>Good</td></tr>
+          <tr><td><strong>B</strong></td><td>3.0</td><td>83â€“86%</td><td>Above Average</td></tr>
+          <tr><td><strong>B-</strong></td><td>2.7</td><td>80â€“82%</td><td>Average</td></tr>
+          <tr><td><strong>C+</strong></td><td>2.3</td><td>77â€“79%</td><td>Below Average</td></tr>
+          <tr><td><strong>C</strong></td><td>2.0</td><td>73â€“76%</td><td>Satisfactory</td></tr>
+          <tr><td><strong>C-</strong></td><td>1.7</td><td>70â€“72%</td><td>Passing</td></tr>
+          <tr><td><strong>D+</strong></td><td>1.3</td><td>67â€“69%</td><td>Poor</td></tr>
+          <tr><td><strong>D</strong></td><td>1.0</td><td>63â€“66%</td><td>Barely Passing</td></tr>
+          <tr><td><strong>F</strong></td><td>0.0</td><td>0â€“59%</td><td>Failing</td></tr>
         </tbody>
       </table>
     </div>
   </div>
 </div>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 <footer><div style="max-width:1100px;margin:0 auto;">
-  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
-  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+  <p style="text-align:center;font-size:13px;">Â© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a></p>
+  <div class="footer-bottom">Â© 2025 SmartCalcly.com</div>
 </div></footer>
 <script>
 const GRADE_POINTS={'A+':4.0,'A':4.0,'A-':3.7,'B+':3.3,'B':3.0,'B-':2.7,'C+':2.3,'C':2.0,'C-':1.7,'D+':1.3,'D':1.0,'D-':0.7,'F':0.0};
@@ -178,7 +185,7 @@ let semCount=0;
 function addRow(type,name='',grade='A',credits=3){
   semCount++;
   const div=document.createElement('div');div.className='course-row';
-  div.innerHTML=`<input type="text" value="${name||COURSES[(semCount-1)%COURSES.length]}" placeholder="Course name"/>${gradeSelect(grade)}<input type="number" value="${credits}" min="0" max="6" step="0.5" placeholder="Credits"/><button class="del-btn" onclick="this.parentElement.remove()">×</button>`;
+  div.innerHTML=`<input type="text" value="${name||COURSES[(semCount-1)%COURSES.length]}" placeholder="Course name"/>${gradeSelect(grade)}<input type="number" value="${credits}" min="0" max="6" step="0.5" placeholder="Credits"/><button class="del-btn" onclick="this.parentElement.remove()">Ã—</button>`;
   document.getElementById('sem-rows').appendChild(div);
 }
 
@@ -207,7 +214,7 @@ function addCumRow(gpa='',credits=''){
   cumCount++;
   const div=document.createElement('div');div.className='course-row';
   div.style.gridTemplateColumns='auto 1fr 1fr 32px';
-  div.innerHTML=`<span style="font-weight:600;color:var(--slate);font-size:13px;">Sem ${cumCount}</span><input type="number" value="${gpa||''}" step="0.01" min="0" max="4" placeholder="GPA (e.g. 3.4)"/><input type="number" value="${credits||''}" placeholder="Credits" min="0"/><button class="del-btn" onclick="this.parentElement.remove();renumberCum()">×</button>`;
+  div.innerHTML=`<span style="font-weight:600;color:var(--slate);font-size:13px;">Sem ${cumCount}</span><input type="number" value="${gpa||''}" step="0.01" min="0" max="4" placeholder="GPA (e.g. 3.4)"/><input type="number" value="${credits||''}" placeholder="Credits" min="0"/><button class="del-btn" onclick="this.parentElement.remove();renumberCum()">Ã—</button>`;
   document.getElementById('cum-rows').appendChild(div);
 }
 function renumberCum(){document.querySelectorAll('#cum-rows .course-row').forEach((r,i)=>{r.querySelector('span').textContent='Sem '+(i+1);});}

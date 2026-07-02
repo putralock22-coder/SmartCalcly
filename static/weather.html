@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,8 +6,8 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>Weather Checker – Live Weather for Any City | SmartCalcly</title>
-    <meta name="description" content="Check live weather for any city worldwide. Temperature, humidity, wind, UV index, and 3-day forecast. Free weather tool powered by wttr.in — no API key needed."/>
+    <title>Weather Checker â€“ Live Weather for Any City | SmartCalcly</title>
+    <meta name="description" content="Check live weather for any city worldwide. Temperature, humidity, wind, UV index, and 3-day forecast. Free weather tool powered by wttr.in â€” no API key needed."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2212112214709508" crossorigin="anonymous"></script>
@@ -84,22 +84,22 @@
   <nav><a href="/">Home</a><a href="/timezone-converter.html">Time Zones</a><a href="/country-info.html">Countries</a><a href="/ip-lookup.html">IP Lookup</a></nav>
 </header>
 <div class="hero">
-  <div class="eyebrow">Weather · Live Data</div>
+  <div class="eyebrow">Weather Â· Live Data</div>
   <h1>Live <em>Weather</em> for Any City</h1>
-  <p>Current conditions, humidity, wind, UV index, and 3-day forecast — powered by wttr.in (free, no API key).</p>
+  <p>Current conditions, humidity, wind, UV index, and 3-day forecast â€” powered by wttr.in (free, no API key).</p>
 </div>
 <div class="container">
   <div class="section">
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px;">
         <div class="unit-toggle">
-          <button class="unit-btn active" onclick="setUnit('C',this)">°C</button>
-          <button class="unit-btn" onclick="setUnit('F',this)">°F</button>
+          <button class="unit-btn active" onclick="setUnit('C',this)">Â°C</button>
+          <button class="unit-btn" onclick="setUnit('F',this)">Â°F</button>
         </div>
-        <button class="btn-outline" onclick="geoWeather()">📍 My Location</button>
+        <button class="btn-outline" onclick="geoWeather()">ðŸ“ My Location</button>
       </div>
       <div class="search-row">
-        <input type="text" id="city-input" placeholder="Enter city name… e.g. London, Tokyo, New York" onkeydown="if(event.key==='Enter')search()"/>
+        <input type="text" id="city-input" placeholder="Enter city nameâ€¦ e.g. London, Tokyo, New York" onkeydown="if(event.key==='Enter')search()"/>
         <button class="btn" onclick="search()">Search</button>
       </div>
     </div>
@@ -114,13 +114,20 @@
     <div id="result-area"></div>
   </div>
 </div>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 <footer><div style="max-width:1100px;margin:0 auto;">
-  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> · Weather data from wttr.in (free, open)</p>
-  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+  <p style="text-align:center;font-size:13px;">Â© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> Â· Weather data from wttr.in (free, open)</p>
+  <div class="footer-bottom">Â© 2025 SmartCalcly.com</div>
 </div></footer>
 <script>
 let unit='C';
-const WC_MAP={113:'☀️',116:'⛅',119:'☁️',122:'☁️',143:'🌫️',176:'🌦️',179:'🌨️',182:'🌧️',185:'🌧️',200:'⛈️',227:'🌨️',230:'❄️',248:'🌫️',260:'🌫️',263:'🌦️',266:'🌧️',281:'🌧️',284:'🌧️',293:'🌧️',296:'🌧️',299:'🌧️',302:'🌧️',305:'🌧️',308:'🌧️',311:'🌧️',314:'🌧️',317:'🌧️',320:'🌨️',323:'🌨️',326:'🌨️',329:'❄️',332:'❄️',335:'❄️',338:'❄️',350:'🌧️',353:'🌦️',356:'🌧️',359:'🌧️',362:'🌧️',365:'🌧️',368:'🌨️',371:'❄️',374:'🌧️',377:'🌧️',386:'⛈️',389:'⛈️',392:'⛈️',395:'❄️'};
+const WC_MAP={113:'â˜€ï¸',116:'â›…',119:'â˜ï¸',122:'â˜ï¸',143:'ðŸŒ«ï¸',176:'ðŸŒ¦ï¸',179:'ðŸŒ¨ï¸',182:'ðŸŒ§ï¸',185:'ðŸŒ§ï¸',200:'â›ˆï¸',227:'ðŸŒ¨ï¸',230:'â„ï¸',248:'ðŸŒ«ï¸',260:'ðŸŒ«ï¸',263:'ðŸŒ¦ï¸',266:'ðŸŒ§ï¸',281:'ðŸŒ§ï¸',284:'ðŸŒ§ï¸',293:'ðŸŒ§ï¸',296:'ðŸŒ§ï¸',299:'ðŸŒ§ï¸',302:'ðŸŒ§ï¸',305:'ðŸŒ§ï¸',308:'ðŸŒ§ï¸',311:'ðŸŒ§ï¸',314:'ðŸŒ§ï¸',317:'ðŸŒ§ï¸',320:'ðŸŒ¨ï¸',323:'ðŸŒ¨ï¸',326:'ðŸŒ¨ï¸',329:'â„ï¸',332:'â„ï¸',335:'â„ï¸',338:'â„ï¸',350:'ðŸŒ§ï¸',353:'ðŸŒ¦ï¸',356:'ðŸŒ§ï¸',359:'ðŸŒ§ï¸',362:'ðŸŒ§ï¸',365:'ðŸŒ§ï¸',368:'ðŸŒ¨ï¸',371:'â„ï¸',374:'ðŸŒ§ï¸',377:'ðŸŒ§ï¸',386:'â›ˆï¸',389:'â›ˆï¸',392:'â›ˆï¸',395:'â„ï¸'};
 
 function setUnit(u,btn){unit=u;document.querySelectorAll('.unit-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const city=document.getElementById('city-input').value;if(city)fetchWeather(city);}
 function search(){const city=document.getElementById('city-input').value.trim();if(city)fetchWeather(city);}
@@ -133,19 +140,19 @@ function geoWeather(){
 
 async function fetchWeather(city){
   document.getElementById('city-input').value=city;
-  document.getElementById('result-area').innerHTML=`<div class="loading"><div class="spinner"></div>Fetching weather for ${city}…</div>`;
+  document.getElementById('result-area').innerHTML=`<div class="loading"><div class="spinner"></div>Fetching weather for ${city}â€¦</div>`;
   try{
     const res=await fetch(`https://wttr.in/${encodeURIComponent(city)}?format=j1`);
     if(!res.ok)throw new Error('City not found');
     const d=await res.json();
     renderWeather(d,city);
   }catch(e){
-    document.getElementById('result-area').innerHTML=`<div class="card" style="text-align:center;padding:32px;color:#DC2626;">❌ Could not fetch weather for "${city}". Check the city name and try again.</div>`;
+    document.getElementById('result-area').innerHTML=`<div class="card" style="text-align:center;padding:32px;color:#DC2626;">âŒ Could not fetch weather for "${city}". Check the city name and try again.</div>`;
   }
 }
 
 function c2f(c){return Math.round(c*9/5+32);}
-function temp(c){return unit==='C'?`${c}°C`:`${c2f(c)}°F`;}
+function temp(c){return unit==='C'?`${c}Â°C`:`${c2f(c)}Â°F`;}
 function DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 
 function renderWeather(d,cityQuery){
@@ -154,7 +161,7 @@ function renderWeather(d,cityQuery){
   const cityName=area.areaName[0].value+', '+area.country[0].value;
   const tempC=parseInt(cur.temp_C);
   const wc=parseInt(cur.weatherCode);
-  const icon=WC_MAP[wc]||'🌡️';
+  const icon=WC_MAP[wc]||'ðŸŒ¡ï¸';
   const desc=cur.weatherDesc[0].value.toLowerCase();
   const isClear=wc<=116,isCloud=wc<=122,isRain=wc<=308&&wc>179,isNight=false;
   const bgClass=isClear?'weather-bg-clear':isCloud?'weather-bg-cloud':isRain?'weather-bg-rain':'weather-bg-cloud';
@@ -166,30 +173,30 @@ function renderWeather(d,cityQuery){
     <div class="weather-icon">${icon}</div>
   </div>
   <div class="stats-grid" style="margin-bottom:20px;">
-    <div class="stat-box"><div class="stat-icon">💧</div><div class="stat-val">${cur.humidity}%</div><div class="stat-lbl">Humidity</div></div>
-    <div class="stat-box"><div class="stat-icon">💨</div><div class="stat-val">${cur.windspeedKmph} km/h</div><div class="stat-lbl">Wind Speed</div></div>
-    <div class="stat-box"><div class="stat-icon">🌡️</div><div class="stat-val">${temp(parseInt(cur.FeelsLikeC))}</div><div class="stat-lbl">Feels Like</div></div>
-    <div class="stat-box"><div class="stat-icon">👁️</div><div class="stat-val">${cur.visibility} km</div><div class="stat-lbl">Visibility</div></div>
-    <div class="stat-box"><div class="stat-icon">🌬️</div><div class="stat-val">${cur.pressure} hPa</div><div class="stat-lbl">Pressure</div></div>
-    <div class="stat-box"><div class="stat-icon">🌤️</div><div class="stat-val">${cur.cloudcover}%</div><div class="stat-lbl">Cloud Cover</div></div>
-    <div class="stat-box"><div class="stat-icon">🌧️</div><div class="stat-val">${cur.precipMM} mm</div><div class="stat-lbl">Precipitation</div></div>
-    <div class="stat-box"><div class="stat-icon">💦</div><div class="stat-val">${cur.uvIndex||'N/A'}</div><div class="stat-lbl">UV Index</div></div>
+    <div class="stat-box"><div class="stat-icon">ðŸ’§</div><div class="stat-val">${cur.humidity}%</div><div class="stat-lbl">Humidity</div></div>
+    <div class="stat-box"><div class="stat-icon">ðŸ’¨</div><div class="stat-val">${cur.windspeedKmph} km/h</div><div class="stat-lbl">Wind Speed</div></div>
+    <div class="stat-box"><div class="stat-icon">ðŸŒ¡ï¸</div><div class="stat-val">${temp(parseInt(cur.FeelsLikeC))}</div><div class="stat-lbl">Feels Like</div></div>
+    <div class="stat-box"><div class="stat-icon">ðŸ‘ï¸</div><div class="stat-val">${cur.visibility} km</div><div class="stat-lbl">Visibility</div></div>
+    <div class="stat-box"><div class="stat-icon">ðŸŒ¬ï¸</div><div class="stat-val">${cur.pressure} hPa</div><div class="stat-lbl">Pressure</div></div>
+    <div class="stat-box"><div class="stat-icon">ðŸŒ¤ï¸</div><div class="stat-val">${cur.cloudcover}%</div><div class="stat-lbl">Cloud Cover</div></div>
+    <div class="stat-box"><div class="stat-icon">ðŸŒ§ï¸</div><div class="stat-val">${cur.precipMM} mm</div><div class="stat-lbl">Precipitation</div></div>
+    <div class="stat-box"><div class="stat-icon">ðŸ’¦</div><div class="stat-val">${cur.uvIndex||'N/A'}</div><div class="stat-lbl">UV Index</div></div>
   </div>`;
 
   // 3-day forecast
-  html+=`<div class="card"><h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">📅 3-Day Forecast</h3><div class="forecast-grid">`;
+  html+=`<div class="card"><h3 style="font-size:14px;font-weight:600;margin-bottom:14px;">ðŸ“… 3-Day Forecast</h3><div class="forecast-grid">`;
   d.weather.slice(0,3).forEach((day,i)=>{
     const date=new Date(day.date);
     const dayName=i===0?'Today':i===1?'Tomorrow':DAYS[date.getDay()];
     const fwc=parseInt(day.hourly[4]?.weatherCode||113);
-    const ficon=WC_MAP[fwc]||'🌡️';
+    const ficon=WC_MAP[fwc]||'ðŸŒ¡ï¸';
     const fdesc=day.hourly[4]?.weatherDesc[0]?.value?.toLowerCase()||'';
     html+=`<div class="forecast-card">
       <div class="forecast-day">${dayName}</div>
       <div class="forecast-icon">${ficon}</div>
       <div class="forecast-temp"><span class="forecast-hi">${temp(parseInt(day.maxtempC))}</span> / <span class="forecast-lo">${temp(parseInt(day.mintempC))}</span></div>
       <div class="forecast-desc">${fdesc}</div>
-      <div style="font-size:11px;color:var(--slate);margin-top:4px;">💧 ${day.hourly[4]?.chanceofrain||0}% rain</div>
+      <div style="font-size:11px;color:var(--slate);margin-top:4px;">ðŸ’§ ${day.hourly[4]?.chanceofrain||0}% rain</div>
     </div>`;
   });
   html+=`</div></div>`;

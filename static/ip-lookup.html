@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,7 +6,7 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>IP Address Lookup – Location, ISP & Geolocation | SmartCalcly</title>
+    <title>IP Address Lookup â€“ Location, ISP & Geolocation | SmartCalcly</title>
     <meta name="description" content="Find your IP address and look up any IP for location, ISP, timezone, and geolocation. Free IP lookup tool with live data. No sign-up required."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
@@ -61,9 +61,9 @@
   <nav><a href="/">Home</a><a href="/country-info.html">Country Info</a><a href="/timezone-converter.html">Time Zones</a><a href="/weather.html">Weather</a></nav>
 </header>
 <div class="hero">
-  <div class="eyebrow">IP Lookup · Live Data</div>
+  <div class="eyebrow">IP Lookup Â· Live Data</div>
   <h1>IP Address <em>Lookup Tool</em></h1>
-  <p>Find your public IP address and look up any IP for location, ISP, timezone, and more — live data.</p>
+  <p>Find your public IP address and look up any IP for location, ISP, timezone, and more â€” live data.</p>
 </div>
 <div class="container">
   <div class="section">
@@ -73,19 +73,26 @@
         <button class="btn" onclick="lookup()">Lookup</button>
         <button class="btn-outline" onclick="myIp()">My IP</button>
       </div>
-      <div class="api-note">Data from ipapi.co — free, HTTPS, up to 1000 lookups/day</div>
+      <div class="api-note">Data from ipapi.co â€” free, HTTPS, up to 1000 lookups/day</div>
     </div>
 
     <div id="result-area"></div>
   </div>
 </div>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
 <footer><div style="max-width:1100px;margin:0 auto;">
-  <p style="text-align:center;font-size:13px;">© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> · Data from ipapi.co</p>
-  <div class="footer-bottom">© 2025 SmartCalcly.com</div>
+  <p style="text-align:center;font-size:13px;">Â© 2025 <a href="/" style="color:#60A5FA;text-decoration:none;">SmartCalcly.com</a> Â· Data from ipapi.co</p>
+  <div class="footer-bottom">Â© 2025 SmartCalcly.com</div>
 </div></footer>
 <script>
 function showLoading(){
-  document.getElementById('result-area').innerHTML=`<div class="loading"><div class="spinner"></div>Looking up IP address…</div>`;
+  document.getElementById('result-area').innerHTML=`<div class="loading"><div class="spinner"></div>Looking up IP addressâ€¦</div>`;
 }
 
 function showResult(d){
@@ -93,37 +100,37 @@ function showResult(d){
   const flagImg=d.country?`<img src="${flag}" style="height:20px;vertical-align:middle;margin-right:6px;border-radius:2px;" onerror="this.style.display='none'"/>`:''  ;
   document.getElementById('result-area').innerHTML=`
     <div class="ip-hero">
-      <div class="ip-address">${d.ip||'—'}</div>
+      <div class="ip-address">${d.ip||'â€”'}</div>
       <div class="ip-location">${flagImg}${[d.city,d.region,d.country_name].filter(Boolean).join(', ')||'Unknown location'}</div>
     </div>
     <div class="card">
       <div style="display:grid;grid-template-columns:1fr 24px 1fr;gap:0;">
         <div>
-          <div class="info-row"><span class="lbl">IP Address</span><span class="val">${d.ip||'—'}</span></div>
-          <div class="info-row"><span class="lbl">Type</span><span class="val">${d.version||'—'}</span></div>
-          <div class="info-row"><span class="lbl">City</span><span class="val">${d.city||'—'}</span></div>
-          <div class="info-row"><span class="lbl">Region</span><span class="val">${d.region||'—'}</span></div>
-          <div class="info-row"><span class="lbl">Country</span><span class="val">${d.country_name||'—'} ${flagImg}</span></div>
-          <div class="info-row"><span class="lbl">Continent</span><span class="val">${d.continent_code||'—'}</span></div>
-          <div class="info-row"><span class="lbl">Postal Code</span><span class="val">${d.postal||'—'}</span></div>
+          <div class="info-row"><span class="lbl">IP Address</span><span class="val">${d.ip||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">Type</span><span class="val">${d.version||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">City</span><span class="val">${d.city||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">Region</span><span class="val">${d.region||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">Country</span><span class="val">${d.country_name||'â€”'} ${flagImg}</span></div>
+          <div class="info-row"><span class="lbl">Continent</span><span class="val">${d.continent_code||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">Postal Code</span><span class="val">${d.postal||'â€”'}</span></div>
         </div>
         <div style="width:1px;background:var(--border);margin:0 16px;"></div>
         <div>
-          <div class="info-row"><span class="lbl">Latitude</span><span class="val">${d.latitude||'—'}</span></div>
-          <div class="info-row"><span class="lbl">Longitude</span><span class="val">${d.longitude||'—'}</span></div>
-          <div class="info-row"><span class="lbl">Timezone</span><span class="val">${d.timezone||'—'}</span></div>
-          <div class="info-row"><span class="lbl">UTC Offset</span><span class="val">${d.utc_offset||'—'}</span></div>
-          <div class="info-row"><span class="lbl">ISP / Org</span><span class="val">${d.org||d.asn||'—'}</span></div>
-          <div class="info-row"><span class="lbl">ASN</span><span class="val">${d.asn||'—'}</span></div>
-          <div class="info-row"><span class="lbl">Currency</span><span class="val">${d.currency_name||'—'} (${d.currency||'—'})</span></div>
+          <div class="info-row"><span class="lbl">Latitude</span><span class="val">${d.latitude||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">Longitude</span><span class="val">${d.longitude||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">Timezone</span><span class="val">${d.timezone||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">UTC Offset</span><span class="val">${d.utc_offset||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">ISP / Org</span><span class="val">${d.org||d.asn||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">ASN</span><span class="val">${d.asn||'â€”'}</span></div>
+          <div class="info-row"><span class="lbl">Currency</span><span class="val">${d.currency_name||'â€”'} (${d.currency||'â€”'})</span></div>
         </div>
       </div>
-      ${d.latitude&&d.longitude?`<div style="margin-top:16px;"><a href="https://www.openstreetmap.org/?mlat=${d.latitude}&mlon=${d.longitude}&zoom=10" target="_blank" style="color:var(--blue);font-size:13px;">📍 View on map → (${d.latitude}, ${d.longitude})</a></div>`:''}
+      ${d.latitude&&d.longitude?`<div style="margin-top:16px;"><a href="https://www.openstreetmap.org/?mlat=${d.latitude}&mlon=${d.longitude}&zoom=10" target="_blank" style="color:var(--blue);font-size:13px;">ðŸ“ View on map â†’ (${d.latitude}, ${d.longitude})</a></div>`:''}
     </div>`;
 }
 
 function showError(msg){
-  document.getElementById('result-area').innerHTML=`<div class="card" style="text-align:center;padding:32px;color:#DC2626;">❌ ${msg}</div>`;
+  document.getElementById('result-area').innerHTML=`<div class="card" style="text-align:center;padding:32px;color:#DC2626;">âŒ ${msg}</div>`;
 }
 
 async function lookup(){

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-62Z5YBMCPB"></script>
@@ -6,7 +6,7 @@
     <script src="https://quge5.com/88/tag.min.js" data-zone="249535" async data-cfasync="false"></script>
     <script src="https://5gvci.com/act/files/tag.min.js?z=11144687" data-cfasync="false" async></script>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-    <title>Diff Checker – Compare Text & Find Differences | SmartCalcly</title>
+    <title>Diff Checker â€“ Compare Text & Find Differences | SmartCalcly</title>
     <meta name="description" content="Free online diff checker to compare two texts and highlight differences. Find added, removed, and changed lines instantly. No upload needed."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
@@ -74,25 +74,25 @@
 </div>
 
 <div class="controls">
-  <button class="diff-btn" onclick="runDiff()">⚡ Compare</button>
+  <button class="diff-btn" onclick="runDiff()">âš¡ Compare</button>
   <button class="clear-btn" onclick="clearAll()">Clear All</button>
   <label class="opt-label"><input type="checkbox" id="ignore-case"/> Ignore case</label>
   <label class="opt-label"><input type="checkbox" id="ignore-ws" checked/> Ignore whitespace</label>
   <div class="stats-chips" id="stats-chips" style="display:none;">
     <span class="chip chip-add" id="chip-add">+ 0 added</span>
-    <span class="chip chip-del" id="chip-del">− 0 removed</span>
+    <span class="chip chip-del" id="chip-del">âˆ’ 0 removed</span>
     <span class="chip chip-chg" id="chip-chg">~ 0 unchanged</span>
   </div>
 </div>
 
 <div class="editor-area" id="editor-area">
   <div class="editor-col">
-    <div class="col-header"><span>📄 Original Text</span><span id="lc1" style="font-weight:400;color:var(--slate);">0 lines</span></div>
-    <textarea id="text1" placeholder="Paste original text here…" oninput="updateCount(1)"></textarea>
+    <div class="col-header"><span>ðŸ“„ Original Text</span><span id="lc1" style="font-weight:400;color:var(--slate);">0 lines</span></div>
+    <textarea id="text1" placeholder="Paste original text hereâ€¦" oninput="updateCount(1)"></textarea>
   </div>
   <div class="editor-col">
-    <div class="col-header"><span>📄 Modified Text</span><span id="lc2" style="font-weight:400;color:var(--slate);">0 lines</span></div>
-    <textarea id="text2" placeholder="Paste modified text here…" oninput="updateCount(2)"></textarea>
+    <div class="col-header"><span>ðŸ“„ Modified Text</span><span id="lc2" style="font-weight:400;color:var(--slate);">0 lines</span></div>
+    <textarea id="text2" placeholder="Paste modified text hereâ€¦" oninput="updateCount(2)"></textarea>
   </div>
 </div>
 
@@ -104,12 +104,19 @@
       <span class="leg"><span class="leg-dot" style="background:#FEE2E2;border:1px solid #FCA5A5;"></span>Removed</span>
       <span class="leg"><span class="leg-dot" style="background:#fff;border:1px solid var(--border);"></span>Unchanged</span>
     </div>
-    <button class="clear-btn" onclick="hideDiff()" style="margin-left:auto;">← Back to Editor</button>
+    <button class="clear-btn" onclick="hideDiff()" style="margin-left:auto;">â† Back to Editor</button>
   </div>
   <div class="diff-scroll"><table class="diff" id="diff-table"></table></div>
 </div>
 
-<footer>© 2025 <a href="/">SmartCalcly.com</a> — Free text comparison tool</footer>
+
+  <!-- AD:POST-CALC -->
+  <div style="background:#fff;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;padding:14px 20px;text-align:center;">
+    <div style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Advertisement</div>
+    <ins class="adsbygoogle" style="display:block;width:100%;max-width:728px;height:90px;margin:0 auto;" data-ad-client="ca-pub-2212112214709508" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+<footer>Â© 2025 <a href="/">SmartCalcly.com</a> â€” Free text comparison tool</footer>
 
 <script>
 function updateCount(n){
@@ -187,7 +194,7 @@ function runDiff(){
   document.getElementById('diff-output').classList.add('visible');
   document.getElementById('stats-chips').style.display='flex';
   document.getElementById('chip-add').textContent=`+ ${added} added`;
-  document.getElementById('chip-del').textContent=`− ${removed} removed`;
+  document.getElementById('chip-del').textContent=`âˆ’ ${removed} removed`;
   document.getElementById('chip-chg').textContent=`= ${unchanged} unchanged`;
 }
 
